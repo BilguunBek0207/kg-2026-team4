@@ -1,0 +1,110 @@
+[
+ {
+  "accommodation_id": "ACC-00004",
+  "activity_id": "ACT-02",
+  "season": "summer",
+  "price": 8,
+  "currency": "USD",
+  "duration_hours": 1,
+  "feature_id": "FEA-00001",
+  "price_note": "8 USD per hour or 25 USD per day",
+  "source": "https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay",
+  "collection_date": "2026-11-19"
+ },
+ {
+  "accommodation_id": "ACC-00004",
+  "activity_id": "ACT-05",
+  "season": "summer",
+  "price": 12,
+  "currency": "USD",
+  "duration_hours": null,
+  "feature_id": "FEA-00001",
+  "price_note": "boat tour 12-25 USD per person depending on destination",
+  "source": "https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay",
+  "collection_date": "2026-11-19"
+ },
+ {
+  "accommodation_id": "ACC-00004",
+  "activity_id": "ACT-04",
+  "season": "summer",
+  "price": 0,
+  "currency": "USD",
+  "duration_hours": null,
+  "feature_id": "FEA-00001",
+  "price_note": "free activity",
+  "source": "https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay",
+  "collection_date": "2026-11-19"
+ },
+ {
+  "accommodation_id": "ACC-00004",
+  "activity_id": "ACT-01",
+  "season": "summer",
+  "price": 0,
+  "currency": "USD",
+  "duration_hours": null,
+  "feature_id": "FEA-00001",
+  "price_note": "free activity",
+  "source": "https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay",
+  "collection_date": "2026-11-19"
+ },
+ {
+  "accommodation_id": "ACC-00001",
+  "activity_id": "ACT-05",
+  "season": "summer",
+  "price": null,
+  "currency": null,
+  "duration_hours": null,
+  "feature_id": "FEA-00001",
+  "price_note": "kayak and camp boat trip to Rock Island; price not published",
+  "source": "https://www.audleytravel.com/mongolia/accommodation/toilogot-ger-camp",
+  "collection_date": "2026-11-19"
+ },
+ {
+  "accommodation_id": "ACC-00001",
+  "activity_id": "ACT-02",
+  "season": "summer",
+  "price": null,
+  "currency": null,
+  "duration_hours": null,
+  "feature_id": "FEA-00001",
+  "price_note": "horse riding listed as camp service; price not published",
+  "source": "https://tour2mongolia.com/ger-camps/toilogt-ger-camp",
+  "collection_date": "2026-11-19"
+ },
+ {
+  "accommodation_id": "ACC-00002",
+  "activity_id": "ACT-02",
+  "season": "summer",
+  "price": null,
+  "currency": null,
+  "duration_hours": null,
+  "feature_id": "FEA-00001",
+  "price_note": "horse riding listed as on-site activity; price not published",
+  "source": "https://in.trip.com/hotels/khankh-hotel-detail-111960940/nature-door-resort-khuvsgul-province-mongolia",
+  "collection_date": "2026-11-19"
+ },
+ {
+  "accommodation_id": "ACC-00002",
+  "activity_id": "ACT-01",
+  "season": "summer",
+  "price": null,
+  "currency": null,
+  "duration_hours": null,
+  "feature_id": "FEA-00001",
+  "price_note": "hiking listed as on-site activity",
+  "source": "https://in.trip.com/hotels/khankh-hotel-detail-111960940/nature-door-resort-khuvsgul-province-mongolia",
+  "collection_date": "2026-11-19"
+ },
+ {
+  "accommodation_id": "ACC-00002",
+  "activity_id": "ACT-05",
+  "season": "summer",
+  "price": null,
+  "currency": null,
+  "duration_hours": null,
+  "feature_id": "FEA-00001",
+  "price_note": "kayaking listed as on-site activity; price not published",
+  "source": "https://in.trip.com/hotels/khankh-hotel-detail-111960940/nature-door-resort-khuvsgul-province-mongolia",
+  "collection_date": "2026-11-19"
+ }
+]

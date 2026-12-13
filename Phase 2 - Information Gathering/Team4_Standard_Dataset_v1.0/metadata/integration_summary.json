@@ -1,0 +1,77 @@
+{
+  "candidates": 15026,
+  "inside_mongolia": 14964,
+  "merged_duplicates": 1116,
+  "new": {
+    "atr": 1634,
+    "fea": 3113,
+    "acc": 1429,
+    "svc": 7672
+  },
+  "new_by_type": {
+    "atr": {
+      "Monument": 346,
+      "Attraction": 326,
+      "Viewpoint": 259,
+      "Archaeological Site": 184,
+      "Place of Worship": 131,
+      "Park": 125,
+      "Museum": 98,
+      "Monastery": 73,
+      "Church": 25,
+      "Protected Area": 23,
+      "National Park": 18,
+      "Mosque": 16,
+      "Cultural Site": 9,
+      "World Heritage Site": 1
+    },
+    "fea": {
+      "Mountain": 1812,
+      "Lake": 327,
+      "River": 252,
+      "Mountain Pass": 202,
+      "Mountain Range": 139,
+      "Spring": 88,
+      "Plain / Basin": 70,
+      "Valley": 55,
+      "Wetland": 33,
+      "Sand Dunes": 31,
+      "Geological Formation": 18,
+      "Desert": 17,
+      "Rock Formation": 17,
+      "Waterfall": 11,
+      "Volcano": 11,
+      "Cave": 9,
+      "Plateau": 8,
+      "Forest": 5,
+      "Glacier": 3,
+      "Island": 3,
+      "Reservoir": 2
+    },
+    "acc": {
+      "Tourist Camp": 517,
+      "Hotel": 443,
+      "Apartment": 211,
+      "Guesthouse": 159,
+      "Hostel": 55,
+      "Resort": 30,
+      "Lodge": 14
+    },
+    "svc": {
+      "Supermarket": 3713,
+      "Fuel Station": 1128,
+      "Restaurant": 817,
+      "Pharmacy": 790,
+      "Cafe": 307,
+      "Clinic": 248,
+      "Hospital": 246,
+      "Fast Food": 194,
+      "Railway Station": 109,
+      "Bus Station": 67,
+      "Airport": 44,
+      "Shop": 9
+    }
+  },
+  "situated_at_links": 62,
+  "near_links_derived": 1002
+}

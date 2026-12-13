@@ -1,0 +1,2 @@
+service_id,name,name_en,name_mn,service_type,service_category,brand,cuisine,opening_hours,phone,iata,lat,lon,source,source_id,province_id,soum_id,distance_from_ub_km
+SRV-00001,Chinggis Khaan Int'l,Chinggis Khaan International Airport,,Airport,Transport,,,,,ULN,47.852526,106.762874,Natural Earth,Q837745,MN-1,SUM-299,13.7

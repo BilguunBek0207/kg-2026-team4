@@ -1,0 +1,210 @@
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S01> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S01"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S01> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "2"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S01> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S01> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0013> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S01> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "1"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S01> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S02> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0014> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S02> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S02"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S02> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S02> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S02> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "3"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S02> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "2"^^<http://www.w3.org/2001/XMLSchema#int> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S03> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "4"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S03> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S03"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S03> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "3"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S03> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S03> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S03> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0001> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S04> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S04> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0001> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S04> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S04> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "4"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S04> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S04"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S04> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "5"^^<http://www.w3.org/2001/XMLSchema#int> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S05> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S05> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "5"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S05> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0007> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S05> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "7"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S05> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S05> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S05"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S06> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "8"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S06> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0006> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S06> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "6"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S06> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S06> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S06> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S06"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S07> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "7"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S07> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S07> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S07"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S07> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S07> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0005> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S07> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "9"^^<http://www.w3.org/2001/XMLSchema#int> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S08> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0015> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S08> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "10"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S08> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S08> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S08"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S08> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "8"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S08> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S08> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S09> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S09> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "11"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S09> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "9"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S09> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0004> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S09> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S09"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S09> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S09> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S10> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0009> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S10> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S10> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "12"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S10> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S10> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S10"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S10> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "10"^^<http://www.w3.org/2001/XMLSchema#int> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S11> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "11"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S11> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "13"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S11> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0003> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S11> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S11> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S11> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S11"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S12> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0003> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S12> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S12> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "14"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S12> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "12"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S12> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S12> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S12"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S13> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S13> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0012> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S13> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S13"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S13> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "13"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S13> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "15"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S13> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S14> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0011> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S14> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "16"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S14> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S14"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S14> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S14> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S14> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "14"^^<http://www.w3.org/2001/XMLSchema#int> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S15> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "15"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S15> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "17"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S15> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S15> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S15> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0016> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S15> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S15"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S16> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "18"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S16> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-01-S16"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S16> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-01> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S16> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "16"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S16> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0002> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S16> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-01-S16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S01> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-02-S01"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S01> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-02> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S01> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "1"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S01> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "3"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S01> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://kimkim.com/c/active-tour-in-central-mongolia-10-days"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S01> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0002> .
+
+<https://w3id.org/kge-mn/tourism/resource/ATR-0010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S02> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0010> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S02> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://kimkim.com/c/active-tour-in-central-mongolia-10-days"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S02> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "2"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S02> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "4"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S02> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-02> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S02> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-02-S02"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S03> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0005> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S03> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "6"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S03> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-02> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S03> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://kimkim.com/c/active-tour-in-central-mongolia-10-days"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S03> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-02-S03"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S03> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "3"^^<http://www.w3.org/2001/XMLSchema#int> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S04> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "4"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S04> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-02> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S04> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://kimkim.com/c/active-tour-in-central-mongolia-10-days"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S04> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "7"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S04> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0015> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S04> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-02-S04"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S05> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://kimkim.com/c/active-tour-in-central-mongolia-10-days"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S05> <http://knowdive.disi.unitn.it/etype#has_day_GID-80716> "8"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S05> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "TR-02-S05"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S05> <http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645> "5"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S05> <http://knowdive.disi.unitn.it/etype#has_visits_GID-109455> <https://w3id.org/kge-mn/tourism/resource/ATR-0017> .
+<https://w3id.org/kge-mn/tourism/resource/TR-02-S05> <http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329> <https://w3id.org/kge-mn/tourism/resource/TR-02> .
+

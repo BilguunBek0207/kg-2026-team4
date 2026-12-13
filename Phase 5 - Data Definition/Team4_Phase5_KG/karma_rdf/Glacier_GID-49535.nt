@@ -1,0 +1,36 @@
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085> "Q2604390"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Potanin Glacier"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.14"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Glacier_GID-49535> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-00025"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-110> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Потанины мөсөн гол"@mn .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "87.92"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00025> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q2604390"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-110> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://knowdive.disi.unitn.it/etype#has_elevation_GID-28270> "3198.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-00177"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "87.91667"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Granyugiyn Musun Gol"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085> "Q27702807"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q27702807"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Glacier_GID-49535> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00177> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.1"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Alyuksandrïn Musun Gol"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://knowdive.disi.unitn.it/etype#has_elevation_GID-28270> "3756.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "87.86667"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-110> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085> "Q27702998"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-00180"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.11667"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q27702998"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Glacier_GID-49535> .
+

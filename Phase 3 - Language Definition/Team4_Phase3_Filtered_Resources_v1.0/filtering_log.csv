@@ -1,0 +1,26 @@
+etype_file,level,element,action,reason,count
+tourist_attraction,column,website,removed,column has no concept in the language resource,23
+tourist_attraction,column,heritage_status,removed,column has no concept in the language resource,15
+tourist_attraction,row,attraction_type=Attraction,removed,type value has no concept in the language resource,326
+tourist_attraction,row,attraction_type=Church,removed,type value has no concept in the language resource,25
+tourist_attraction,row,attraction_type=Mosque,removed,type value has no concept in the language resource,16
+tourist_attraction,row,attraction_type=Cultural Site,removed,type value has no concept in the language resource,9
+tourist_attraction,row,attraction_type=World Heritage Site,removed,type value has no concept in the language resource,1
+geographic_feature,column,note,removed,free-text data-quality remark; not a property of the purpose ER model,5
+geographic_feature,column,area_km2,removed,column has no concept in the language resource,6
+geographic_feature,column,length_km,removed,column has no concept in the language resource,17
+geographic_feature,row,feature_type=Plain / Basin,removed,type value has no concept in the language resource,70
+geographic_feature,row,feature_type=Geological Formation,removed,type value has no concept in the language resource,18
+geographic_feature,row,feature_type=Rock Formation,removed,type value has no concept in the language resource,17
+geographic_feature,row,feature_type=Forest,removed,type value has no concept in the language resource,5
+geographic_feature,row,feature_type=Island,removed,type value has no concept in the language resource,3
+geographic_feature,row,feature_type=Reservoir,removed,type value has no concept in the language resource,2
+accommodation,column,accommodation_subtype,removed,uncontrolled original label; replaced by accommodation_type (concept 'type'),1479
+accommodation,column,phone_unverified,removed,phone number without a verifiable source; no concept for unverified contact data,50
+accommodation,column,location_source,removed,processing provenance used during integration; superseded by source,1439
+accommodation,column,near_basis,removed,column has no concept in the language resource,1052
+accommodation,row,accommodation_type=Apartment,removed,type value has no concept in the language resource,211
+service_point,column,brand,removed,column has no concept in the language resource,138
+service_point,column,cuisine,removed,column has no concept in the language resource,315
+service_point,column,website,removed,column has no concept in the language resource,244
+tourist_attraction,reference,situated_at_feature_id,cleared,referenced geographic_feature was filtered out,1

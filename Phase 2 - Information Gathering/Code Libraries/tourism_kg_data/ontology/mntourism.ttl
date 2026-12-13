@@ -1,0 +1,662 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix gn: <https://www.geonames.org/ontology#> .
+@prefix mt: <https://w3id.org/kge-mn/tourism#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:creator a owl:AnnotationProperty .
+
+dcterms:date a owl:AnnotationProperty ;
+    rdfs:label "collection date"@en .
+
+dcterms:description a owl:AnnotationProperty .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty ;
+    rdfs:label "source"@en .
+
+dcterms:title a owl:AnnotationProperty .
+
+vann:preferredNamespacePrefix a owl:AnnotationProperty .
+
+vann:preferredNamespaceUri a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+schema:sameAs a owl:AnnotationProperty ;
+    rdfs:label "same as (Wikidata)"@en .
+
+<https://w3id.org/kge-mn/tourism> a owl:Ontology ;
+    dcterms:created "2026-11-19"^^xsd:date ;
+    dcterms:creator "Baasansuren",
+        "Bilguun" ;
+    dcterms:description "Ontology of tourist attractions, geographic features, accommodation, services, activities, tour routes and administrative units of Mongolia. Built with the iTelos methodology from the purpose ER model (KGE-MN 2025, Team 4)."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Mongolian Tourism Knowledge Graph ontology"@en,
+        "Монголын аялал жуулчлалын мэдлэгийн графын онтологи"@mn ;
+    vann:preferredNamespacePrefix "mt" ;
+    vann:preferredNamespaceUri "https://w3id.org/kge-mn/tourism#" ;
+    owl:versionInfo "0.8" .
+
+mt:FuelStation a owl:Class ;
+    rdfs:label "Fuel station"@en,
+        "Шатахуун түгээх станц"@mn ;
+    rdfs:subClassOf schema:GasStation,
+        mt:ServicePoint ;
+    skos:definition "Fuel service."@en .
+
+mt:Restaurant a owl:Class ;
+    rdfs:label "Restaurant"@en,
+        "Ресторан"@mn ;
+    rdfs:subClassOf schema:Restaurant,
+        mt:ServicePoint ;
+    skos:definition "Food service."@en .
+
+mt:accommodationType a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "accommodation type"@en,
+        "байрны төрөл"@mn ;
+    rdfs:domain mt:Accommodation ;
+    rdfs:range xsd:string .
+
+mt:activityCategory a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "activity category"@en,
+        "ангилал"@mn ;
+    rdfs:domain mt:Activity ;
+    rdfs:range xsd:string .
+
+mt:areaKm2 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "area (km2)"@en,
+        "талбай (км2)"@mn ;
+    rdfs:domain mt:AdministrativeUnit ;
+    rdfs:range xsd:decimal .
+
+mt:attractionType a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "attraction type"@en,
+        "үзвэрийн төрөл"@mn ;
+    rdfs:domain mt:TouristAttraction ;
+    rdfs:range xsd:string .
+
+mt:capacity a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "capacity (guests)"@en,
+        "багтаамж"@mn ;
+    rdfs:domain mt:Accommodation ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf schema:maximumAttendeeCapacity .
+
+mt:closeMonth a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "last open month"@en,
+        "хаах сар"@mn ;
+    rdfs:domain mt:Accommodation ;
+    rdfs:range xsd:integer .
+
+mt:code a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "ISO 3166-2 code"@en,
+        "код"@mn ;
+    rdfs:domain mt:AdministrativeUnit ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf gn:countryCode .
+
+mt:contains a owl:ObjectProperty ;
+    rdfs:label "contains"@en ;
+    owl:inverseOf mt:isLocatedIn .
+
+mt:coordinateQuality a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "coordinate quality"@en,
+        "координатын чанар"@mn ;
+    rdfs:domain mt:Place ;
+    rdfs:range xsd:string .
+
+mt:currency a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "currency (ISO 4217)"@en,
+        "валют"@mn ;
+    rdfs:domain mt:ActivityOffer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:priceCurrency .
+
+mt:dayNumber a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "day number"@en,
+        "өдөр"@mn ;
+    rdfs:domain mt:RouteStop ;
+    rdfs:range xsd:integer .
+
+mt:description a owl:DatatypeProperty ;
+    rdfs:label "description"@en,
+        "тайлбар"@mn ;
+    rdfs:subPropertyOf schema:description .
+
+mt:durationDays a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "duration (days)"@en,
+        "хоног"@mn ;
+    rdfs:domain mt:TourRoute ;
+    rdfs:range xsd:integer .
+
+mt:durationHours a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "duration (hours)"@en,
+        "үргэлжлэх хугацаа (цаг)"@mn ;
+    rdfs:domain mt:ActivityOffer ;
+    rdfs:range xsd:decimal .
+
+mt:elevationM a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "elevation (m)"@en,
+        "өндөр (м)"@mn ;
+    rdfs:domain mt:Place ;
+    rdfs:range xsd:decimal .
+
+mt:entranceFee a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "entrance fee (MNT)"@en,
+        "орох төлбөр"@mn ;
+    rdfs:domain mt:TouristAttraction ;
+    rdfs:range xsd:decimal .
+
+mt:featureType a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "feature type"@en,
+        "объектын төрөл"@mn ;
+    rdfs:domain mt:GeographicFeature ;
+    rdfs:range xsd:string .
+
+mt:hasPart a owl:ObjectProperty ;
+    rdfs:label "has part"@en ;
+    owl:inverseOf mt:isPartOf .
+
+mt:hostsOffer a owl:ObjectProperty ;
+    rdfs:label "hosts offer"@en ;
+    owl:inverseOf mt:takesPlaceAt .
+
+mt:isSituatedAt a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is situated at"@en,
+        "-д оршино"@mn ;
+    rdfs:domain mt:TouristAttraction ;
+    rdfs:range mt:GeographicFeature .
+
+mt:isVisitedAt a owl:ObjectProperty ;
+    rdfs:label "is visited at"@en ;
+    owl:inverseOf mt:visits .
+
+mt:latitude a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "latitude"@en,
+        "өргөрөг"@mn ;
+    rdfs:domain mt:Place ;
+    rdfs:range xsd:decimal ;
+    rdfs:subPropertyOf geo:lat .
+
+mt:level a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "level"@en,
+        "түвшин"@mn ;
+    rdfs:domain mt:AdministrativeUnit ;
+    rdfs:range xsd:string .
+
+mt:listedNearAttraction a owl:ObjectProperty ;
+    rdfs:label "listed near attraction"@en,
+        "үзвэр газрын ойролцоо бүртгэгдсэн"@mn ;
+    rdfs:domain mt:Accommodation ;
+    rdfs:range mt:TouristAttraction .
+
+mt:longitude a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "longitude"@en,
+        "уртраг"@mn ;
+    rdfs:domain mt:Place ;
+    rdfs:range xsd:decimal ;
+    rdfs:subPropertyOf geo:long .
+
+mt:name a owl:DatatypeProperty ;
+    rdfs:label "name"@en,
+        "нэр"@mn ;
+    rdfs:subPropertyOf schema:name .
+
+mt:openMonth a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "first open month"@en,
+        "нээх сар"@mn ;
+    rdfs:domain mt:Accommodation ;
+    rdfs:range xsd:integer .
+
+mt:openSeason a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "open season (MM-MM)"@en,
+        "ажиллах улирал"@mn ;
+    rdfs:domain mt:Accommodation ;
+    rdfs:range xsd:string .
+
+mt:openingHours a owl:DatatypeProperty ;
+    rdfs:label "opening hours"@en,
+        "ажиллах цаг"@mn ;
+    rdfs:domain mt:ServicePoint ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:openingHours .
+
+mt:operator a owl:DatatypeProperty ;
+    rdfs:label "tour operator"@en,
+        "аялал зохион байгуулагч"@mn ;
+    rdfs:domain mt:TourRoute ;
+    rdfs:range xsd:string .
+
+mt:phone a owl:DatatypeProperty ;
+    rdfs:label "phone"@en,
+        "утас"@mn ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:telephone .
+
+mt:price a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "price"@en,
+        "үнэ"@mn ;
+    rdfs:domain mt:ActivityOffer ;
+    rdfs:range xsd:decimal ;
+    rdfs:subPropertyOf schema:price .
+
+mt:season a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "season"@en,
+        "улирал"@mn ;
+    rdfs:domain mt:ActivityOffer ;
+    rdfs:range xsd:string .
+
+mt:serviceType a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "service type"@en,
+        "үйлчилгээний төрөл"@mn ;
+    rdfs:domain mt:ServicePoint ;
+    rdfs:range xsd:string .
+
+mt:sourceId a owl:DatatypeProperty ;
+    rdfs:label "source identifier"@en,
+        "эх сурвалжийн ID"@mn ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf dcterms:identifier .
+
+mt:stopOrder a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "stop order"@en,
+        "дараалал"@mn ;
+    rdfs:domain mt:RouteStop ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf schema:position .
+
+mt:verified a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "verified"@en,
+        "баталгаажсан"@mn ;
+    rdfs:range xsd:boolean .
+
+dcterms:identifier a owl:DatatypeProperty .
+
+geo:SpatialThing a owl:Class .
+
+geo:lat a owl:DatatypeProperty .
+
+geo:long a owl:DatatypeProperty .
+
+skos:Concept a owl:Class .
+
+wd:Q23397 a owl:Class .
+
+wd:Q4022 a owl:Class .
+
+wd:Q46831 a owl:Class .
+
+wd:Q75520 a owl:Class .
+
+wd:Q8514 a owl:Class .
+
+schema:AdministrativeArea a owl:Class .
+
+schema:Campground a owl:Class .
+
+schema:City a owl:Class .
+
+schema:GasStation a owl:Class .
+
+schema:Hotel a owl:Class .
+
+schema:LakeBodyOfWater a owl:Class .
+
+schema:ListItem a owl:Class .
+
+schema:LocalBusiness a owl:Class .
+
+schema:LodgingBusiness a owl:Class .
+
+schema:Mountain a owl:Class .
+
+schema:Offer a owl:Class .
+
+schema:Place a owl:Class .
+
+schema:Resort a owl:Class .
+
+schema:Restaurant a owl:Class .
+
+schema:RiverBodyOfWater a owl:Class .
+
+schema:TouristAttraction a owl:Class .
+
+schema:TouristTrip a owl:Class .
+
+schema:description a owl:DatatypeProperty .
+
+schema:item a owl:ObjectProperty .
+
+schema:itinerary a owl:ObjectProperty .
+
+schema:makesOffer a owl:ObjectProperty .
+
+schema:maximumAttendeeCapacity a owl:DatatypeProperty .
+
+schema:name a owl:DatatypeProperty .
+
+schema:openingHours a owl:DatatypeProperty .
+
+schema:position a owl:DatatypeProperty .
+
+schema:price a owl:DatatypeProperty .
+
+schema:priceCurrency a owl:DatatypeProperty .
+
+schema:telephone a owl:DatatypeProperty .
+
+mt:Desert a owl:Class ;
+    rdfs:label "Desert"@en,
+        "Цөл, говь"@mn ;
+    rdfs:subClassOf wd:Q8514,
+        mt:GeographicFeature ;
+    skos:definition "An arid region."@en .
+
+mt:District a owl:Class ;
+    rdfs:label "District of the capital"@en,
+        "Дүүрэг"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty mt:isPartOf ;
+            owl:someValuesFrom mt:CapitalCity ],
+        mt:AdministrativeUnit ;
+    skos:definition "Administrative district of Ulaanbaatar."@en .
+
+mt:Homestay a owl:Class ;
+    rdfs:label "Homestay"@en,
+        "Айлын буудал"@mn ;
+    rdfs:subClassOf mt:Accommodation ;
+    skos:definition "Accommodation in a local family."@en .
+
+mt:Hotel a owl:Class ;
+    rdfs:label "Hotel"@en,
+        "Зочид буудал"@mn ;
+    rdfs:subClassOf schema:Hotel,
+        mt:Accommodation ;
+    skos:definition "Hotel or motel."@en .
+
+mt:Lake a owl:Class ;
+    rdfs:label "Lake"@en,
+        "Нуур"@mn ;
+    rdfs:subClassOf wd:Q23397,
+        schema:LakeBodyOfWater,
+        mt:GeographicFeature ;
+    skos:definition "A body of standing water."@en .
+
+mt:Lodge a owl:Class ;
+    rdfs:label "Lodge"@en,
+        "Лодж"@mn ;
+    rdfs:subClassOf mt:Accommodation ;
+    skos:definition "Lodge or eco-lodge."@en .
+
+mt:MountainRange a owl:Class ;
+    rdfs:label "Mountain range"@en,
+        "Нуруу"@mn ;
+    rdfs:subClassOf wd:Q46831,
+        schema:Mountain,
+        mt:GeographicFeature ;
+    skos:definition "A series of connected mountains."@en .
+
+mt:Plateau a owl:Class ;
+    rdfs:label "Plateau"@en,
+        "Тэгш өндөрлөг"@mn ;
+    rdfs:subClassOf wd:Q75520,
+        mt:GeographicFeature ;
+    skos:definition "An elevated flat area."@en .
+
+mt:Resort a owl:Class ;
+    rdfs:label "Resort"@en,
+        "Амралтын газар"@mn ;
+    rdfs:subClassOf schema:Resort,
+        mt:Accommodation ;
+    skos:definition "Resort or spa-resort."@en .
+
+mt:River a owl:Class ;
+    rdfs:label "River"@en,
+        "Гол"@mn ;
+    rdfs:subClassOf wd:Q4022,
+        schema:RiverBodyOfWater,
+        mt:GeographicFeature ;
+    skos:definition "A natural flowing watercourse."@en .
+
+mt:Soum a owl:Class ;
+    rdfs:label "Soum (district of an aimag)"@en,
+        "Сум"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty mt:isPartOf ;
+            owl:someValuesFrom mt:Aimag ],
+        mt:AdministrativeUnit ;
+    skos:definition "Second-level administrative division of an aimag."@en .
+
+mt:TouristCamp a owl:Class ;
+    rdfs:label "Tourist ger camp"@en,
+        "Жуулчны бааз"@mn ;
+    rdfs:subClassOf schema:Campground,
+        mt:Accommodation ;
+    skos:definition "Accommodation in gers (yurts)."@en .
+
+mt:consistsOf a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "consists of"@en,
+        "-аас бүрдэнэ"@mn ;
+    rdfs:domain mt:TourRoute ;
+    rdfs:range mt:RouteStop ;
+    rdfs:subPropertyOf schema:itinerary .
+
+mt:isLocatedIn a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is located in"@en,
+        "-д байрлана"@mn ;
+    rdfs:domain mt:Place ;
+    rdfs:range mt:AdministrativeUnit ;
+    rdfs:subPropertyOf schema:containedInPlace .
+
+mt:isOfferedAs a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is offered as"@en,
+        "-аар санал болгогдоно"@mn ;
+    rdfs:domain mt:Activity ;
+    rdfs:range mt:ActivityOffer .
+
+mt:isStopOf a owl:ObjectProperty ;
+    rdfs:label "is stop of"@en ;
+    owl:inverseOf mt:consistsOf .
+
+mt:ofActivity a owl:ObjectProperty ;
+    rdfs:label "of activity"@en ;
+    owl:inverseOf mt:isOfferedAs .
+
+mt:offeredBy a owl:ObjectProperty ;
+    rdfs:label "offered by"@en ;
+    owl:inverseOf mt:provides .
+
+mt:provides a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "provides"@en,
+        "санал болгоно"@mn ;
+    rdfs:domain mt:Accommodation ;
+    rdfs:range mt:ActivityOffer ;
+    rdfs:subPropertyOf schema:makesOffer .
+
+mt:startsAt a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "starts at"@en,
+        "-аас эхэлнэ"@mn ;
+    rdfs:domain mt:TourRoute ;
+    rdfs:range mt:AdministrativeUnit .
+
+gn:Feature a owl:Class .
+
+gn:countryCode a owl:DatatypeProperty .
+
+schema:containedInPlace a owl:ObjectProperty .
+
+mt:Aimag a owl:Class ;
+    rdfs:label "Aimag (province)"@en,
+        "Аймаг"@mn ;
+    rdfs:subClassOf mt:AdministrativeUnit ;
+    skos:definition "First-level administrative division of Mongolia."@en .
+
+mt:CapitalCity a owl:Class ;
+    rdfs:label "Capital city"@en,
+        "Нийслэл"@mn ;
+    rdfs:subClassOf schema:City,
+        mt:AdministrativeUnit ;
+    skos:definition "Ulaanbaatar, administered at the same level as an aimag."@en .
+
+mt:takesPlaceAt a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "takes place at"@en,
+        "-д явагдана"@mn ;
+    rdfs:domain mt:ActivityOffer ;
+    rdfs:range mt:GeographicFeature .
+
+mt:visits a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "visits"@en,
+        "очно"@mn ;
+    rdfs:domain mt:RouteStop ;
+    rdfs:range mt:TouristAttraction ;
+    rdfs:subPropertyOf schema:item .
+
+mt:isPartOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "is part of"@en,
+        "-ийн бүрэлдэхүүнд багтана"@mn ;
+    rdfs:domain mt:AdministrativeUnit ;
+    rdfs:range mt:AdministrativeUnit ;
+    rdfs:subPropertyOf schema:containedInPlace .
+
+mt:Activity a owl:Class ;
+    rdfs:label "Activity"@en,
+        "Үйл ажиллагаа"@mn ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "A type of tourist activity (horse riding, kayaking, hiking ...)."@en .
+
+mt:RouteStop a owl:Class ;
+    rdfs:label "Route stop"@en,
+        "Маршрутын зогсоол"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty mt:visits ;
+            owl:someValuesFrom mt:TouristAttraction ],
+        [ a owl:Restriction ;
+            owl:onProperty mt:isStopOf ;
+            owl:someValuesFrom mt:TourRoute ],
+        schema:ListItem ;
+    skos:definition "One ordered stop of a tour route."@en .
+
+mt:ServicePoint a owl:Class ;
+    rdfs:label "Service point"@en,
+        "Үйлчилгээний цэг"@mn ;
+    rdfs:subClassOf schema:LocalBusiness,
+        mt:Place ;
+    skos:definition "A tourist-relevant service: restaurant, fuel station, shop or medical point."@en .
+
+mt:TourRoute a owl:Class ;
+    rdfs:label "Tour route"@en,
+        "Аяллын маршрут"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty mt:startsAt ;
+            owl:someValuesFrom mt:AdministrativeUnit ],
+        schema:TouristTrip ;
+    skos:definition "A predefined multi-day itinerary offered by tour operators."@en .
+
+mt:TouristAttraction a owl:Class ;
+    rdfs:label "Tourist attraction"@en,
+        "Аялал жуулчлалын үзвэр газар"@mn ;
+    rdfs:subClassOf schema:TouristAttraction,
+        mt:Place ;
+    skos:definition "A place visited by tourists (monument, monastery, national park, natural site)."@en .
+
+mt:ActivityOffer a owl:Class ;
+    rdfs:label "Activity offer"@en,
+        "Үйл ажиллагааны санал"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty mt:offeredBy ;
+            owl:someValuesFrom mt:Accommodation ],
+        [ a owl:Restriction ;
+            owl:onProperty mt:ofActivity ;
+            owl:someValuesFrom mt:Activity ],
+        [ a owl:Restriction ;
+            owl:onProperty mt:takesPlaceAt ;
+            owl:someValuesFrom mt:GeographicFeature ],
+        schema:Offer ;
+    skos:definition "An activity offered by a specific accommodation in a season, with price and duration."@en .
+
+mt:GeographicFeature a owl:Class ;
+    rdfs:label "Geographic feature"@en,
+        "Газарзүйн объект"@mn ;
+    rdfs:subClassOf mt:Place,
+        gn:Feature ;
+    skos:definition "A natural feature such as a lake, mountain or river."@en .
+
+mt:Place a owl:Class ;
+    rdfs:label "Place"@en,
+        "Газар"@mn ;
+    rdfs:subClassOf geo:SpatialThing,
+        schema:Place ;
+    skos:definition "Any located entity of the Mongolian tourism domain."@en .
+
+mt:AdministrativeUnit a owl:Class ;
+    rdfs:label "Administrative unit"@en,
+        "Засаг захиргааны нэгж"@mn ;
+    rdfs:subClassOf schema:AdministrativeArea,
+        mt:Place ;
+    skos:definition "An aimag, soum, district or the capital city of Mongolia."@en .
+
+mt:Accommodation a owl:Class ;
+    rdfs:label "Accommodation"@en,
+        "Байрлах газар"@mn ;
+    rdfs:subClassOf schema:LodgingBusiness,
+        mt:Place ;
+    skos:definition "A ger camp, resort, lodge, hotel or guesthouse."@en .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( mt:AdministrativeUnit mt:GeographicFeature mt:Accommodation mt:ServicePoint mt:Activity mt:ActivityOffer mt:TourRoute mt:RouteStop ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( mt:TouristCamp mt:Resort mt:Lodge mt:Homestay mt:Hotel ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( mt:Aimag mt:CapitalCity mt:Soum mt:District ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( mt:Lake mt:River mt:MountainRange mt:Desert mt:Plateau ) .
+

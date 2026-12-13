@@ -1,0 +1,162 @@
+\section{Purpose Formalization}
+\label{sec:formalization}
+In this section we turn the informal purpose of Section~\ref{sec:purpose} into a \emph{formal purpose}. It has four parts: (i) the context and the actors (personas and scenarios), (ii) the requirements, written as competency questions (CQs), (iii) the concepts (ETypes and properties) with their Focus, and (iv) the purpose ER model. The full formalisation is also in the PF sheet (\texttt{PFSheet.xlsx}), which we revised together with this section.
+
+\subsection{Domain and context}
+\begin{itemize}
+\item \textbf{Domain of interest:} Tourism and travel in Mongolia, with a geographical sub-domain for the administrative units (aimags and soums).
+\item \textbf{Context type:} Reference-Personal context.
+\item \textbf{Geographical boundaries:} Mongolia: 21 aimags and Ulaanbaatar, at aimag and soum level. Detailed data are first collected for Khuvsgul, Arkhangai and Tuv aimags.
+\item \textbf{Temporal boundaries:} The current tourism infrastructure (2025 season). Activities have a season (summer or winter) and prices have a validity period.
+\item \textbf{Domain boundaries:} Leisure tourism inside Mongolia: destinations, accommodation, food and fuel services, activities and tour routes. Not included: international transport, visas, real-time availability and online booking.
+\end{itemize}
+
+\subsection{Scenarios}
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|c|c|p{12cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{ID} & \color{white}\textbf{Persona} & \color{white}\textbf{Scenario} \\ \hline
+S1 & Emma & \textbf{Planning a visit to an aimag}: Before her trip, Emma looks for the attractions in Khuvsgul aimag and in its soums. \\ \hline
+S2 & Bold & \textbf{Finding accommodation near a lake}: Bold looks for ger camps and resorts close to Khuvsgul Lake that are open when his family travels. \\ \hline
+S3 & Naraa & \textbf{Designing a tour route}: Naraa checks existing routes from Ulaanbaatar and the stops they visit, in order. \\ \hline
+S4 & Emma & \textbf{Finding nearby services}: On the road, Emma checks which restaurants, hotels and fuel stations are near her next destination and when they are open. \\ \hline
+S5 & Ganaa & \textbf{Studying competitors and partners}: Ganaa lists the other accommodations and activity providers around his camp. \\ \hline
+S6 & Khulan & \textbf{Analysing natural resources and services}: Khulan counts natural features and tourism services per aimag to compare regions. \\ \hline
+S7 & Emma & \textbf{Choosing activities}: Emma checks which activities (horse riding, kayaking, etc.) are offered at a destination, in which season and by whom. \\ \hline
+S8 & Naraa & \textbf{Pricing a tour package}: Naraa compares the prices and durations of activities to calculate the price of a package tour. \\ \hline
+S9 & Khulan & \textbf{Finding service gaps}: Khulan looks for tourist areas that have no basic services such as fuel or medical help. \\ \hline
+\end{tabular}
+\caption{Scenarios}
+\end{table}
+
+\subsection{Personas}
+\begin{itemize}
+\item \textbf{Emma} (independent foreign traveller, 30). She visits Mongolia for three weeks in summer and plans her trip herself. She wants to know what to see in each aimag, where to sleep and which services are on the way.
+\item \textbf{Bold} (domestic family traveller, 41). Every summer he goes on a lake holiday with his family. He compares ger camps near a lake and checks for restaurants and fuel stations nearby.
+\item \textbf{Naraa} (tour operator, 36). She designs multi-day tours from Ulaanbaatar and needs to know which destinations and activities can be combined on one route, and what they cost.
+\item \textbf{Ganaa} (ger camp owner, 48). He runs a ger camp near Khuvsgul Lake and wants to know his competitors and possible partners for activities.
+\item \textbf{Khulan} (researcher at an aimag tourism department, 33). She studies how attractions and tourism services are spread over the aimags, to help regional planning.
+\end{itemize}
+
+\subsection{Competency questions}
+Each CQ comes from a need of a persona in one scenario. Later it will be written as a SPARQL query to evaluate the final Entity Graph. We chose different kinds of CQs on purpose: simple look-ups, filters on time and space, aggregations, negation and multi-hop (path) questions. After the feedback on Phase~1 we added six CQs (CQ9--CQ14), so that three topics are covered better: time (seasons, opening months and opening hours: CQ7, CQ9, CQ10, CQ12, CQ13), price (CQ7, CQ11, CQ12) and service points (CQ4, CQ8, CQ13, CQ14).
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|c|c|c|p{7.4cm}|p{4.2cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{ID} & \color{white}\textbf{Persona} & \color{white}\textbf{Sc.} & \color{white}\textbf{Competency question} & \color{white}\textbf{ETypes involved} \\ \hline
+CQ1 & Emma & S1 & Which tourist attractions are located in Khuvsgul aimag, and in which soums? & TouristAttraction, AdministrativeUnit \\ \hline
+CQ2 & Bold & S2 & Which ger camps and resorts are located within 20 km of Khuvsgul Lake? & Accommodation, GeographicFeature \\ \hline
+CQ3 & Naraa & S3 & Which tour routes start in Ulaanbaatar, how many days do they take and which attractions do they visit, in order? & TourRoute, RouteStop, TouristAttraction, AdministrativeUnit \\ \hline
+CQ4 & Emma & S4 & Which restaurants, accommodations and fuel stations are within 10 km of Terkhiin Tsagaan Lake, and what are their opening hours? & ServicePoint, Accommodation, GeographicFeature \\ \hline
+CQ5 & Ganaa & S5 & Which other accommodations in the same soum as my camp offer horse riding, and what is their capacity? & Accommodation, AdministrativeUnit, ActivityOffer, Activity \\ \hline
+CQ6 & Khulan & S6 & How many lakes, mountains and rivers are recorded in each aimag? & GeographicFeature, AdministrativeUnit \\ \hline
+CQ7 & Emma & S7 & Which activities can be done at Khuvsgul Lake in summer, who offers them and at what price? & Activity, ActivityOffer, Accommodation, GeographicFeature \\ \hline
+CQ8 & Khulan & S6 & Which aimag has the largest number of accommodations and service points per tourist attraction? & AdministrativeUnit, Accommodation, ServicePoint, TouristAttraction \\ \hline
+CQ9 & Bold & S2 & Which ger camps and resorts near Khuvsgul Lake are still open in September, and how many guests can they host? & Accommodation, TouristAttraction, GeographicFeature \\ \hline
+CQ10 & Emma & S7 & Which accommodations are open in winter, and which activities do they offer? & Accommodation, ActivityOffer, Activity \\ \hline
+CQ11 & Naraa & S8 & For each activity offered at Khuvsgul Lake, what are the lowest and the highest prices, and in which currency? & Activity, ActivityOffer, GeographicFeature \\ \hline
+CQ12 & Naraa & S8 & Which activity offers in summer cost less than 10 USD, how long do they take and who offers them? & ActivityOffer, Activity, Accommodation \\ \hline
+CQ13 & Emma & S4 & Which restaurants and fuel stations in the soum of Terkhiin Tsagaan Lake are open after 20:00? & ServicePoint, AdministrativeUnit, GeographicFeature \\ \hline
+CQ14 & Khulan & S9 & Which soums with a tourist attraction have no fuel station and no medical point? & AdministrativeUnit, TouristAttraction, ServicePoint \\ \hline
+\end{tabular}
+\caption{Competency questions}
+\label{tab:cqs}
+\end{table}
+
+\subsection{Concept identification and Focus}
+\label{sec:concepts}
+We took the concepts from the CQs (knowledge layer) and checked them against the fields in the data sources of Section~\ref{sec:resources} (data layer). This is the middle-out approach. Each EType and property got a Focus value: \emph{Common} (general and reusable), \emph{Core} (specific to this purpose) or \emph{Contextual} (very specific to this purpose). The result is 9 ETypes: 3 Core, 2 Common and 4 Contextual.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|p{3.3cm}|c|c|p{7.2cm}|p{2.2cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{EType} & \color{white}\textbf{Focus} & \color{white}\textbf{Kind} & \color{white}\textbf{Description} & \color{white}\textbf{CQs} \\ \hline
+AdministrativeUnit & \cellcolor[HTML]{DDEBF7}Common & Strong & An aimag, soum or the capital city; soums are part of aimags. & CQ1, CQ3, CQ5, CQ6, CQ8, CQ13, CQ14 \\ \hline
+TouristAttraction & \cellcolor[HTML]{C6E0B4}Core & Strong & A place that tourists visit (monument, monastery, national park, natural site). & CQ1, CQ3, CQ8, CQ9, CQ14 \\ \hline
+GeographicFeature & \cellcolor[HTML]{DDEBF7}Common & Strong & A natural feature such as a lake, mountain or river. & CQ2, CQ4, CQ6, CQ7, CQ9, CQ11, CQ13 \\ \hline
+Accommodation & \cellcolor[HTML]{C6E0B4}Core & Strong & A ger camp, resort, hotel or guesthouse. & CQ2, CQ4, CQ5, CQ7, CQ8, CQ9, CQ10, CQ12 \\ \hline
+ServicePoint & \cellcolor[HTML]{FCE4D6}Contextual & Strong & A service useful for tourists: restaurant, fuel station, shop or medical point. & CQ4, CQ8, CQ13, CQ14 \\ \hline
+Activity & \cellcolor[HTML]{C6E0B4}Core & Strong & A type of tourist activity (horse riding, kayaking, hiking, etc.). & CQ5, CQ7, CQ10, CQ11, CQ12 \\ \hline
+ActivityOffer & \cellcolor[HTML]{FCE4D6}Contextual & Weak & An activity offered by one accommodation at one place in one season. & CQ5, CQ7, CQ10, CQ11, CQ12 \\ \hline
+TourRoute & \cellcolor[HTML]{FCE4D6}Contextual & Strong & A multi-day itinerary offered by tour operators. & CQ3 \\ \hline
+RouteStop & \cellcolor[HTML]{FCE4D6}Contextual & Weak & One stop of a tour route, with its order. & CQ3 \\ \hline
+\end{tabular}
+\caption{Entity types and Focus}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|p{3.3cm}|p{8.8cm}|p{4cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{EType} & \color{white}\textbf{Properties (* = primary key)} & \color{white}\textbf{Contextual properties} \\ \hline
+AdministrativeUnit & unit\_id*, name, level, code, area\_km2 & -- \\ \hline
+TouristAttraction & attraction\_id*, name, attraction\_type, description, latitude, longitude, entrance\_fee & entrance\_fee \\ \hline
+GeographicFeature & feature\_id*, name, feature\_type, latitude, longitude, elevation\_m & -- \\ \hline
+Accommodation & accommodation\_id*, name, accommodation\_type, capacity, latitude, longitude, phone, open\_season & open\_season \\ \hline
+ServicePoint & service\_id*, name, service\_type, opening\_hours, latitude, longitude, phone & opening\_hours \\ \hline
+Activity & activity\_id*, name, activity\_category & -- \\ \hline
+ActivityOffer & accommodation\_id*, activity\_id*, season*, price, duration\_hours, currency, feature\_id (FK) & price, duration\_hours \\ \hline
+TourRoute & route\_id*, name, duration\_days, start\_unit\_id (FK) & -- \\ \hline
+RouteStop & route\_id*, stop\_order*, day\_number, attraction\_id & -- \\ \hline
+\end{tabular}
+\caption{Properties per EType (full list with datatypes and Focus in the PF sheet)}
+\end{table}
+
+\noindent\textbf{Derived values.} Distances (CQ2, CQ4), counts (CQ6, CQ14), lowest and highest prices (CQ11) and service density per attraction (CQ8) are calculated at query time from coordinates and links. So we do not store them as properties.
+
+\subsection{ER model}
+Figure~\ref{fig:er} shows the purpose ER model in IDEF1X notation. Strong (independent) entities are rectangles and weak (identifier-dependent) entities are rounded rectangles. In each box, the primary key is in the upper part, and the other attributes, with datatypes and foreign keys (FK), are in the lower part. Relationships are binary, have a verb phrase and a cardinality. A filled circle marks the ``many'' end. Solid lines are identifying and dashed lines are non-identifying relationships. The box colour shows the Focus of the EType. The model follows the IDEF1X no-null and no-repeat rules: facts with many values (e.g.\ the activities of one accommodation, or the stops of a route) are separate dependent entities, not repeated attributes.
+
+\begin{figure}[p]
+\centering
+\resizebox{\textwidth}{!}{\input{section/er_model_tikz}}
+\caption{Purpose ER model of the Mongolian Tourism Knowledge Graph (IDEF1X notation, revised in Phase~2)}
+\label{fig:er}
+\end{figure}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|p{3.3cm}|p{3.4cm}|p{3.3cm}|c|p{2.6cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{From} & \color{white}\textbf{Relationship} & \color{white}\textbf{To} & \color{white}\textbf{Card.} & \color{white}\textbf{Type} \\ \hline
+AdministrativeUnit & \emph{is part of} & AdministrativeUnit & N:1 & Non-identifying \\ \hline
+TouristAttraction & \emph{is located in} & AdministrativeUnit & N:1 & Non-identifying \\ \hline
+GeographicFeature & \emph{is located in} & AdministrativeUnit & N:1 & Non-identifying \\ \hline
+Accommodation & \emph{is located in} & AdministrativeUnit & N:1 & Non-identifying \\ \hline
+ServicePoint & \emph{is located in} & AdministrativeUnit & N:1 & Non-identifying \\ \hline
+TouristAttraction & \emph{is situated at} & GeographicFeature & N:1 & Non-identifying \\ \hline
+Accommodation & \emph{provides} & ActivityOffer & 1:N & Identifying \\ \hline
+Activity & \emph{is offered as} & ActivityOffer & 1:N & Identifying \\ \hline
+TourRoute & \emph{consists of} & RouteStop & 1:N & Identifying \\ \hline
+TouristAttraction & \emph{is visited at} & RouteStop & 1:N & Non-identifying \\ \hline
+TourRoute & \emph{starts at} & AdministrativeUnit & N:1 & Non-identifying \\ \hline
+ActivityOffer & \emph{takes place at} & GeographicFeature & N:1 & Non-identifying \\ \hline
+\end{tabular}
+\caption{Relationships of the ER model}
+\end{table}
+
+\noindent\textbf{Check against the CQs.} We followed every CQ of Table~\ref{tab:cqs} through the model. All ETypes and properties that a CQ needs are in the ER model, and each CQ can be answered by following at most three relationships from its starting EType. Questions with aggregation, distance or paths use only stored base properties (coordinates, amounts, dates, links).
+
+\subsection{Revision of the ER model in Phase 2}
+\label{sec:er-revision}
+When we followed the CQs through the first version of the model during Information Gathering, we found two gaps. They are fixed in Figure~\ref{fig:er} (red relationships):
+\begin{itemize}
+\item \textbf{CQ3} asks for routes that \emph{start in Ulaanbaatar}. In the first version the start of a route was a free-text attribute (\texttt{start\_point}), so the query could not follow a link to the AdministrativeUnit Ulaanbaatar. We replaced it with the relationship TourRoute \emph{starts at} AdministrativeUnit (N:1), stored as the foreign key \texttt{start\_unit\_id}.
+\item \textbf{CQ7} asks for activities \emph{at Khuvsgul Lake}. ActivityOffer was linked only to Accommodation and Activity, and Accommodation only to an AdministrativeUnit, so there was no path from an offer to the lake. The new relationship ActivityOffer \emph{takes place at} GeographicFeature (N:1), stored as \texttt{feature\_id}, fixes this. It also covers offers that happen away from the camp (e.g.\ a boat trip on the lake).
+\end{itemize}
+With these two links every CQ has a path in the model. Section~\ref{sec:ig-coverage} shows the queries and their results on the collected data.
+
+\subsection{Design choices: strengths and weak points}
+We discussed each modelling decision against the CQs and the available data. The main choices are:
+\begin{itemize}
+\item \textbf{One AdministrativeUnit EType with a \emph{level} and a recursive \emph{is part of} relationship}, not separate Province and Soum ETypes. \emph{Strength:} one structure covers aimags, soums and Ulaanbaatar districts, and it fits GeoNames. \emph{Weak point:} rules like ``a soum is part of exactly one aimag'' must be checked on the data.
+\item \textbf{TouristAttraction separate from GeographicFeature.} A lake is a natural feature, and an attraction (e.g.\ a viewpoint or a monastery) can be situated at it. \emph{Strength:} natural features stay a Common, reusable EType. \emph{Weak point:} famous lakes are both features and attractions, so the same object appears twice and must be linked.
+\item \textbf{One ServicePoint EType with a \emph{service\_type}}, not Restaurant, FuelStation, etc. \emph{Strength:} fewer ETypes, and it maps directly to OSM \texttt{amenity} tags. \emph{Weak point:} attributes for one type only (e.g.\ fuel types) need new ETypes.
+\item \textbf{Predefined TourRoute and RouteStop}, not a road network as in our first idea. Planning a route automatically is an algorithm, not a query. \emph{Strength:} CQ3 can be answered with the available data. \emph{Weak point:} we only cover routes that operators publish.
+\item \textbf{Weak entities ActivityOffer and RouteStop} keep facts with many values (season, price, order) out of the strong entities, as the IDEF1X no-repeat rule requires.
+\item \textbf{Derived values are not stored.} Distances, counts and densities are calculated from coordinates and links. \emph{Strength:} no wrong or old values. \emph{Weak point:} distances are straight lines, not road distances.
+\item \textbf{Data risks.} OpenStreetMap does not cover all rural ger camps. Prices and seasons change every year, and place names have several spellings (e.g.\ Khuvsgul, Khovsgol, Hovsgol). We handle the last problem in Phase 3 (Language Definition).
+\end{itemize}

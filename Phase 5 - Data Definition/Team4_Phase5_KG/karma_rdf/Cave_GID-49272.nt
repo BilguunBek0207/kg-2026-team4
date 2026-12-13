@@ -1,0 +1,101 @@
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-00038"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_elevation_GID-28270> "1571.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-190> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-190> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085> "Q126574087"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Gurban Tsenkher Cave"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.34728"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Cave_GID-49272> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q126574087"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "91.95611"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00038> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Хойд Цэнхэрийн агуй"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/SUM-095> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "50.54919"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-00100"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dayan deerkhiin agui"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Cave_GID-49272> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085> "Q65407489"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-095> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Даян дээрхийн агуй"@mn .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q65407489"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00100> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "101.9815"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tsagaan Agui"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Цагаан агуй"@mn .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Cave_GID-49272> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "101.17039"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q20612207"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "44.71203"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-057> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085> "Q20612207"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-00106"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00106> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-057> .
+
+<https://w3id.org/kge-mn/tourism/resource/FEA-01810> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "114.50117"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-126> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01810> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Cave_GID-49272> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01810> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "45.59018"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01810> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-126> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01810> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/2024763021"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01810> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01810> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-01810"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01810> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Taliin Agui"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/FEA-01826> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-265> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01826> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Shar nokhoin tam"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01826> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01826> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-01826"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01826> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "99.82916"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01826> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Шар нохойн там"@mn .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01826> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/2474909248"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-265> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01826> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Cave_GID-49272> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01826> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.17295"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/FEA-01827> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-265> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01827> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "99.82959"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01827> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Musun khongil"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01827> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Мөсөн хонгил"@mn .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01827> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/2474909249"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01827> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01827> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.17194"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01827> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-01827"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-265> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01827> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Cave_GID-49272> .
+
+<https://w3id.org/kge-mn/tourism/resource/SUM-333> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01833> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01833> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Cave_GID-49272> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01833> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "94.99656"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01833> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.95213"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01833> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ikh Khairkhan"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01833> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-333> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01833> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-01833"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01833> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/3528982913"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/FEA-01991> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Cave_GID-49272> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01991> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "101.16966"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01991> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6138716492"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01991> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01991> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "44.71002"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-057> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01991> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tsagaan Agui Caves"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01991> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-057> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-01991> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-01991"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "105.86127"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Тоонотын агуй"@mn .
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/13037578436"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Toonotyn agui"@en .
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-036> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://knowdive.disi.unitn.it/etype#has_elevation_GID-28270> "1350.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-036> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Cave_GID-49272> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.91434"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-02797> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "FEA-02797"^^<http://www.w3.org/2001/XMLSchema#string> .
+

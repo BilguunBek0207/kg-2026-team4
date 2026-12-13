@@ -1,0 +1,19 @@
+activity_id,name,activity_concept_id,activity_category
+ACT-01,Hiking,UKC-1372,Outdoor
+ACT-02,Horse Riding,UKC-2231,Outdoor
+ACT-03,Camel Riding,KGE25-4-0005,Outdoor
+ACT-04,Fishing,UKC-2253,Outdoor
+ACT-05,Boating / Kayaking,UKC-1527,Water
+ACT-06,Swimming,UKC-2176,Water
+ACT-07,Rafting,KGE25-4-0006,Water
+ACT-08,Mountaineering,UKC-1584,Outdoor
+ACT-09,Wildlife Watching,KGE25-4-0007,Nature
+ACT-10,Bird Watching,KGE25-4-0008,Nature
+ACT-11,Hot Spring Bathing,KGE25-4-0009,Wellness
+ACT-12,Sandboarding,KGE25-4-0010,Outdoor
+ACT-13,Cultural / Religious Visit,KGE25-4-0011,Culture
+ACT-14,Museum Visit,KGE25-4-0012,Culture
+ACT-15,Photography / Sightseeing,UKC-4439,Leisure
+ACT-16,Camping,UKC-5342,Outdoor
+ACT-17,Caving,UKC-4023,Outdoor
+ACT-18,Fossil / Archaeology Tour,KGE25-4-0013,Culture

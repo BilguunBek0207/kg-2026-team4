@@ -1,0 +1,1077 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix etg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9mtmnrox1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "Shop_GID-23209.csv" ;
+	km-dev:modelPublicationTime "1797139423096"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_phone_GID-34494\"}],[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_latitude_GID-46263\"}],[{\"columnName\":\"has_openingHours_OSM-opening_hours\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"uri\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_phone_GID-34494\"}],[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_latitude_GID-46263\"}],[{\"columnName\":\"has_openingHours_OSM-opening_hours\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"uri\"}]]" ;
+	km-dev:hasModelLabel "Shop_GID-23209" ;
+	km-dev:hasBaseURI "https://w3id.org/kge-mn/tourism/resource/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"Shop_GID-23209\",
+                    \"hasBaseURI\": true,
+                    \"prefix\": \"tr\",
+                    \"baseURI\": \"https://w3id.org/kge-mn/tourism/resource/\",
+                    \"hasPrefix\": true,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@en\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"en\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@mn\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"mn\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_openingHours_OSM-opening_hours\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_openingHours_OSM-opening_hours\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_openingHours_OSM-opening_hours\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_openingHours_OSM-opening_hours\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_latitude_GID-46263\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_longitude_GID-46270\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_phone_GID-34494\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_phone_GID-34494\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_phone_GID-34494\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_phone_GID-34494\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_isLocatedIn_GID-113597_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:Entity_GID_11\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_source_GID-35781\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_source_GID-35781\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_sourceIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_wikidataIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:Shop_GID-232091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"isProvenance\": false,
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-232091\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#Shop_GID-23209\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c a rr:TriplesMap .
+
+_:node1k9mtmnrox1 km-dev:hasTriplesMap km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox2 rr:tableName "Shop_GID-23209.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasLogicalTable _:node1k9mtmnrox2 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:logicalTable _:node1k9mtmnrox2 ;
+	rr:subjectMap _:node1k9mtmnrox3 .
+
+_:node1k9mtmnrox1 km-dev:hasSubjectMap _:node1k9mtmnrox3 .
+
+_:node1k9mtmnrox3 km-dev:isPartOfMapping _:node1k9mtmnrox1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Shop_GID-232091" ;
+	rr:class etg:Shop_GID-23209 ;
+	rr:template "{uri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_83a7c943-0ade-4404-a1be-17bf6ebb829b rr:predicate etg:has_isLocatedIn_GID-113597 .
+
+km-dev:RefObjectMap_3a4a0943-44a2-4197-b351-4722f70e3b30 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_15a18f5d-a9b8-424e-b83f-7735caf36cd9 ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap km-dev:RefObjectMap_3a4a0943-44a2-4197-b351-4722f70e3b30 .
+
+km-dev:PredicateObjectMap_83a7c943-0ade-4404-a1be-17bf6ebb829b rr:objectMap km-dev:RefObjectMap_3a4a0943-44a2-4197-b351-4722f70e3b30 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_83a7c943-0ade-4404-a1be-17bf6ebb829b .
+
+km-dev:PredicateObjectMap_83a7c943-0ade-4404-a1be-17bf6ebb829b a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_83a7c943-0ade-4404-a1be-17bf6ebb829b .
+
+km-dev:PredicateObjectMap_99b543e7-e718-457f-9b4c-397c1c3d05a7 rr:predicate etg:has_wikidataIdentifier_GID-39085 .
+
+_:node1k9mtmnrox4 rr:column "has_wikidataIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox4 .
+
+km-dev:PredicateObjectMap_99b543e7-e718-457f-9b4c-397c1c3d05a7 rr:objectMap _:node1k9mtmnrox4 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_99b543e7-e718-457f-9b4c-397c1c3d05a7 .
+
+km-dev:PredicateObjectMap_99b543e7-e718-457f-9b4c-397c1c3d05a7 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_99b543e7-e718-457f-9b4c-397c1c3d05a7 .
+
+km-dev:PredicateObjectMap_59a2c1ff-7e1a-4d8c-aeb9-f0cee722ce80 rr:predicate etg:has_sourceIdentifier_GID-39085 .
+
+_:node1k9mtmnrox5 rr:column "has_sourceIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox5 .
+
+km-dev:PredicateObjectMap_59a2c1ff-7e1a-4d8c-aeb9-f0cee722ce80 rr:objectMap _:node1k9mtmnrox5 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_59a2c1ff-7e1a-4d8c-aeb9-f0cee722ce80 .
+
+km-dev:PredicateObjectMap_59a2c1ff-7e1a-4d8c-aeb9-f0cee722ce80 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_59a2c1ff-7e1a-4d8c-aeb9-f0cee722ce80 .
+
+km-dev:PredicateObjectMap_17dd1292-a162-43f8-be0c-5b849f176e13 rr:predicate etg:has_source_GID-35781 .
+
+_:node1k9mtmnrox6 rr:column "has_source_GID-35781" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox6 .
+
+km-dev:PredicateObjectMap_17dd1292-a162-43f8-be0c-5b849f176e13 rr:objectMap _:node1k9mtmnrox6 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_17dd1292-a162-43f8-be0c-5b849f176e13 .
+
+km-dev:PredicateObjectMap_17dd1292-a162-43f8-be0c-5b849f176e13 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_17dd1292-a162-43f8-be0c-5b849f176e13 .
+
+km-dev:PredicateObjectMap_b3ef1075-be13-4e6a-b13a-7c460b8737d7 rr:predicate etg:has_phone_GID-34494 .
+
+_:node1k9mtmnrox7 rr:column "has_phone_GID-34494" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox7 .
+
+km-dev:PredicateObjectMap_b3ef1075-be13-4e6a-b13a-7c460b8737d7 rr:objectMap _:node1k9mtmnrox7 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_b3ef1075-be13-4e6a-b13a-7c460b8737d7 .
+
+km-dev:PredicateObjectMap_b3ef1075-be13-4e6a-b13a-7c460b8737d7 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_b3ef1075-be13-4e6a-b13a-7c460b8737d7 .
+
+km-dev:PredicateObjectMap_fa4d5849-2fbb-4d2e-a1b7-79c270d3244e rr:predicate etg:has_longitude_GID-46270 .
+
+_:node1k9mtmnrox8 rr:column "has_longitude_GID-46270" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox8 .
+
+km-dev:PredicateObjectMap_fa4d5849-2fbb-4d2e-a1b7-79c270d3244e rr:objectMap _:node1k9mtmnrox8 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_fa4d5849-2fbb-4d2e-a1b7-79c270d3244e .
+
+km-dev:PredicateObjectMap_fa4d5849-2fbb-4d2e-a1b7-79c270d3244e a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_fa4d5849-2fbb-4d2e-a1b7-79c270d3244e .
+
+km-dev:PredicateObjectMap_fd42f263-6ebb-4513-ad66-e7dcbf16c58f rr:predicate etg:has_latitude_GID-46263 .
+
+_:node1k9mtmnrox9 rr:column "has_latitude_GID-46263" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox9 .
+
+km-dev:PredicateObjectMap_fd42f263-6ebb-4513-ad66-e7dcbf16c58f rr:objectMap _:node1k9mtmnrox9 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_fd42f263-6ebb-4513-ad66-e7dcbf16c58f .
+
+km-dev:PredicateObjectMap_fd42f263-6ebb-4513-ad66-e7dcbf16c58f a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_fd42f263-6ebb-4513-ad66-e7dcbf16c58f .
+
+km-dev:PredicateObjectMap_88975b98-0e5a-443f-a825-374d9046079d rr:predicate etg:has_openingHours_OSM-opening_hours .
+
+_:node1k9mtmnrox10 rr:column "has_openingHours_OSM-opening_hours" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox10 .
+
+km-dev:PredicateObjectMap_88975b98-0e5a-443f-a825-374d9046079d rr:objectMap _:node1k9mtmnrox10 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_88975b98-0e5a-443f-a825-374d9046079d .
+
+km-dev:PredicateObjectMap_88975b98-0e5a-443f-a825-374d9046079d a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_88975b98-0e5a-443f-a825-374d9046079d .
+
+km-dev:PredicateObjectMap_72910481-9b2e-472b-a89e-66c476cbcaf3 rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtmnrox11 rr:column "has_name_GID-2@mn" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "mn" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox11 .
+
+km-dev:PredicateObjectMap_72910481-9b2e-472b-a89e-66c476cbcaf3 rr:objectMap _:node1k9mtmnrox11 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_72910481-9b2e-472b-a89e-66c476cbcaf3 .
+
+km-dev:PredicateObjectMap_72910481-9b2e-472b-a89e-66c476cbcaf3 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_72910481-9b2e-472b-a89e-66c476cbcaf3 .
+
+km-dev:PredicateObjectMap_008e05f2-0ac4-4ae3-8c45-969e284981c3 rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtmnrox12 rr:column "has_name_GID-2@en" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "en" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox12 .
+
+km-dev:PredicateObjectMap_008e05f2-0ac4-4ae3-8c45-969e284981c3 rr:objectMap _:node1k9mtmnrox12 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_008e05f2-0ac4-4ae3-8c45-969e284981c3 .
+
+km-dev:PredicateObjectMap_008e05f2-0ac4-4ae3-8c45-969e284981c3 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_008e05f2-0ac4-4ae3-8c45-969e284981c3 .
+
+km-dev:PredicateObjectMap_5d947830-b6f8-45af-a6e4-cc680d5d9012 rr:predicate etg:has_identifier_GID-39085 .
+
+_:node1k9mtmnrox13 rr:column "has_identifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasObjectMap _:node1k9mtmnrox13 .
+
+km-dev:PredicateObjectMap_5d947830-b6f8-45af-a6e4-cc680d5d9012 rr:objectMap _:node1k9mtmnrox13 .
+
+km-dev:TriplesMap_cab3881e-fb88-464c-bfe2-7297300f297c rr:predicateObjectMap km-dev:PredicateObjectMap_5d947830-b6f8-45af-a6e4-cc680d5d9012 .
+
+km-dev:PredicateObjectMap_5d947830-b6f8-45af-a6e4-cc680d5d9012 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_5d947830-b6f8-45af-a6e4-cc680d5d9012 .
+
+km-dev:TriplesMap_15a18f5d-a9b8-424e-b83f-7735caf36cd9 a rr:TriplesMap .
+
+_:node1k9mtmnrox1 km-dev:hasTriplesMap km-dev:TriplesMap_15a18f5d-a9b8-424e-b83f-7735caf36cd9 .
+
+km-dev:TriplesMap_15a18f5d-a9b8-424e-b83f-7735caf36cd9 km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox14 rr:tableName "Shop_GID-23209.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtmnrox1 .
+
+_:node1k9mtmnrox1 km-dev:hasLogicalTable _:node1k9mtmnrox14 .
+
+km-dev:TriplesMap_15a18f5d-a9b8-424e-b83f-7735caf36cd9 rr:logicalTable _:node1k9mtmnrox14 ;
+	rr:subjectMap _:node1k9mtmnrox15 .
+
+_:node1k9mtmnrox1 km-dev:hasSubjectMap _:node1k9mtmnrox15 .
+
+_:node1k9mtmnrox15 km-dev:isPartOfMapping _:node1k9mtmnrox1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Entity_GID_11" ;
+	rr:class etg:Entity_GID_1 ;
+	rr:template "{has_isLocatedIn_GID-113597_uri}" .

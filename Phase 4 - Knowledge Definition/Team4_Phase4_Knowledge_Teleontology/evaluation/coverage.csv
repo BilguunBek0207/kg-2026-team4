@@ -1,0 +1,7 @@
+measure,formula,matched,total,coverage
+Teleontology vs CQs - ETypes,Cov_E(CQ_E),9,9,1.00
+Teleontology vs CQs - properties,Cov_p(CQ_p),25,25,1.00
+Teleontology vs reference ontologies - ETypes,Cov_E(RO_E),10,12,0.83
+Teleontology vs reference ontologies - properties,Cov_p(RO_p),7,9,0.78
+ETypes with an exact/close reference match,|T_E aligned| / |T_E|,54,62,0.87
+Properties with an exact/close reference match,|T_p aligned| / |T_p|,30,44,0.68

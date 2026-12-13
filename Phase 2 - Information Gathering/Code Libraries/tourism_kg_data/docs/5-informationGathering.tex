@@ -1,0 +1,210 @@
+\section{Information Gathering}
+\label{sec:infogathering}
+This section documents Phase~2 of iTelos. Its goal is to collect the data and knowledge resources selected in Section~\ref{sec:resources}, assess them against the competency questions (Table~\ref{tab:cqs}) and the ER model (Figure~\ref{fig:er}), and prepare a \emph{standard dataset}: cleaned and formatted files, one per EType, whose property names follow the ER model and whose records carry provenance. The section describes the process (Section~\ref{sec:ig-process}), the resources actually used (Section~\ref{sec:ig-sources}), collection (Section~\ref{sec:ig-collection}), the data produced by the team (Section~\ref{sec:ig-production}), cleaning (Section~\ref{sec:ig-cleaning}), formatting and standardisation (Section~\ref{sec:ig-standard}), the resulting dataset (Section~\ref{sec:ig-dataset}), and its evaluation against the CQs (Section~\ref{sec:ig-coverage}).
+
+\subsection{Process}
+\label{sec:ig-process}
+Dataset preparation was implemented as a reproducible Python pipeline (\texttt{run\_all.py}), so that every step can be repeated when sources are updated:
+\begin{enumerate}
+\item \textbf{Resource assessment}: each CQ was traced to the ETypes and properties it needs, and each source was checked for coverage, format, licence and accessibility.
+\item \textbf{Collection}: one script per source downloads the data; original files are kept unchanged in \texttt{data/raw/} and every download is logged (URL, files, rows, UTC time) in \texttt{retrieval\_log.json}.
+\item \textbf{Cleaning}: errors are corrected, duplicates removed and mixed tables split; every change is recorded in \texttt{corrections\_log.csv}.
+\item \textbf{Integration}: records are linked to their soum and aimag (\emph{is located in}), to geographic features (\emph{is situated at}), and merged across sources.
+\item \textbf{Formatting and export}: one UTF-8 CSV file per EType in \texttt{data/standard/}, with a data dictionary, dataset summary, quality report and CQ coverage in \texttt{docs/}.
+\end{enumerate}
+
+\subsection{Resources used}
+\label{sec:ig-sources}
+Table~\ref{tab:ig-sources} updates the initial data sources of Table~\ref{tab:datasrc} with the decisions taken during this phase. Two sources were added: \emph{geoBoundaries}, because ready-made aimag and soum polygons are needed for the point-in-polygon assignment, and \emph{Natural Earth}, which provides the major lakes, rivers and mountain ranges in a single clean file. For OpenStreetMap the Overpass API replaces the Geofabrik PBF extract, because it returns only the tagged objects needed for our ETypes, with a centre point for every way and relation. The knowledge resources of Table~\ref{tab:knowres} are unchanged and will be used in Phase~3.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|p{2.8cm}|p{3.8cm}|p{1.4cm}|p{1.6cm}|p{2.4cm}|p{2.2cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Source} & \color{white}\textbf{Content used} & \color{white}\textbf{Format} & \color{white}\textbf{License} & \color{white}\textbf{ETypes} & \color{white}\textbf{Status} \\ \hline
+geoBoundaries gbOpen MNG (ADM1, ADM2) & Polygons of 21 aimags, Ulaanbaatar and 339 soums/districts & GeoJSON & CC BY 4.0 & AdministrativeUnit & Collected \\ \hline
+Natural Earth 1:10m & Lakes, rivers, mountain ranges, deserts (clipped to Mongolia) & GeoJSON & Public domain & GeographicFeature & Collected \\ \hline
+Team sheet (\texttt{placeandresort.csv}) & 50 ger camps and resorts at 10 destinations: type, capacity, season & CSV & Team-produced & Accommodation, TouristAttraction & Collected, cleaned \\ \hline
+OpenStreetMap (Overpass API) & Accommodation, attractions, restaurants, fuel stations, natural features, protected areas & JSON & ODbL 1.0 & Accommodation, ServicePoint, TouristAttraction, GeographicFeature & Script ready; servers unavailable \\ \hline
+GeoNames MN dump & Lakes, mountains, peaks, rivers, springs, monasteries & TSV & CC BY 4.0 & GeographicFeature, AdministrativeUnit & Script ready \\ \hline
+Wikidata (SPARQL) & Attractions, protected areas, heritage sites, QIDs and Mongolian labels & JSON & CC0 & TouristAttraction, GeographicFeature & Script ready \\ \hline
+NSO 1212.mn & Aimag/soum codes and tourism statistics & XLSX & NSO terms & AdministrativeUnit & Manual export (optional) \\ \hline
+\end{tabular}
+\caption{Data sources used in Information Gathering}
+\label{tab:ig-sources}
+\end{table}
+
+\subsection{Data collection}
+\label{sec:ig-collection}
+Each source has its own script (\texttt{scripts/}). The scripts use retries and polite delays, store the raw responses unchanged, and record provenance.
+\begin{itemize}
+\item \texttt{fetch\_boundaries.py} downloads the simplified ADM1 and ADM2 GeoJSON files (22 + 339 polygons).
+\item \texttt{fetch\_naturalearth.py} downloads six global layers and keeps only the features that intersect Mongolia (303 features: 18 lakes, 7 river lines, 11 regions, 24 populated places, 242 road segments, 1 airport). Ranges lying mostly outside Mongolia (Sayan, Khingan, Tannu-Ola) are dropped during cleaning.
+\item \texttt{fetch\_osm.py} runs eight Overpass QL queries over the area of Mongolia, for example:
+\begin{lstlisting}[basicstyle=\ttfamily\scriptsize,breaklines=true,frame=single]
+[out:json][timeout:300];
+area["ISO3166-1"="MN"][admin_level=2]->.mn;
+( nwr["tourism"~"^(hotel|motel|guest_house|hostel|camp_site|chalet|alpine_hut)$"](area.mn);
+  nwr["leisure"="resort"](area.mn); );
+out center tags;
+\end{lstlisting}
+\item \texttt{fetch\_geonames.py} downloads \texttt{MN.zip}, the admin-1 codes and the feature-code list.
+\item \texttt{fetch\_wikidata.py} queries 20 classes (lake, mountain, river, waterfall, hot spring, national park, protected area, monastery, museum, archaeological site, \dots) restricted to \texttt{wdt:P17 wd:Q711} with coordinates, Mongolian and English labels.
+\end{itemize}
+The boundary and Natural Earth data were collected on 19~November~2026. The OSM, GeoNames and Wikidata scripts were tested on sample responses. During the collection window the public Overpass servers returned errors (HTTP 502/504, \lq\lq{}server too busy''), so these three sources will be loaded by re-running the pipeline. The build step skips a missing source with a warning, so no code change is needed when they are added.
+
+\subsection{Data produced by the team}
+\label{sec:ig-production}
+As planned in Section~\ref{sec:dataproduction}, the team acts as data producer for information that is missing from open sources. All records were collected on 19~November~2026 and carry the URL of their source and the collection date.
+\begin{itemize}
+\item \textbf{Accommodation attributes}: 50 ger camps and resorts in 7 aimags (Umnugovi 14, Tuv 10, Arkhangai 6, Dundgovi 6, Khuvsgul 5, Bayan-Ulgii 5, Uvurkhangai 4), with type, capacity and operating season, grouped by the attraction they serve. The sheet extends beyond the pilot aimags (Khuvsgul, Arkhangai, Tuv) to the main Gobi and western destinations. For three Khuvsgul camps (Toilogt, Nature's Door, Blue Pearl) the soum (Alag-Erdene) was taken from the address published in their public listings.
+\item \textbf{Tour routes and route stops} (TourRoute, RouteStop; CQ3): two itineraries published by tour operators, both starting in Ulaanbaatar: a 20-day tour from Khuvsgul to the Gobi (16 stops) and a 10-day central Mongolia tour (5 stops). Days without a tourist attraction (arrival, city tour, departure) are not recorded as stops. Five attractions visited by the routes (Amarbayasgalant, Uran Togoo, Tovkhon, Baga Gazriin Chuluu, Erdene Zuu) were added to \texttt{tourist\_attraction.csv}.
+\item \textbf{Activity offers} (ActivityOffer; CQ5, CQ7): 9 summer offers of 3 camps at Khuvsgul Lake (horse riding, boating/kayaking, fishing, hiking), taken from the camps' public listings. Prices are recorded only where the camp publishes them (e.g.\ horse riding 8~USD per hour, boat tour from 12~USD); otherwise the price is left empty and \texttt{price\_note} explains why.
+\item \textbf{Administrative location assignments}: generated automatically by point-in-polygon (Section~\ref{sec:ig-standard}).
+\end{itemize}
+
+\subsection{Data cleaning}
+\label{sec:ig-cleaning}
+Inspection of the team sheet showed that accommodation and geographic-feature attributes were mixed in one row, there were no identifiers or coordinates, 12 different free-text accommodation labels, the season was stored as text, the phone numbers had no recorded source, and two records contained factual errors. Table~\ref{tab:ig-cleaning} lists the actions taken.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|p{6cm}|p{9.6cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Issue} & \color{white}\textbf{Action} \\ \hline
+Tsenkher Hot Spring Resort listed under Orkhon Valley (Uvurkhangai) & Linked to a new attraction \lq\lq{}Tsenkher Hot Spring'' in Arkhangai. \\ \hline
+\lq\lq{}Secret of Ongi'' camp listed under Khongoryn Els (Umnugovi) & Linked to \lq\lq{}Ongi Monastery'' in Dundgovi. \\ \hline
+Terelj point falls inside the Ulaanbaatar polygon; sheet says Tuv & Spatial result kept and flagged for review (Gorkhi-Terelj spans the border). \\ \hline
+Accommodation and feature attributes in one row & Split into \texttt{accommodation.csv} and \texttt{tourist\_attraction.csv}. \\ \hline
+12 free-text accommodation labels & Mapped to a controlled \texttt{accommodation\_type} (Tourist Camp 33, Resort 12, Lodge 4, Homestay 1); original label kept as \texttt{accommodation\_subtype}. \\ \hline
+Season stored as text (\lq\lq{}May - Oct'') & \texttt{open\_season} in the form \texttt{MM-MM} (\lq\lq{}Year-round'' becomes \texttt{01-12}). \\ \hline
+Phone numbers without a source & Moved to \texttt{phone\_unverified}; records marked \texttt{verified = False}. \\ \hline
+Attractions without coordinates & Approximate WGS84 coordinates added; marked \texttt{coordinate\_quality = approximate}. \\ \hline
+\end{tabular}
+\caption{Cleaning actions on the team data (full list in \texttt{corrections\_log.csv})}
+\label{tab:ig-cleaning}
+\end{table}
+
+\noindent For the open sources, cleaning consists of keeping only features inside Mongolia, removing unnamed objects, and removing duplicates across sources: two records are merged when they share a Wikidata QID, or when they have the same type and a matching name within 0.3--2~km. The source priority is team data, Wikidata, GeoNames, Natural Earth, OSM.
+
+\subsection{Formatting and standardisation}
+\label{sec:ig-standard}
+All files follow the same conventions:
+\begin{itemize}
+\item UTF-8 CSV, one file per EType, one row per entity; property names are those of the ER model, followed by auxiliary columns for names, provenance and quality flags.
+\item Identifiers: ISO~3166-2 codes for aimags and the capital (e.g.\ \texttt{MN-041} Khuvsgul), and prefixed identifiers for the other ETypes (\texttt{SUM-}, \texttt{FEA-}, \texttt{ATR-}, \texttt{ACC-}, \texttt{SRV-}, \texttt{ACT-}).
+\item Coordinates in WGS84 decimal degrees (\texttt{latitude}, \texttt{longitude}); elevation in metres; area in km\textsuperscript{2}; seasons as months.
+\item Names: \texttt{name} in English or Latin script (MNS~5217 transliteration when only Cyrillic is available) and \texttt{name\_mn} in Cyrillic, which prepares the multiple-spelling problem for Phase~3.
+\item Controlled values for \texttt{level}, \texttt{feature\_type}, \texttt{attraction\_type}, \texttt{accommodation\_type}, \texttt{service\_type} and \texttt{activity\_category}, mapped from OSM tags, GeoNames feature codes, Wikidata classes and Natural Earth classes.
+\item Relationships of the ER model as foreign keys: \texttt{part\_of\_unit\_id} (\emph{is part of}), \texttt{located\_in\_unit\_id} (\emph{is located in}, the soum when known, otherwise the aimag), \texttt{situated\_at\_feature\_id} (\emph{is situated at}).
+\item \emph{is located in} is computed by point-in-polygon on the geoBoundaries polygons (Shapely STRtree); soums are assigned to aimags by their representative point. geoBoundaries replaces the OSM boundaries planned in Section~\ref{sec:dataproduction}, because it is a clean, versioned polygon file.
+\item Provenance on every record: \texttt{source} and \texttt{source\_id}.
+\item Derived values (distances, counts, densities) are not stored, in line with the ER model; they are computed at query time.
+\end{itemize}
+
+\subsection{Resulting standard dataset}
+\label{sec:ig-dataset}
+Table~\ref{tab:ig-dataset} summarises the standard dataset. Supporting tables that are not ETypes of the ER model (settlements, the generalised road network, distance tables) are kept in \texttt{data/interim/} for possible later use. The dataset is delivered in CSV, JSON and GeoJSON, with a Frictionless \texttt{datapackage.json} that declares the primary and foreign keys; a check of all foreign keys found no dangling references.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|p{3.6cm}|p{3.1cm}|c|p{7.3cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{File} & \color{white}\textbf{EType} & \color{white}\textbf{Rows} & \color{white}\textbf{Content} \\ \hline
+administrative\_unit.csv & AdministrativeUnit & 361 & 21 aimags, Ulaanbaatar, 330 soums and 9 districts, with level, code, area and \emph{is part of}; soum names normalised from the source romanisation (e.g.\ Xanx $\rightarrow$ Khankh) \\ \hline
+geographic\_feature.csv & GeographicFeature & 24 & 13 lakes, 6 rivers, 3 mountain ranges, 1 desert, 1 plateau, with Wikidata QIDs \\ \hline
+tourist\_attraction.csv & TouristAttraction & 17 & Key attractions (Khuvsgul Lake, Terelj, Khongoryn Els, Orkhon Waterfall, Erdene Zuu, \dots) located in soum and aimag \\ \hline
+accommodation.csv & Accommodation & 50 & Ger camps and resorts with type, capacity, season and aimag \\ \hline
+activity.csv & Activity & 18 & Activity vocabulary (hiking, horse riding, camel riding, fishing, kayaking, \dots) in 6 categories \\ \hline
+service\_point.csv & ServicePoint & 0 & Schema ready; to be filled from OSM \\ \hline
+activity\_offer.csv & ActivityOffer & 9 & Summer offers of 3 Khuvsgul camps, with price, provider and place (\emph{takes place at}) \\ \hline
+tour\_route.csv & TourRoute & 2 & Published itineraries starting in Ulaanbaatar (\emph{starts at}) \\ \hline
+route\_stop.csv & RouteStop & 21 & Ordered stops with day number and visited attraction \\ \hline
+\end{tabular}
+\caption{Standard dataset (\texttt{data/standard/})}
+\label{tab:ig-dataset}
+\end{table}
+
+\noindent The metadata in \texttt{docs/} consists of \texttt{data\_dictionary.csv} (every property with description and example), \texttt{dataset\_summary.csv}, \texttt{quality\_report.md} (completeness of each property), \texttt{corrections\_log.csv} and \texttt{cq\_coverage.csv}.
+
+
+\subsection{Evaluation against the competency questions}
+\label{sec:ig-coverage}
+To check that the dataset and the revised ER model (Section~\ref{sec:er-revision}) really answer the CQs, the standard dataset was converted into a first OWL/RDF version of the graph (502 individuals, 6\,209 triples), which the HermiT reasoner found consistent. Each CQ was then written as a SPARQL query. For each CQ, the expected result was written down \emph{before} the query was run, using the sources; the actual result is the output of the query. Table~\ref{tab:ig-eval} compares the two; all queries are in \texttt{ontology/cq/cq\_queries.rq} and the full outputs in \texttt{cq\_results.md}.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|c|p{5.2cm}|p{6.6cm}|p{1.8cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{CQ} & \color{white}\textbf{Expected result} & \color{white}\textbf{Actual result} & \color{white}\textbf{Status} \\ \hline
+CQ1 & Khuvsgul Lake, in a soum of Khuvsgul aimag & 1 row: Khuvsgul Lake (Lake), Khankh soum & Answered \\ \hline
+CQ2 & The 5 camps listed at Khuvsgul Lake & 5 rows: Toilogt (120), Nature's Door (90), Ashihai (80), Khuvsgul Eco Tour (75), Blue Pearl (60), with type and season & Answered \\ \hline
+CQ3 & TR-01 (20 days, 16 stops) and TR-02 (10 days, 5 stops), both from Ulaanbaatar & 21 rows: both routes with days, stop order, day number and attraction, in order (Table~\ref{tab:ig-cq3}) & Answered \\ \hline
+CQ4 & The 5 camps at Terkhiin Tsagaan Lake plus restaurants and fuel stations & 5 rows: the 5 camps; no service points (OSM not loaded) & Partial \\ \hline
+CQ5 & Nature's Door (90) and Blue Pearl (60), Alag-Erdene soum & 2 rows: Nature's Door 90, Blue Pearl 60, Alag-Erdene & Answered \\ \hline
+CQ6 & A count per aimag and feature type & 15 rows, e.g.\ Uvs 4 lakes, Khuvsgul 3 lakes and 1 river; major features only & Partial \\ \hline
+CQ7 & Horse riding, boating/kayaking, fishing, hiking by 3 camps; prices where published & 9 rows (Table~\ref{tab:ig-cq7}) & Answered \\ \hline
+CQ8 & Umnugovi has most accommodations; ratio per attraction for each aimag & 7 rows: Umnugovi 14 accommodations / 3 attractions, Tuv 10 / 1, \dots; 0 service points & Partial \\ \hline
+\end{tabular}
+\caption{Expected and actual results of the competency-question queries}
+\label{tab:ig-eval}
+\end{table}
+
+\noindent Example query for CQ7. The \emph{takes place at} relationship added in Section~\ref{sec:er-revision} links each offer to the lake, and \emph{offered by} (inverse of \emph{provides}) gives the provider:
+\begin{lstlisting}[basicstyle=\ttfamily\scriptsize,breaklines=true,frame=single]
+SELECT ?activity ?provider ?price ?currency WHERE {
+  ?lake a mt:Lake ; rdfs:label "Khuvsgul Nuur"@en .
+  ?o mt:takesPlaceAt ?lake ; mt:season "summer" ;
+     mt:ofActivity/rdfs:label ?activity ; mt:offeredBy/rdfs:label ?provider .
+  OPTIONAL { ?o mt:price ?price ; mt:currency ?currency } }
+ORDER BY ?activity ?provider
+\end{lstlisting}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|p{3.6cm}|p{4.2cm}|p{2cm}|p{5.2cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Activity} & \color{white}\textbf{Provider} & \color{white}\textbf{Price} & \color{white}\textbf{Source note} \\ \hline
+Boating / Kayaking & Blue Pearl Ger Camp & 12 USD & boat tour 12--25 USD by destination \\ \hline
+Boating / Kayaking & Nature's Door Camp & -- & price not published \\ \hline
+Boating / Kayaking & Toilogt Eco Ger Camp & -- & price not published \\ \hline
+Fishing & Blue Pearl Ger Camp & 0 USD & free \\ \hline
+Hiking & Blue Pearl Ger Camp & 0 USD & free \\ \hline
+Hiking & Nature's Door Camp & -- & listed activity \\ \hline
+Horse Riding & Blue Pearl Ger Camp & 8 USD & per hour (25 USD per day) \\ \hline
+Horse Riding & Nature's Door Camp & -- & price not published \\ \hline
+Horse Riding & Toilogt Eco Ger Camp & -- & price not published \\ \hline
+\end{tabular}
+\caption{Actual result of CQ7: activities at Khuvsgul Lake in summer}
+\label{tab:ig-cq7}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|p{5.4cm}|c|c|c|p{5cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Route} & \color{white}\textbf{Days} & \color{white}\textbf{Stop} & \color{white}\textbf{Day} & \color{white}\textbf{Attraction} \\ \hline
+\multirow{5}{5.4cm}{Active Tour in Central Mongolia (TR-02)} & \multirow{5}{*}{10} & 1 & 3 & Terelj Valley \& Granite Rocks \\ \cline{3-5}
+ & & 2 & 4 & Hustai Mountains \\ \cline{3-5}
+ & & 3 & 6 & Orkhon Valley \& Waterfall \\ \cline{3-5}
+ & & 4 & 7 & Tovkhon Monastery \\ \cline{3-5}
+ & & 5 & 8 & Erdene Zuu Monastery \\ \hline
+\multirow{4}{5.4cm}{Mongolia's natural splendors (TR-01)} & \multirow{4}{*}{20} & 1 & 2 & Amarbayasgalant Monastery \\ \cline{3-5}
+ & & 2 & 3 & Uran Togoo Volcano \\ \cline{3-5}
+ & & 3--4 & 4--5 & Khuvsgul Lake \\ \cline{3-5}
+ & & \dots & \dots & \dots\ (16 stops, ending at Terelj on day 18) \\ \hline
+\end{tabular}
+\caption{Actual result of CQ3 (abridged): routes from Ulaanbaatar and their ordered stops}
+\label{tab:ig-cq3}
+\end{table}
+
+\noindent Five CQs are fully answered and three are partially answered. Every partial answer is caused by a source that has not yet been loaded (OSM service points, GeoNames minor features), not by the model: the queries are already written and return complete results as soon as these rows are added.
+
+\subsection{Open issues}
+\begin{itemize}
+\item \textbf{Large point sources.} OSM, GeoNames and Wikidata must still be loaded by running the pipeline on a machine with access to these services. This is needed for CQ4, CQ6 and CQ8 and for camp coordinates (the 20~km filter in CQ2).
+\item \textbf{More team data.} Two routes and 9 offers prove that CQ3, CQ5 and CQ7 work. More operators and camps (especially in Arkhangai and Tuv) are needed for representative answers.
+\item \textbf{Verification.} Team accommodation records have no coordinates and unverified phone numbers; coordinates of attractions are approximate.
+\item \textbf{Resolution.} Natural Earth contains only major features, so CQ6 counts are currently a lower bound.
+\item \textbf{Names.} Spellings differ between sources (Khuvsgul, Khövsgöl, Hovsgol); this will be addressed in Phase~3 (Language Definition).
+\end{itemize}

@@ -1,0 +1,11 @@
+{
+ "entities": 13647,
+ "identifier unique": true,
+ "duplicate identifiers": 0,
+ "identifying-set groups with >1 entity": 20,
+ "entities matched by identifying set": 25,
+ "entities with a Wikidata QID": 1849,
+ "QIDs shared by >1 entity": 2,
+ "attraction-feature pairs (same name and soum)": 14,
+ "of which already linked by has_isSituatedAt": 11
+}

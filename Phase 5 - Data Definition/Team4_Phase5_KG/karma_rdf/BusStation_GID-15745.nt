@@ -1,0 +1,719 @@
+<https://w3id.org/kge-mn/tourism/resource/SUM-299> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07529> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-299> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07529> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.89917"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07529> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07529> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/1239632938"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07529> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "ТЗЦ III"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07529> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.86776"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07529> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07529> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "TZTs III"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07529> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07529"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07530> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07530> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Микро автобус"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07530> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07530"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07530> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/1268520486"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-069> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07530> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.90866"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07530> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.94739"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07530> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-069> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07530> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07530> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Naraan tuul Market"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SUM-299> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07536> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/2304796410"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07536> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.9148"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07536> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07536"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07536> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-299> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07536> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.89934"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07536> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khurd khoroolol"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07536> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07536> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07536> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Хурд хороолол"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07583> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Тээврийн товчоо"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-304> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07583> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/3811384581"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07583> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07583> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07583> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-304> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07583> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Teevriin tovchoo"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07583> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07583"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07583> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "104.40472"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07583> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.59188"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07584> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07584> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07584> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dunjingarav zogsool"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-069> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07584> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-069> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07584> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.90502"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07584> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.94646"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07584> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Дүнжингарав зогсоол"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07584> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07584"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07584> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/3894566063"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07585> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Гэмтэлийн эмнэлэг"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07585> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Gemteliin emneleg"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-053> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07585> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07585> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-053> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07585> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.85914"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07585> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07585> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07585"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07585> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/3901498601"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07585> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.9214"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07586> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07586> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "17-р сургуулийн буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07586> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.94867"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07586> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07586"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07586> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07586> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.9137"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07586> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/3901552153"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07586> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-116> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07586> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "17-r surguuliin buudal"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07587> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Автобусны буудлын эцэс"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07587> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07587> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "107.24608"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07587> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.76712"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07587> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-200> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07587> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Avtobusny buudlyn etses"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07587> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07587> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07587"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07587> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/3910407332"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-200> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07588> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07588> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/3910660990"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07588> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Avtobusny buudal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07588> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07588> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "108.36697"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07588> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.35576"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07588> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Автобусны буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-257> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07588> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-257> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07588> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07588"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07590> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4226049810"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07590> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Murun Bus Station"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07590> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "100.17111"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-195> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07590> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-195> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07590> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07590> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07590> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.6358"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07590> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07590"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07591> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-305> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-305> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07591> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07591> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4274763889"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07591> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "102.82451"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07591> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Kharkhorin bus terminal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07591> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07591"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07591> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.19883"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07591> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07592> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07592> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4504820495"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07592> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07592> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "50.23668"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-259> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07592> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07592"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07592> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Zogsool"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07592> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.20039"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07592> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Зогсоол"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07592> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-259> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07593> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4656568289"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07593> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.89727"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07593> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khunnu khoroolol"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-299> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07593> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.92032"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07593> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07593> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-299> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07593> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07593"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07593> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07593> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Хүннү хороолол"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07594> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-112> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07594> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.6384"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07594> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "saldag"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07594> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4676379097"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07594> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "108.45586"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07594> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07594> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "салдаг"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-112> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07594> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07594> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07594"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07595> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07595> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07595> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4676412095"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07595> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.6219"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07595> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07595"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07595> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "108.48291"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-112> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07595> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "даваа"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07595> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "davaa"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07595> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-112> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07596> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4676413993"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07596> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.62306"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07596> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07596"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-112> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07596> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07596> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "oroi"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07596> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "орой"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07596> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-112> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07596> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07596> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "108.48079"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07597> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "овоо"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07597> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07597> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07597> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "108.46918"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07597> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07597"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07597> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.62663"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-112> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07597> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "ovoo"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07597> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4676413994"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07597> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-112> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07598> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07598"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07598> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "113.27863"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07598> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "bus station"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07598> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07598> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-021> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07598> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07598> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "avtubosni budal"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07598> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4690120493"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07598> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.68238"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07599> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07599"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07599> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4700704690"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07599> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Privet mini buses"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-264> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07599> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-264> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07599> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07599> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.98341"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07599> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "92.07795"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07599> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07600> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07600> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.97058"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07600> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07600"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07600> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-210> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07600> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Private vans"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07600> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-210> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07600> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "89.97225"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07600> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/4715971690"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07601> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.87707"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07601> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Зайсангийн автобусны эцсийн зогсоол"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07601> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Zaisan the last stop"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-299> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07601> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07601> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07601"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07601> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/5093488523"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07601> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07601> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.91165"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07601> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-299> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07602> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.97834"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07602> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-069> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-069> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07602> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/5206639524"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07602> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07602> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07602"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07602> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07602> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Зүүн аймгуудын авто вокзал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07602> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.91287"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07602> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Zuun aimguudyn avto vokzal"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07603> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07603"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07603> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07603> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "111.0984"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07603> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07603> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Sainshand"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07603> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/5284140924"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07603> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "44.4411"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-146> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07603> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Сайншанд"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07603> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-146> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07604> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07604"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07604> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "\"Baruun-Urt, Sukhbaatar\""@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07604> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/5835597785"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07604> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.68254"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07604> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07604> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07604> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-021> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07604> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "113.27858"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07605> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "92.07936"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07605> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Хот хоорондын авто вогзал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07605> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07605"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-264> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07605> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07605> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/5839170285"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07605> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07605> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bus to UB"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07605> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-264> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07605> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.97353"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07606> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/5898170387"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-264> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07606> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "bus terminal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07606> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07606> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07606> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.97329"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07606> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07606"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07606> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "92.07923"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07606> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-264> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07607> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07607> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Burugan to China Qinghe international bus CNY40"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-088> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07607> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "91.54536"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07607> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-088> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07607> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.09207"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07607> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07607> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6099168485"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07607> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07607"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07608> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6101665988"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07608> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "91.64598"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-176> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07608> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.9981"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07608> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07608> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-176> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07608> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "\"share taxi station （Altai,Burugan etc）Altai MNT25000〜35000 Burugan MNT30000〜40000\""@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07608> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07608> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07608"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07609> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-176> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07609> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-176> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07609> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "91.64596"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07609> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07609"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07609> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Share Taxi Station to Altai「Mongol」 or other"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07609> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.99789"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07609> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07609> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6101677585"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07609> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Алтай таксины үнийг хуваалц"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07610> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6103197385"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07610> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.99788"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07610> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07610"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-176> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07610> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "91.64596"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07610> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "share taxi station Altai 40000 Burugan 40000"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07610> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07610> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-176> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07610> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07611> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "96.25198"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07611> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Хот хоорондын зорчигч тээврийн төв"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07611> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07611> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07611> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-327> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07611> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6105056618"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07611> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khot khoorondyn zorchigch teevriin tuv"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-327> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07611> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07611"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07611> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.37449"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07612> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.18848"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07612> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-066> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07612> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bus station to Ulanbator or other"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07612> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07612> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "100.71691"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07612> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07612> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6112684585"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07612> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07612"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-066> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07613> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6114615287"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07613> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-014> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07613> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07613> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "To kharkorin Bus Station MNT13000 USD5 Time 15:00"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07613> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.26822"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07613> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Xархорин"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07613> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07613> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07613"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07613> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "102.77286"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07614> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "To kharkorin MNT13200 Time 15:00"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07614> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-014> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07614> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07614> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "102.77293"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07614> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07614"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07614> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.26823"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07614> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6118874786"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07614> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07615> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.71744"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07615> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bus Station To China"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-331> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07615> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-331> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07615> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07615"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07615> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "111.90879"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07615> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07615> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07615> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6146476285"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07616> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6469155585"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07616> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.87987"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-299> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07616> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-299> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07616> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07616> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.89384"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07616> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07616> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07616"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07616> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Лавай авто буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07616> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Lavai bus terminal"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07617> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-179> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07617> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.58175"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07617> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07617> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6573657286"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07617> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "99.35228"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07617> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07617"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07617> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07617> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bus station - Russian van to Moron 5pm 25000"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-179> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07618> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khatgal Bus Station"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07618> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "хатгал автобус буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07618> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6580859387"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07618> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "50.44256"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07618> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07618"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07618> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "100.16373"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07618> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-003> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07618> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07618> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07619> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07619> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.97797"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07619> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6586136785"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07619> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07619> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.91345"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-069> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07619> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07619"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07619> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bayanzurkh Bus Terminal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07619> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Баянзүрх авто вокзал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07619> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-069> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07620> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-167> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-167> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07620> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6587692185"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07620> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.07504"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07620> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07620> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "114.54472"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07620> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07620"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07620> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07620> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Choibalsan Bus Station"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07621> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07621> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.94847"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07621> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "99.53611"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07621> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6706694012"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07621> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07621"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07621> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-251> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07621> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07621> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Minivans"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-251> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07622> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07622> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.58313"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07622> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-179> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07622> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07622> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07622"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07622> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6706694013"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07622> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "99.35128"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07622> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Jargalant Bus Station"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-179> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07623> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-125> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07623> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "104.4231"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07623> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bus station"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07623> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07623"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07623> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.5797"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07623> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Авто тээврийн төв"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-125> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07623> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07623> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07623> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6745595086"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07624> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.85749"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07624> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Gemtel zasal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07624> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07624"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07624> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.9214"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07624> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6897791817"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07624> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Гэмтэл засал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07624> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-255> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-255> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07624> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07624> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07625> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Дэнж"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07625> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-255> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07625> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.85466"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07625> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07625"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07625> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07625> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07625> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.91981"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-255> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07625> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/6897814333"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07625> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Denj"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07626> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07626"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07626> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.94343"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07626> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-339> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07626> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07626> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Уб-Зуунмод"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07626> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.70577"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-339> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07626> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07626> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/7877274186"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07626> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ub-Dzuunmod"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07627> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.90497"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07627> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07627"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07627> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-069> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07627> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/8060715578"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07627> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07627> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Дүнжингарав"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07627> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.94884"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07627> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dunjingarav"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07627> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-069> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07628> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07628"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07628> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-290> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07628> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/8222518924"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07628> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07628> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.73328"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07628> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "96.86288"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07628> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Авто тээврийн товчоо"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07628> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Avto teevriin tovchoo"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07628> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07629> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "96.85362"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07629> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07629> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-290> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07629> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07629> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Автобусны буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07629> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.74771"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07629> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07629"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07629> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Avtobusny buudal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07629> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/8231193865"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07630> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "104.0599"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07630> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.0326"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07630> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-034> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07630> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07630"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07630> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-034> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07630> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07630> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "UB-ER-UB avto vogzal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07630> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/8248219722"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07630> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "УБ-ЭР-УБ авто вогзал"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07631> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07631> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07631"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07631> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/8255107551"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07631> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Avtobus teevriin uilchilgee"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07631> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07631> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "91.64587"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-176> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07631> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.99685"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07631> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-176> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07631> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Автобус тээврийн үйлчилгээ"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07633> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07633> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Хүчит шонхор автобусны буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07633> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07633"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07633> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.94316"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07633> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-116> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07633> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.90369"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07633> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khuchit shonkhor avtobusny buudal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07633> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/8662472576"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07633> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07636> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07636> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Main bus station to UB"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-210> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07636> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-210> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07636> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07636> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "89.96405"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07636> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07636"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07636> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/11182877237"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07636> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.95127"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07637> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.7981"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07637> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07637> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07637> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.91059"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07637> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-255> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07637> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07637"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07637> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/11251277309"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07637> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Зорчигч Тээврийн Төв Bus Terminal"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-255> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07637> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Zorchigch Teevriin Tuv Bus Terminal"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07640> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "\"Avtovokzal \"\"Dragon\"\"\""@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07640> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-255> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07640> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/11924438569"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07640> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.91071"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07640> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07640> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07640> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "\"Автовокзал \"\"Драгон\"\"\""@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07640> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.82038"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-255> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07640> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07640"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07644> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07644> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-125> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07644> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.57691"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07644> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "даланзадгад. автобусны буудал."@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-125> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07644> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07644"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07644> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "dalanzadgad. avtobusny buudal."@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07644> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/12786435301"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07644> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "104.43607"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07644> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07653> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.91125"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07653> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/14028502202"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07653> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.82137"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07653> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07653"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07653> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-255> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07653> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07653> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dragon bus terminal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-255> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07653> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07658> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Modny 2"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07658> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-053> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07658> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.919"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07658> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Модны 2"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-053> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07658> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/242436678"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07658> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.89062"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07658> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07658"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07658> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07658> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07659> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/246253141"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07659> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07659> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Дундын буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-069> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07659> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.93438"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07659> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dundyn buudal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07659> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07659> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.93112"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07659> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-069> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07659> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07659"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07660> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07660"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07660> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "104.06022"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07660> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-034> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07660> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "\"\"\"Эрдэнэт\"\" автобусны буудал\""@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07660> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-034> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07660> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07660> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "\"\"\"Barilagchdyn\"\" coach station\""@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07660> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/289066543"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07660> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.03266"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SUM-299> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07664> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.84438"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07664> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Биокомбинат"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07664> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/354233033"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07664> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-299> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07664> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.67907"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07664> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Biokombinat"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07664> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07664> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07664"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07664> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07666> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.92378"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07666> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.91879"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07666> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "улаанбаатар смарт карт"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-258> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07666> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-258> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07666> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07666> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "u money"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07666> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07666"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07666> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/684511894"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07666> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07667> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "113.28063"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07667> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07667> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Цайрт Автобус буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07667> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tsairt bus station"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07667> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-021> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07667> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.68322"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07667> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07667"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07667> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07667> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/740894678"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07668> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khentii aimgiin Avto bokzal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07668> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07668> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/801826577"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07668> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "110.64425"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07668> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07668"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07668> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07668> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Хэнтий аймгийн Авто бокзал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07668> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-308> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07668> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.32108"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07669> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07669> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Darkhan-Uul aimgiin Avto teevriin tuv"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07669> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07669"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07669> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-130> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07669> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Дархан-Уул аймгийн Авто тээврийн төв"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07669> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/804541620"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-130> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07669> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07669> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "105.94799"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07669> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.45897"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07671> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/885127388"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07671> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Автобусны буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07671> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "96.85055"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07671> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07671> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07671> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07671"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07671> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.74145"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07671> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-290> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07671> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Avtobusny buudal"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07672> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07672> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Avto vogzal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07672> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BusStation_GID-15745> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07672> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/886522265"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07672> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07672"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07672> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "110.14673"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-234> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07672> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "44.89523"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07672> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-234> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07672> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Авто вогзал"@mn .
+

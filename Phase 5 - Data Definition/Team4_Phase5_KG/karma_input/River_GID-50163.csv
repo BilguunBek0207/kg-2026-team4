@@ -1,0 +1,259 @@
+uri,has_identifier_GID-39085,has_name_GID-2@en,has_name_GID-2@mn,has_latitude_GID-46263,has_longitude_GID-46270,has_elevation_GID-28270,has_isLocatedIn_GID-113597_uri,has_wikidataIdentifier_GID-39085,has_source_GID-35781,has_sourceIdentifier_GID-39085
+https://w3id.org/kge-mn/tourism/resource/FEA-00014,FEA-00014,Kerulen,,47.55004,111.33073,,https://w3id.org/kge-mn/tourism/resource/SUM-067,,Natural Earth,ne_10m_rivers_lake_centerlines:Herlen
+https://w3id.org/kge-mn/tourism/resource/FEA-00015,FEA-00015,Shishhid Gol,,51.38247,99.36994,,https://w3id.org/kge-mn/tourism/resource/SUM-231,,Natural Earth,ne_10m_rivers_lake_centerlines:Shishhid Gol
+https://w3id.org/kge-mn/tourism/resource/FEA-00016,FEA-00016,Ideriyn,,48.72652,98.66879,,https://w3id.org/kge-mn/tourism/resource/SUM-171,,Natural Earth,ne_10m_rivers_lake_centerlines:Ideriyn
+https://w3id.org/kge-mn/tourism/resource/FEA-00017,FEA-00017,Selenga,,49.36031,103.52874,,https://w3id.org/kge-mn/tourism/resource/SUM-323,,Natural Earth,ne_10m_rivers_lake_centerlines:Selenga
+https://w3id.org/kge-mn/tourism/resource/FEA-00018,FEA-00018,Onon,,48.68666,111.2,,https://w3id.org/kge-mn/tourism/resource/SUM-032,,Natural Earth,ne_10m_rivers_lake_centerlines:Onon
+https://w3id.org/kge-mn/tourism/resource/FEA-00019,FEA-00019,Orhon,,48.50557,102.62182,,https://w3id.org/kge-mn/tourism/resource/SUM-237,,Natural Earth,ne_10m_rivers_lake_centerlines:Orhon
+https://w3id.org/kge-mn/tourism/resource/FEA-00029,FEA-00029,Khovd River,Ховд гол,48.56282,88.70969,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q2426540,Wikidata,Q2426540
+https://w3id.org/kge-mn/tourism/resource/FEA-00043,FEA-00043,Buyant River,Буянт гол,48.21667,91.88333,,https://w3id.org/kge-mn/tourism/resource/SUM-093,Q17598293,Wikidata,Q17598293
+https://w3id.org/kge-mn/tourism/resource/FEA-00046,FEA-00046,Kharkhiraa River,,50.06667,92.44167,,https://w3id.org/kge-mn/tourism/resource/SUM-264,Q17023460,Wikidata,Q17023460
+https://w3id.org/kge-mn/tourism/resource/FEA-00053,FEA-00053,Zavkhan River,Завхан гол,48.85611,93.34444,,https://w3id.org/kge-mn/tourism/resource/SUM-332,Q2353197,Wikidata,Q2353197
+https://w3id.org/kge-mn/tourism/resource/FEA-00054,FEA-00054,Turuun River,,50.17278,93.05139,,https://w3id.org/kge-mn/tourism/resource/SUM-133,Q7856526,Wikidata,Q7856526
+https://w3id.org/kge-mn/tourism/resource/FEA-00055,FEA-00055,Hungiy Gol,Хүнгүйн гол,48.8266,93.4039,,https://w3id.org/kge-mn/tourism/resource/SUM-332,Q97262286,Wikidata,Q97262286
+https://w3id.org/kge-mn/tourism/resource/FEA-00070,FEA-00070,Shavar River,,49.5,97.18333,,https://w3id.org/kge-mn/tourism/resource/SUM-107,Q7491069,Wikidata,Q7491069
+https://w3id.org/kge-mn/tourism/resource/FEA-00080,FEA-00080,Ider River,Идэр гол,47.9815,97.94778,,https://w3id.org/kge-mn/tourism/resource/SUM-168,Q26301,Wikidata,Q26301
+https://w3id.org/kge-mn/tourism/resource/FEA-00081,FEA-00081,Ongi River,Онги гол,47.0,99.0,,https://w3id.org/kge-mn/tourism/resource/SUM-330,Q504017,Wikidata,Q504017
+https://w3id.org/kge-mn/tourism/resource/FEA-00085,FEA-00085,Baydrag Gol,Байдраг гол,45.63333,99.25,,https://w3id.org/kge-mn/tourism/resource/SUM-018,Q3511381,Wikidata,Q3511381
+https://w3id.org/kge-mn/tourism/resource/FEA-00090,FEA-00090,Beltes River,Бэлтэс гол,50.15,98.86667,,https://w3id.org/kge-mn/tourism/resource/SUM-068,Q4884739,Wikidata,Q4884739
+https://w3id.org/kge-mn/tourism/resource/FEA-00091,FEA-00091,Khogorog River,,51.36667,99.43333,,https://w3id.org/kge-mn/tourism/resource/SUM-231,Q6402016,Wikidata,Q6402016
+https://w3id.org/kge-mn/tourism/resource/FEA-00092,FEA-00092,Sharga River,,51.3667,99.4333,,https://w3id.org/kge-mn/tourism/resource/SUM-231,Q7489600,Wikidata,Q7489600
+https://w3id.org/kge-mn/tourism/resource/FEA-00094,FEA-00094,Tengis Gol,Тэнгис гол,51.45,99.03333,,https://w3id.org/kge-mn/tourism/resource/SUM-231,Q34965076,Wikidata,Q34965076
+https://w3id.org/kge-mn/tourism/resource/FEA-00095,FEA-00095,Uur River,Үүрийн гол,50.51931,101.58672,,https://w3id.org/kge-mn/tourism/resource/SUM-095,Q235793,Wikidata,Q235793
+https://w3id.org/kge-mn/tourism/resource/FEA-00096,FEA-00096,Eg River,Эгийн гол,50.41883,100.15158,,https://w3id.org/kge-mn/tourism/resource/SUM-003,Q236910,Wikidata,Q236910
+https://w3id.org/kge-mn/tourism/resource/FEA-00097,FEA-00097,Arigiin River,Аригийн гол,50.5,101.55,,https://w3id.org/kge-mn/tourism/resource/SUM-095,Q4790584,Wikidata,Q4790584
+https://w3id.org/kge-mn/tourism/resource/FEA-00098,FEA-00098,Uilgan River,Уйлган гол,50.4778,101.742,,https://w3id.org/kge-mn/tourism/resource/SUM-095,Q7878069,Wikidata,Q7878069
+https://w3id.org/kge-mn/tourism/resource/FEA-00107,FEA-00107,Orkhon River,Орхон гол,47.0545,101.333,,https://w3id.org/kge-mn/tourism/resource/SUM-111,Q237099,Wikidata,Q237099
+https://w3id.org/kge-mn/tourism/resource/FEA-00108,FEA-00108,Khanui River,Хануй гол,47.3807,100.4598,,https://w3id.org/kge-mn/tourism/resource/SUM-119,Q2000563,Wikidata,Q2000563
+https://w3id.org/kge-mn/tourism/resource/FEA-00109,FEA-00109,Suman River,Суман гол,48.21667,100.43333,,https://w3id.org/kge-mn/tourism/resource/SUM-265,Q3874796,Wikidata,Q3874796
+https://w3id.org/kge-mn/tourism/resource/FEA-00113,FEA-00113,Taatsïn Gol,Таазын гол,45.15,101.45,,https://w3id.org/kge-mn/tourism/resource/SUM-022,Q25632025,Wikidata,Q25632025
+https://w3id.org/kge-mn/tourism/resource/FEA-00116,FEA-00116,Chuluut River,Чулуут гол,49.2103,100.6705,,https://w3id.org/kge-mn/tourism/resource/SUM-106,Q402844,Wikidata,Q402844
+https://w3id.org/kge-mn/tourism/resource/FEA-00117,FEA-00117,Bugsiin River,Бүгсийн гол,49.28333,100.65,,https://w3id.org/kge-mn/tourism/resource/SUM-272,Q5005261,Wikidata,Q5005261
+https://w3id.org/kge-mn/tourism/resource/FEA-00119,FEA-00119,Khunuy,Хүнүй гол,48.7925,102.0067,,https://w3id.org/kge-mn/tourism/resource/SUM-294,Q20612181,Wikidata,Q20612181
+https://w3id.org/kge-mn/tourism/resource/FEA-00125,FEA-00125,Tamir River,Тамир гол,47.79319,102.61156,,https://w3id.org/kge-mn/tourism/resource/SUM-209,Q2570799,Wikidata,Q2570799
+https://w3id.org/kge-mn/tourism/resource/FEA-00139,FEA-00139,Tuul River,Туул гол,48.94806,104.79861,,https://w3id.org/kge-mn/tourism/resource/SUM-227,Q643058,Wikidata,Q643058
+https://w3id.org/kge-mn/tourism/resource/FEA-00140,FEA-00140,Tarvagatai River,Тарвагатайн гол,49.7083,103.104,,https://w3id.org/kge-mn/tourism/resource/SUM-269,Q7686955,Wikidata,Q7686955
+https://w3id.org/kge-mn/tourism/resource/FEA-00144,FEA-00144,Selbe,Сэлбэ,47.8837,106.8144,,https://w3id.org/kge-mn/tourism/resource/SUM-299,Q16035741,Wikidata,Q16035741
+https://w3id.org/kge-mn/tourism/resource/FEA-00146,FEA-00146,Kharaa River,Хараа гол,48.43461,106.766,,https://w3id.org/kge-mn/tourism/resource/SUM-029,Q542081,Wikidata,Q542081
+https://w3id.org/kge-mn/tourism/resource/FEA-00181,FEA-00181,Tahilaga Gol,,48.83333,87.93333,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q34905301,Wikidata,Q34905301
+https://w3id.org/kge-mn/tourism/resource/FEA-00182,FEA-00182,Yamaat Gol,,48.05,89.06667,,https://w3id.org/kge-mn/tourism/resource/SUM-233,Q34951841,Wikidata,Q34951841
+https://w3id.org/kge-mn/tourism/resource/FEA-00184,FEA-00184,Baga Chuluut Gol,,48.2,88.83333,,https://w3id.org/kge-mn/tourism/resource/SUM-233,Q55566550,Wikidata,Q55566550
+https://w3id.org/kge-mn/tourism/resource/FEA-00185,FEA-00185,Baleykey Bulag,,48.16667,88.85,,https://w3id.org/kge-mn/tourism/resource/SUM-233,Q55567302,Wikidata,Q55567302
+https://w3id.org/kge-mn/tourism/resource/FEA-00202,FEA-00202,Tald Gol,,48.06667,89.28333,,https://w3id.org/kge-mn/tourism/resource/SUM-233,Q34914343,Wikidata,Q34914343
+https://w3id.org/kge-mn/tourism/resource/FEA-00203,FEA-00203,Xoit Oigor Gol,,49.3,88.55,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q34946356,Wikidata,Q34946356
+https://w3id.org/kge-mn/tourism/resource/FEA-00204,FEA-00204,Rolty Gol,,48.46667,89.48333,,https://w3id.org/kge-mn/tourism/resource/SUM-006,Q35268708,Wikidata,Q35268708
+https://w3id.org/kge-mn/tourism/resource/FEA-00205,FEA-00205,Postigiin Gol,,48.75291,88.14357,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35269786,Wikidata,Q35269786
+https://w3id.org/kge-mn/tourism/resource/FEA-00206,FEA-00206,Postigiyn Gol,,48.7,88.18333,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35269797,Wikidata,Q35269797
+https://w3id.org/kge-mn/tourism/resource/FEA-00207,FEA-00207,Potaninï Gol,,48.7,88.15,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35270355,Wikidata,Q35270355
+https://w3id.org/kge-mn/tourism/resource/FEA-00208,FEA-00208,Sogaty Gol,,48.7,88.78333,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35285860,Wikidata,Q35285860
+https://w3id.org/kge-mn/tourism/resource/FEA-00209,FEA-00209,Kara Tir,,48.7,88.16667,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35317940,Wikidata,Q35317940
+https://w3id.org/kge-mn/tourism/resource/FEA-00210,FEA-00210,Pyurelin Gol,,48.46667,88.91667,,https://w3id.org/kge-mn/tourism/resource/SUM-233,Q35323391,Wikidata,Q35323391
+https://w3id.org/kge-mn/tourism/resource/FEA-00211,FEA-00211,Khar Chuluut Gol,,48.44879,88.92231,,https://w3id.org/kge-mn/tourism/resource/SUM-233,Q35416466,Wikidata,Q35416466
+https://w3id.org/kge-mn/tourism/resource/FEA-00212,FEA-00212,Khar Salaa,,49.09275,88.29377,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35416605,Wikidata,Q35416605
+https://w3id.org/kge-mn/tourism/resource/FEA-00213,FEA-00213,Khar Yamaa Gol,,49.3779,88.68645,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q35416619,Wikidata,Q35416619
+https://w3id.org/kge-mn/tourism/resource/FEA-00214,FEA-00214,Khara Salagiin Gol,,48.73049,88.14726,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35416788,Wikidata,Q35416788
+https://w3id.org/kge-mn/tourism/resource/FEA-00215,FEA-00215,Khatuugin Gol,,49.05373,88.54551,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35422238,Wikidata,Q35422238
+https://w3id.org/kge-mn/tourism/resource/FEA-00216,FEA-00216,Khavirgyn Gol,,48.47847,89.47176,,https://w3id.org/kge-mn/tourism/resource/SUM-006,Q35422663,Wikidata,Q35422663
+https://w3id.org/kge-mn/tourism/resource/FEA-00217,FEA-00217,Sumdairagiin Gol,,48.5153,88.51144,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35457715,Wikidata,Q35457715
+https://w3id.org/kge-mn/tourism/resource/FEA-00218,FEA-00218,Sundayryk Gol,,48.51667,88.5,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35460074,Wikidata,Q35460074
+https://w3id.org/kge-mn/tourism/resource/FEA-00219,FEA-00219,Khoit Bardam Gol,,48.33514,89.4936,,https://w3id.org/kge-mn/tourism/resource/SUM-006,Q35464863,Wikidata,Q35464863
+https://w3id.org/kge-mn/tourism/resource/FEA-00225,FEA-00225,Ak Su,,48.73333,88.16667,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q55530685,Wikidata,Q55530685
+https://w3id.org/kge-mn/tourism/resource/FEA-00226,FEA-00226,Ak-Kokum,,48.56667,88.9,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q55530708,Wikidata,Q55530708
+https://w3id.org/kge-mn/tourism/resource/FEA-00227,FEA-00227,Angogrtey Gol,,48.48333,89.46667,,https://w3id.org/kge-mn/tourism/resource/SUM-006,Q55533834,Wikidata,Q55533834
+https://w3id.org/kge-mn/tourism/resource/FEA-00228,FEA-00228,Asgat Bulagiyn Gol,,48.06667,89.73333,,https://w3id.org/kge-mn/tourism/resource/SUM-006,Q55564402,Wikidata,Q55564402
+https://w3id.org/kge-mn/tourism/resource/FEA-00229,FEA-00229,Baga Davaatïn Gol,,48.06667,89.58333,,https://w3id.org/kge-mn/tourism/resource/SUM-006,Q55566551,Wikidata,Q55566551
+https://w3id.org/kge-mn/tourism/resource/FEA-00230,FEA-00230,Baga Turgeniy Gol,,48.53333,88.45,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q55566558,Wikidata,Q55566558
+https://w3id.org/kge-mn/tourism/resource/FEA-00231,FEA-00231,Bardïn Gol,,48.33333,89.55,,https://w3id.org/kge-mn/tourism/resource/SUM-006,Q55568062,Wikidata,Q55568062
+https://w3id.org/kge-mn/tourism/resource/FEA-00232,FEA-00232,Bor-Burgas Gol,,48.85,88.98333,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q55574573,Wikidata,Q55574573
+https://w3id.org/kge-mn/tourism/resource/FEA-00233,FEA-00233,Bor-Burgasny,,48.25297,89.63239,,https://w3id.org/kge-mn/tourism/resource/SUM-006,Q55574574,Wikidata,Q55574574
+https://w3id.org/kge-mn/tourism/resource/FEA-00234,FEA-00234,Bulag Gol,,48.51667,88.58333,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q55577067,Wikidata,Q55577067
+https://w3id.org/kge-mn/tourism/resource/FEA-00235,FEA-00235,Chuluut Bulag,,48.43333,88.76667,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q55582926,Wikidata,Q55582926
+https://w3id.org/kge-mn/tourism/resource/FEA-00243,FEA-00243,Sogoogiyn Gol,,49.01667,89.45,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q35286174,Wikidata,Q35286174
+https://w3id.org/kge-mn/tourism/resource/FEA-00244,FEA-00244,Khargantyn Gol,,48.90185,89.19971,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q35418977,Wikidata,Q35418977
+https://w3id.org/kge-mn/tourism/resource/FEA-00245,FEA-00245,Khatugiin Gol,,49.16229,89.13671,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q35422135,Wikidata,Q35422135
+https://w3id.org/kge-mn/tourism/resource/FEA-00246,FEA-00246,Khultsuutiin Gol,,48.59977,89.30065,,https://w3id.org/kge-mn/tourism/resource/SUM-233,Q35478408,Wikidata,Q35478408
+https://w3id.org/kge-mn/tourism/resource/FEA-00247,FEA-00247,Biluugiin Gol,,49.14814,89.49403,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q55571661,Wikidata,Q55571661
+https://w3id.org/kge-mn/tourism/resource/FEA-00248,FEA-00248,Biluu,,49.1,89.5,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q55571664,Wikidata,Q55571664
+https://w3id.org/kge-mn/tourism/resource/FEA-00249,FEA-00249,Bor-Bugasny Gol,,49.24926,89.12092,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q55574570,Wikidata,Q55574570
+https://w3id.org/kge-mn/tourism/resource/FEA-00250,FEA-00250,Bor-Burgas Gol,,48.51667,89.71667,,https://w3id.org/kge-mn/tourism/resource/SUM-092,Q55574572,Wikidata,Q55574572
+https://w3id.org/kge-mn/tourism/resource/FEA-00251,FEA-00251,Chagan Sala Gol,,48.53333,89.83333,,https://w3id.org/kge-mn/tourism/resource/SUM-092,Q55581102,Wikidata,Q55581102
+https://w3id.org/kge-mn/tourism/resource/FEA-00257,FEA-00257,Khoilik,,49.5,89.61667,,https://w3id.org/kge-mn/tourism/resource/SUM-205,Q35464822,Wikidata,Q35464822
+https://w3id.org/kge-mn/tourism/resource/FEA-00258,FEA-00258,Khoilogiin Gol,,49.45853,89.57703,,https://w3id.org/kge-mn/tourism/resource/SUM-205,Q35464836,Wikidata,Q35464836
+https://w3id.org/kge-mn/tourism/resource/FEA-00259,FEA-00259,Burata,,49.5,89.51667,,https://w3id.org/kge-mn/tourism/resource/SUM-205,Q55577320,Wikidata,Q55577320
+https://w3id.org/kge-mn/tourism/resource/FEA-00260,FEA-00260,Burgut,,49.5,89.73333,,https://w3id.org/kge-mn/tourism/resource/SUM-205,Q55577356,Wikidata,Q55577356
+https://w3id.org/kge-mn/tourism/resource/FEA-00293,FEA-00293,A-ka-le Kou,,46.03333,91.03333,,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q35327438,Wikidata,Q35327438
+https://w3id.org/kge-mn/tourism/resource/FEA-00294,FEA-00294,Getseliyn Ulaan Salaa,,45.16667,91.16667,,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q35415845,Wikidata,Q35415845
+https://w3id.org/kge-mn/tourism/resource/FEA-00295,FEA-00295,Har Sayr,,46.23333,90.95,,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q35419467,Wikidata,Q35419467
+https://w3id.org/kge-mn/tourism/resource/FEA-00296,FEA-00296,Bayan Modnï Guu,,46.33333,90.95,,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q55569376,Wikidata,Q55569376
+https://w3id.org/kge-mn/tourism/resource/FEA-00297,FEA-00297,Bodonchiyn Gol,,45.55,91.86667,,https://w3id.org/kge-mn/tourism/resource/SUM-005,Q55574133,Wikidata,Q55574133
+https://w3id.org/kge-mn/tourism/resource/FEA-00332,FEA-00332,Khovd Gol,,48.95824,90.06695,,https://w3id.org/kge-mn/tourism/resource/SUM-084,Q35471440,Wikidata,Q35471440
+https://w3id.org/kge-mn/tourism/resource/FEA-00338,FEA-00338,Aduuch Salaa,,46.58333,91.08333,,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q55528526,Wikidata,Q55528526
+https://w3id.org/kge-mn/tourism/resource/FEA-00339,FEA-00339,Askhatty,,50.0,90.01667,,https://w3id.org/kge-mn/tourism/resource/SUM-205,Q55564501,Wikidata,Q55564501
+https://w3id.org/kge-mn/tourism/resource/FEA-00340,FEA-00340,Baruun Salaa,,47.58333,90.48333,,https://w3id.org/kge-mn/tourism/resource/SUM-140,Q55568371,Wikidata,Q55568371
+https://w3id.org/kge-mn/tourism/resource/FEA-00341,FEA-00341,Baruun Salaa,,46.51667,91.05,,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q55568373,Wikidata,Q55568373
+https://w3id.org/kge-mn/tourism/resource/FEA-00342,FEA-00342,Bayan Gol,,46.31667,91.4,,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q55569366,Wikidata,Q55569366
+https://w3id.org/kge-mn/tourism/resource/FEA-00343,FEA-00343,Burgast Salaa,,47.58333,90.45,,https://w3id.org/kge-mn/tourism/resource/SUM-140,Q55577349,Wikidata,Q55577349
+https://w3id.org/kge-mn/tourism/resource/FEA-00344,FEA-00344,Chigirteyn Baruun Salaa Gol,,47.78333,90.2,,https://w3id.org/kge-mn/tourism/resource/SUM-140,Q55582131,Wikidata,Q55582131
+https://w3id.org/kge-mn/tourism/resource/FEA-00345,FEA-00345,Chigirteyn Gol,,47.86667,90.45,,https://w3id.org/kge-mn/tourism/resource/SUM-140,Q55582132,Wikidata,Q55582132
+https://w3id.org/kge-mn/tourism/resource/FEA-00346,FEA-00346,Khoit Tsenkher,,47.4642,92.2263,,https://w3id.org/kge-mn/tourism/resource/SUM-190,Q18915980,Wikidata,Q18915980
+https://w3id.org/kge-mn/tourism/resource/FEA-00362,FEA-00362,Yamaata Gol,,49.7,90.65,,https://w3id.org/kge-mn/tourism/resource/SUM-073,Q34951864,Wikidata,Q34951864
+https://w3id.org/kge-mn/tourism/resource/FEA-00363,FEA-00363,Shibeen Gol,,49.28333,92.41667,,https://w3id.org/kge-mn/tourism/resource/SUM-202,Q35306563,Wikidata,Q35306563
+https://w3id.org/kge-mn/tourism/resource/FEA-00364,FEA-00364,Khubsu gol,,49.58333,90.48333,,https://w3id.org/kge-mn/tourism/resource/SUM-073,Q35472563,Wikidata,Q35472563
+https://w3id.org/kge-mn/tourism/resource/FEA-00365,FEA-00365,Khuv-Us-Gol,,49.53333,90.53333,,https://w3id.org/kge-mn/tourism/resource/SUM-073,Q35477075,Wikidata,Q35477075
+https://w3id.org/kge-mn/tourism/resource/FEA-00366,FEA-00366,Burgaasatayn Gol,,49.36667,92.46667,,https://w3id.org/kge-mn/tourism/resource/SUM-202,Q55577340,Wikidata,Q55577340
+https://w3id.org/kge-mn/tourism/resource/FEA-00367,FEA-00367,Buural Gol,,49.91667,91.4,,https://w3id.org/kge-mn/tourism/resource/SUM-281,Q55577642,Wikidata,Q55577642
+https://w3id.org/kge-mn/tourism/resource/FEA-00369,FEA-00369,Teliin Gol,,50.0,92.35,,https://w3id.org/kge-mn/tourism/resource/SUM-264,Q35362510,Wikidata,Q35362510
+https://w3id.org/kge-mn/tourism/resource/FEA-00410,FEA-00410,Tathan Teel,,48.3,93.5,,https://w3id.org/kge-mn/tourism/resource/SUM-143,Q34942246,Wikidata,Q34942246
+https://w3id.org/kge-mn/tourism/resource/FEA-00411,FEA-00411,Yamaan Usnï Am,,44.93333,93.58333,,https://w3id.org/kge-mn/tourism/resource/SUM-082,Q35311752,Wikidata,Q35311752
+https://w3id.org/kge-mn/tourism/resource/FEA-00413,FEA-00413,Angirt Gol,,46.0,92.55,,https://w3id.org/kge-mn/tourism/resource/SUM-005,Q55533827,Wikidata,Q55533827
+https://w3id.org/kge-mn/tourism/resource/FEA-00414,FEA-00414,Barlagiyn Gol,,45.4,92.8,,https://w3id.org/kge-mn/tourism/resource/SUM-005,Q55568141,Wikidata,Q55568141
+https://w3id.org/kge-mn/tourism/resource/FEA-00415,FEA-00415,Bij Gol,,45.45,93.53333,,https://w3id.org/kge-mn/tourism/resource/SUM-082,Q55571563,Wikidata,Q55571563
+https://w3id.org/kge-mn/tourism/resource/FEA-00416,FEA-00416,Burgaasatay Gol,,46.05,94.33333,,https://w3id.org/kge-mn/tourism/resource/SUM-275,Q55577339,Wikidata,Q55577339
+https://w3id.org/kge-mn/tourism/resource/FEA-00417,FEA-00417,Chono Harayh Gol,,48.13333,93.11667,,https://w3id.org/kge-mn/tourism/resource/SUM-142,Q55582754,Wikidata,Q55582754
+https://w3id.org/kge-mn/tourism/resource/FEA-00431,FEA-00431,Tsahildag Bulag Gol,,49.83333,92.51667,,https://w3id.org/kge-mn/tourism/resource/SUM-202,Q35381253,Wikidata,Q35381253
+https://w3id.org/kge-mn/tourism/resource/FEA-00432,FEA-00432,Tsetsergen Gol,,49.83333,92.88333,,https://w3id.org/kge-mn/tourism/resource/SUM-202,Q35381682,Wikidata,Q35381682
+https://w3id.org/kge-mn/tourism/resource/FEA-00433,FEA-00433,Turgen Gol,,49.98333,92.63333,,https://w3id.org/kge-mn/tourism/resource/SUM-202,Q35389339,Wikidata,Q35389339
+https://w3id.org/kge-mn/tourism/resource/FEA-00434,FEA-00434,Bilegiin Gol,,49.81667,93.93333,,https://w3id.org/kge-mn/tourism/resource/SUM-324,Q55571627,Wikidata,Q55571627
+https://w3id.org/kge-mn/tourism/resource/FEA-00435,FEA-00435,Biluugiin Gol,,49.88333,93.96667,,https://w3id.org/kge-mn/tourism/resource/SUM-337,Q55571667,Wikidata,Q55571667
+https://w3id.org/kge-mn/tourism/resource/FEA-00436,FEA-00436,Burgaasa Gol,,49.95,92.8,,https://w3id.org/kge-mn/tourism/resource/SUM-202,Q55577338,Wikidata,Q55577338
+https://w3id.org/kge-mn/tourism/resource/FEA-00448,FEA-00448,Xiaohongshan Gou,,45.0,92.98333,,https://w3id.org/kge-mn/tourism/resource/SUM-005,Q35310830,Wikidata,Q35310830
+https://w3id.org/kge-mn/tourism/resource/FEA-00449,FEA-00449,Bor Tsonjiyn Sayr,,45.0,92.51667,,https://w3id.org/kge-mn/tourism/resource/SUM-005,Q35354538,Wikidata,Q35354538
+https://w3id.org/kge-mn/tourism/resource/FEA-00450,FEA-00450,Hugshin Ingetiyn Sayr,,45.01667,92.56667,,https://w3id.org/kge-mn/tourism/resource/SUM-005,Q35420801,Wikidata,Q35420801
+https://w3id.org/kge-mn/tourism/resource/FEA-00468,FEA-00468,Luotuoshitou Gou,,44.25,94.98333,,https://w3id.org/kge-mn/tourism/resource/SUM-007,Q35484303,Wikidata,Q35484303
+https://w3id.org/kge-mn/tourism/resource/FEA-00470,FEA-00470,Bayan Gol,,45.28333,94.68333,,https://w3id.org/kge-mn/tourism/resource/SUM-082,Q55569363,Wikidata,Q55569363
+https://w3id.org/kge-mn/tourism/resource/FEA-00471,FEA-00471,Chigchiin Gol,,48.88333,94.6,,https://w3id.org/kge-mn/tourism/resource/SUM-221,Q55582128,Wikidata,Q55582128
+https://w3id.org/kge-mn/tourism/resource/FEA-00473,FEA-00473,Khukhe gol,,49.75,95.61667,,https://w3id.org/kge-mn/tourism/resource/SUM-062,Q35473651,Wikidata,Q35473651
+https://w3id.org/kge-mn/tourism/resource/FEA-00512,FEA-00512,Yarugiin gol,,47.7,96.6,,https://w3id.org/kge-mn/tourism/resource/SUM-004,Q34957693,Wikidata,Q34957693
+https://w3id.org/kge-mn/tourism/resource/FEA-00514,FEA-00514,Ara Dzusalangiin Gol,,45.15,95.41667,,https://w3id.org/kge-mn/tourism/resource/SUM-007,Q55534763,Wikidata,Q55534763
+https://w3id.org/kge-mn/tourism/resource/FEA-00515,FEA-00515,Bogdïn Gol,,47.33333,95.83333,,https://w3id.org/kge-mn/tourism/resource/SUM-173,Q55574167,Wikidata,Q55574167
+https://w3id.org/kge-mn/tourism/resource/FEA-00550,FEA-00550,Balgantïn Dzuun Sayr,,44.28333,95.43333,,https://w3id.org/kge-mn/tourism/resource/SUM-007,Q35351153,Wikidata,Q35351153
+https://w3id.org/kge-mn/tourism/resource/FEA-00561,FEA-00561,Yaruugiyn Gol,,47.8,96.66667,,https://w3id.org/kge-mn/tourism/resource/SUM-004,Q34957713,Wikidata,Q34957713
+https://w3id.org/kge-mn/tourism/resource/FEA-00565,FEA-00565,Dzagasatay Gol,,47.71667,96.8,,https://w3id.org/kge-mn/tourism/resource/SUM-004,Q56545234,Wikidata,Q56545234
+https://w3id.org/kge-mn/tourism/resource/FEA-00585,FEA-00585,Tegshiyn Gol,,48.68333,97.75,,https://w3id.org/kge-mn/tourism/resource/SUM-266,Q34959565,Wikidata,Q34959565
+https://w3id.org/kge-mn/tourism/resource/FEA-00586,FEA-00586,Terhiyn Gol,,48.13333,99.6,,https://w3id.org/kge-mn/tourism/resource/SUM-265,Q34968712,Wikidata,Q34968712
+https://w3id.org/kge-mn/tourism/resource/FEA-00590,FEA-00590,Agarïn Gol,,50.16667,98.7,,https://w3id.org/kge-mn/tourism/resource/SUM-068,Q55528606,Wikidata,Q55528606
+https://w3id.org/kge-mn/tourism/resource/FEA-00591,FEA-00591,Burulgin Gol,,50.5,98.33333,,https://w3id.org/kge-mn/tourism/resource/SUM-068,Q55577435,Wikidata,Q55577435
+https://w3id.org/kge-mn/tourism/resource/FEA-00592,FEA-00592,Buduun Gichgeniyn Gol,,48.16667,99.93333,,https://w3id.org/kge-mn/tourism/resource/SUM-265,Q55578218,Wikidata,Q55578218
+https://w3id.org/kge-mn/tourism/resource/FEA-00640,FEA-00640,Huregch Guutiyn Hyar,,42.6,98.93333,,https://w3id.org/kge-mn/tourism/resource/SUM-252,Q35420826,Wikidata,Q35420826
+https://w3id.org/kge-mn/tourism/resource/FEA-00642,FEA-00642,Buyant Gol,,47.13333,97.63333,,https://w3id.org/kge-mn/tourism/resource/SUM-228,Q55577675,Wikidata,Q55577675
+https://w3id.org/kge-mn/tourism/resource/FEA-00664,FEA-00664,Arasay Gol,,51.35,99.41667,,https://w3id.org/kge-mn/tourism/resource/SUM-100,Q55534904,Wikidata,Q55534904
+https://w3id.org/kge-mn/tourism/resource/FEA-00665,FEA-00665,Arsayn Gol,,51.33333,99.38333,,https://w3id.org/kge-mn/tourism/resource/SUM-100,Q55564173,Wikidata,Q55564173
+https://w3id.org/kge-mn/tourism/resource/FEA-00666,FEA-00666,Alag tsaryn gol,Алаг царын гол,50.5215,100.3883,,https://w3id.org/kge-mn/tourism/resource/SUM-303,Q131764659,Wikidata,Q131764659
+https://w3id.org/kge-mn/tourism/resource/FEA-00688,FEA-00688,Khugshin-Uri Gol,,51.21667,101.85,,https://w3id.org/kge-mn/tourism/resource/SUM-095,Q35473480,Wikidata,Q35473480
+https://w3id.org/kge-mn/tourism/resource/FEA-00689,FEA-00689,Khukhu-gol,,50.75,101.53333,,https://w3id.org/kge-mn/tourism/resource/SUM-095,Q35473708,Wikidata,Q35473708
+https://w3id.org/kge-mn/tourism/resource/FEA-00691,FEA-00691,Arkhin Gol,,50.18333,102.16667,,https://w3id.org/kge-mn/tourism/resource/SUM-150,Q55535235,Wikidata,Q55535235
+https://w3id.org/kge-mn/tourism/resource/FEA-00692,FEA-00692,Berheiyn Gol,,50.26667,100.08333,,https://w3id.org/kge-mn/tourism/resource/SUM-003,Q55570858,Wikidata,Q55570858
+https://w3id.org/kge-mn/tourism/resource/FEA-00693,FEA-00693,Burgaastayn Gol,,50.1,100.03333,,https://w3id.org/kge-mn/tourism/resource/SUM-003,Q55577343,Wikidata,Q55577343
+https://w3id.org/kge-mn/tourism/resource/FEA-00694,FEA-00694,Darhantayn Gol,,50.5,101.26667,,https://w3id.org/kge-mn/tourism/resource/SUM-095,Q55587140,Wikidata,Q55587140
+https://w3id.org/kge-mn/tourism/resource/FEA-00728,FEA-00728,Shudz Bulag Sayr,,44.96667,101.33333,,https://w3id.org/kge-mn/tourism/resource/SUM-022,Q35310243,Wikidata,Q35310243
+https://w3id.org/kge-mn/tourism/resource/FEA-00762,FEA-00762,Teeliyn Gol,,45.86667,101.63333,,https://w3id.org/kge-mn/tourism/resource/SUM-203,Q34959049,Wikidata,Q34959049
+https://w3id.org/kge-mn/tourism/resource/FEA-00765,FEA-00765,Burdin Gol,,45.65,100.16667,,https://w3id.org/kge-mn/tourism/resource/SUM-182,Q55578221,Wikidata,Q55578221
+https://w3id.org/kge-mn/tourism/resource/FEA-00785,FEA-00785,Atsaiin Gol,,49.38333,101.7,,https://w3id.org/kge-mn/tourism/resource/SUM-170,Q55565058,Wikidata,Q55565058
+https://w3id.org/kge-mn/tourism/resource/FEA-00786,FEA-00786,Balga Gol,,49.23333,102.3,,https://w3id.org/kge-mn/tourism/resource/SUM-031,Q55567303,Wikidata,Q55567303
+https://w3id.org/kge-mn/tourism/resource/FEA-00787,FEA-00787,Bugsey-Davaa,,49.05,100.41667,,https://w3id.org/kge-mn/tourism/resource/SUM-106,Q55578220,Wikidata,Q55578220
+https://w3id.org/kge-mn/tourism/resource/FEA-00788,FEA-00788,Builsun Dzadagay Sayr,,44.98333,101.05,,https://w3id.org/kge-mn/tourism/resource/SUM-074,Q55576901,Wikidata,Q55576901
+https://w3id.org/kge-mn/tourism/resource/FEA-00790,FEA-00790,Yihe Horo Gol,,51.55,100.5,,https://w3id.org/kge-mn/tourism/resource/SUM-303,Q34973689,Wikidata,Q34973689
+https://w3id.org/kge-mn/tourism/resource/FEA-00815,FEA-00815,Yihe Tulberi Gol,,49.38333,102.98333,,https://w3id.org/kge-mn/tourism/resource/SUM-323,Q34973696,Wikidata,Q34973696
+https://w3id.org/kge-mn/tourism/resource/FEA-00816,FEA-00816,Alag Tsonjiyn Sayr,,42.15,102.53333,,https://w3id.org/kge-mn/tourism/resource/SUM-208,Q35332621,Wikidata,Q35332621
+https://w3id.org/kge-mn/tourism/resource/FEA-00817,FEA-00817,Suchzhi,,48.33333,102.66667,,https://w3id.org/kge-mn/tourism/resource/SUM-198,Q35437972,Wikidata,Q35437972
+https://w3id.org/kge-mn/tourism/resource/FEA-00818,FEA-00818,Khugshin Gol,,47.76667,102.65,,https://w3id.org/kge-mn/tourism/resource/SUM-209,Q35473466,Wikidata,Q35473466
+https://w3id.org/kge-mn/tourism/resource/FEA-00820,FEA-00820,Ara Angala Gol,,47.3,102.88333,,https://w3id.org/kge-mn/tourism/resource/SUM-305,Q55534762,Wikidata,Q55534762
+https://w3id.org/kge-mn/tourism/resource/FEA-00821,FEA-00821,Argaiin Gol,,45.36667,102.8,,https://w3id.org/kge-mn/tourism/resource/SUM-270,Q55535099,Wikidata,Q55535099
+https://w3id.org/kge-mn/tourism/resource/FEA-00822,FEA-00822,Arguyn Gol,,45.4,102.8,,https://w3id.org/kge-mn/tourism/resource/SUM-270,Q55535174,Wikidata,Q55535174
+https://w3id.org/kge-mn/tourism/resource/FEA-00855,FEA-00855,Tahilta,,48.03333,103.88333,,https://w3id.org/kge-mn/tourism/resource/SUM-309,Q34905326,Wikidata,Q34905326
+https://w3id.org/kge-mn/tourism/resource/FEA-00856,FEA-00856,Tahilta,,48.96667,103.13333,,https://w3id.org/kge-mn/tourism/resource/SUM-083,Q34905337,Wikidata,Q34905337
+https://w3id.org/kge-mn/tourism/resource/FEA-00857,FEA-00857,Tarna Gol,,47.83333,103.58333,,https://w3id.org/kge-mn/tourism/resource/SUM-162,Q34938230,Wikidata,Q34938230
+https://w3id.org/kge-mn/tourism/resource/FEA-00858,FEA-00858,Tegïyn Gol,,48.45,103.26667,,https://w3id.org/kge-mn/tourism/resource/SUM-309,Q34959663,Wikidata,Q34959663
+https://w3id.org/kge-mn/tourism/resource/FEA-00859,FEA-00859,Malangin Gol,,47.98333,104.03333,,https://w3id.org/kge-mn/tourism/resource/SUM-132,Q35467501,Wikidata,Q35467501
+https://w3id.org/kge-mn/tourism/resource/FEA-00862,FEA-00862,Abata Tologoy,,48.2,104.25,,https://w3id.org/kge-mn/tourism/resource/SUM-079,Q55527977,Wikidata,Q55527977
+https://w3id.org/kge-mn/tourism/resource/FEA-00863,FEA-00863,Altata Gol,,49.33333,103.08333,,https://w3id.org/kge-mn/tourism/resource/SUM-323,Q55531947,Wikidata,Q55531947
+https://w3id.org/kge-mn/tourism/resource/FEA-00864,FEA-00864,Ara Telii Gol,,48.71667,104.33333,,https://w3id.org/kge-mn/tourism/resource/SUM-224,Q55534784,Wikidata,Q55534784
+https://w3id.org/kge-mn/tourism/resource/FEA-00865,FEA-00865,Bartayn Gol,,49.33333,103.3,,https://w3id.org/kge-mn/tourism/resource/SUM-323,Q55568349,Wikidata,Q55568349
+https://w3id.org/kge-mn/tourism/resource/FEA-00866,FEA-00866,Bichigteyn Gol,,47.18333,104.53333,,https://w3id.org/kge-mn/tourism/resource/SUM-155,Q55571447,Wikidata,Q55571447
+https://w3id.org/kge-mn/tourism/resource/FEA-00867,FEA-00867,Biraiin Gol,,48.58333,103.2,,https://w3id.org/kge-mn/tourism/resource/SUM-224,Q55571823,Wikidata,Q55571823
+https://w3id.org/kge-mn/tourism/resource/FEA-00868,FEA-00868,Buride Gol,,47.28333,103.63333,,https://w3id.org/kge-mn/tourism/resource/SUM-306,Q55578222,Wikidata,Q55578222
+https://w3id.org/kge-mn/tourism/resource/FEA-00869,FEA-00869,Chingiliin Gol,,48.83333,104.41667,,https://w3id.org/kge-mn/tourism/resource/SUM-224,Q55582342,Wikidata,Q55582342
+https://w3id.org/kge-mn/tourism/resource/FEA-00871,FEA-00871,Malaya Ilinga,,50.36667,102.61667,,https://w3id.org/kge-mn/tourism/resource/SUM-269,Q35471860,Wikidata,Q35471860
+https://w3id.org/kge-mn/tourism/resource/FEA-00903,FEA-00903,Suhayn Gol,,44.73333,103.41667,,https://w3id.org/kge-mn/tourism/resource/SUM-187,Q35445370,Wikidata,Q35445370
+https://w3id.org/kge-mn/tourism/resource/FEA-00915,FEA-00915,Solijin Gol,,49.65,104.7,,https://w3id.org/kge-mn/tourism/resource/SUM-023,Q35289387,Wikidata,Q35289387
+https://w3id.org/kge-mn/tourism/resource/FEA-00916,FEA-00916,Adzragïn Gol,,49.9,104.15,,https://w3id.org/kge-mn/tourism/resource/SUM-243,Q55528536,Wikidata,Q55528536
+https://w3id.org/kge-mn/tourism/resource/FEA-00917,FEA-00917,Burgaltay Gol,,49.66667,104.66667,,https://w3id.org/kge-mn/tourism/resource/SUM-243,Q55577344,Wikidata,Q55577344
+https://w3id.org/kge-mn/tourism/resource/FEA-00918,FEA-00918,Burgaltay Gol,,48.96667,104.85,,https://w3id.org/kge-mn/tourism/resource/SUM-227,Q55577345,Wikidata,Q55577345
+https://w3id.org/kge-mn/tourism/resource/FEA-01003,FEA-01003,Olon Haylastayn Sayr,,42.23333,106.61667,,https://w3id.org/kge-mn/tourism/resource/SUM-038,Q35501037,Wikidata,Q35501037
+https://w3id.org/kge-mn/tourism/resource/FEA-01004,FEA-01004,Tsagaan Tohoyn Sayr,,42.0,105.91667,,https://w3id.org/kge-mn/tourism/resource/SUM-206,Q49769790,Wikidata,Q49769790
+https://w3id.org/kge-mn/tourism/resource/FEA-01011,FEA-01011,Burgultay Gol,,48.26667,106.75,,https://w3id.org/kge-mn/tourism/resource/SUM-029,Q55577353,Wikidata,Q55577353
+https://w3id.org/kge-mn/tourism/resource/FEA-01014,FEA-01014,Baga Dendi,,47.86667,107.26667,,https://w3id.org/kge-mn/tourism/resource/SUM-069,Q55566553,Wikidata,Q55566553
+https://w3id.org/kge-mn/tourism/resource/FEA-01015,FEA-01015,Iro Ho,,49.0895,107.30914,,https://w3id.org/kge-mn/tourism/resource/SUM-326,Q4176239,Wikidata,Q4176239
+https://w3id.org/kge-mn/tourism/resource/FEA-01060,FEA-01060,Sungar Gol,,48.43333,106.76667,,https://w3id.org/kge-mn/tourism/resource/SUM-029,Q34846768,Wikidata,Q34846768
+https://w3id.org/kge-mn/tourism/resource/FEA-01061,FEA-01061,Tays Gol,,48.45,106.21667,,https://w3id.org/kge-mn/tourism/resource/SUM-077,Q34950300,Wikidata,Q34950300
+https://w3id.org/kge-mn/tourism/resource/FEA-01062,FEA-01062,Ara Tsagilyhe Gol,,49.1,107.3,,https://w3id.org/kge-mn/tourism/resource/SUM-326,Q55534786,Wikidata,Q55534786
+https://w3id.org/kge-mn/tourism/resource/FEA-01063,FEA-01063,Balji Gol,,48.6,106.75,,https://w3id.org/kge-mn/tourism/resource/SUM-186,Q55567333,Wikidata,Q55567333
+https://w3id.org/kge-mn/tourism/resource/FEA-01064,FEA-01064,Bayan Gol,,48.38333,106.76667,,https://w3id.org/kge-mn/tourism/resource/SUM-029,Q55569371,Wikidata,Q55569371
+https://w3id.org/kge-mn/tourism/resource/FEA-01065,FEA-01065,Boroo Gol,,48.86667,106.28333,,https://w3id.org/kge-mn/tourism/resource/SUM-052,Q55574740,Wikidata,Q55574740
+https://w3id.org/kge-mn/tourism/resource/FEA-01066,FEA-01066,Budun Gol,,49.26667,105.48333,,https://w3id.org/kge-mn/tourism/resource/SUM-225,Q55576716,Wikidata,Q55576716
+https://w3id.org/kge-mn/tourism/resource/FEA-01067,FEA-01067,Buyentu Gol,,48.56667,106.81667,,https://w3id.org/kge-mn/tourism/resource/SUM-029,Q55577678,Wikidata,Q55577678
+https://w3id.org/kge-mn/tourism/resource/FEA-01068,FEA-01068,Ara Ichilhe,,49.1,107.4,,https://w3id.org/kge-mn/tourism/resource/SUM-326,Q55534767,Wikidata,Q55534767
+https://w3id.org/kge-mn/tourism/resource/FEA-01102,FEA-01102,Ahain Gol,,49.46667,107.13333,,https://w3id.org/kge-mn/tourism/resource/SUM-326,Q55530335,Wikidata,Q55530335
+https://w3id.org/kge-mn/tourism/resource/FEA-01103,FEA-01103,Bugantay,,49.43333,107.26667,,https://w3id.org/kge-mn/tourism/resource/SUM-326,Q55576831,Wikidata,Q55576831
+https://w3id.org/kge-mn/tourism/resource/FEA-01104,FEA-01104,Buhuleyn Gol,,49.53333,106.93333,,https://w3id.org/kge-mn/tourism/resource/SUM-326,Q55576893,Wikidata,Q55576893
+https://w3id.org/kge-mn/tourism/resource/FEA-01105,FEA-01105,Buriyn Gol,,50.22056,106.20083,,https://w3id.org/kge-mn/tourism/resource/SUM-259,Q55578223,Wikidata,Q55578223
+https://w3id.org/kge-mn/tourism/resource/FEA-01106,FEA-01106,Artsatuinaina Gol,,48.93333,107.38333,,https://w3id.org/kge-mn/tourism/resource/SUM-186,Q55564192,Wikidata,Q55564192
+https://w3id.org/kge-mn/tourism/resource/FEA-01107,FEA-01107,Chuluut Gol,,48.83333,107.4,,https://w3id.org/kge-mn/tourism/resource/SUM-186,Q55582927,Wikidata,Q55582927
+https://w3id.org/kge-mn/tourism/resource/FEA-01163,FEA-01163,Tarun Hulur Gol,,48.31667,107.83333,,https://w3id.org/kge-mn/tourism/resource/SUM-147,Q34939007,Wikidata,Q34939007
+https://w3id.org/kge-mn/tourism/resource/FEA-01164,FEA-01164,Tenuun Gol,,48.23333,108.66667,,https://w3id.org/kge-mn/tourism/resource/SUM-192,Q34967111,Wikidata,Q34967111
+https://w3id.org/kge-mn/tourism/resource/FEA-01165,FEA-01165,Terelj Gol,,48.2,108.66667,,https://w3id.org/kge-mn/tourism/resource/SUM-192,Q34968360,Wikidata,Q34968360
+https://w3id.org/kge-mn/tourism/resource/FEA-01166,FEA-01166,Terelj Gol,,47.95,107.58333,,https://w3id.org/kge-mn/tourism/resource/SUM-200,Q34968369,Wikidata,Q34968369
+https://w3id.org/kge-mn/tourism/resource/FEA-01167,FEA-01167,Ara Hunjlg Gol,,49.01667,107.66667,,https://w3id.org/kge-mn/tourism/resource/SUM-147,Q55534765,Wikidata,Q55534765
+https://w3id.org/kge-mn/tourism/resource/FEA-01168,FEA-01168,Baruun Bayan Gol,,48.11667,107.65,,https://w3id.org/kge-mn/tourism/resource/SUM-147,Q55568364,Wikidata,Q55568364
+https://w3id.org/kge-mn/tourism/resource/FEA-01169,FEA-01169,Baruun Baydlik Gol,,47.85,108.46667,,https://w3id.org/kge-mn/tourism/resource/SUM-019,Q55568365,Wikidata,Q55568365
+https://w3id.org/kge-mn/tourism/resource/FEA-01220,FEA-01220,Yelatuy,,49.26667,109.45,,https://w3id.org/kge-mn/tourism/resource/SUM-028,Q34964244,Wikidata,Q34964244
+https://w3id.org/kge-mn/tourism/resource/FEA-01221,FEA-01221,Tengelengiin Gol,,47.71667,109.71667,,https://w3id.org/kge-mn/tourism/resource/SUM-216,Q34964978,Wikidata,Q34964978
+https://w3id.org/kge-mn/tourism/resource/FEA-01222,FEA-01222,Kheyg Aral Gol,,49.11667,109.86667,,https://w3id.org/kge-mn/tourism/resource/SUM-028,Q35425780,Wikidata,Q35425780
+https://w3id.org/kge-mn/tourism/resource/FEA-01223,FEA-01223,Baruun Shartsa,,49.08333,109.46667,,https://w3id.org/kge-mn/tourism/resource/SUM-028,Q55568375,Wikidata,Q55568375
+https://w3id.org/kge-mn/tourism/resource/FEA-01224,FEA-01224,Bayan Gol,,48.58333,110.0,,https://w3id.org/kge-mn/tourism/resource/SUM-028,Q55569365,Wikidata,Q55569365
+https://w3id.org/kge-mn/tourism/resource/FEA-01258,FEA-01258,Burhantïn Sayr,,42.48333,108.78333,,https://w3id.org/kge-mn/tourism/resource/SUM-307,Q35355740,Wikidata,Q35355740
+https://w3id.org/kge-mn/tourism/resource/FEA-01259,FEA-01259,Hajuu Shandïn Sayr,,42.6,109.75,,https://w3id.org/kge-mn/tourism/resource/SUM-307,Q35419034,Wikidata,Q35419034
+https://w3id.org/kge-mn/tourism/resource/FEA-01260,FEA-01260,Havchig Eregiyn Sayr,,42.6,109.76667,,https://w3id.org/kge-mn/tourism/resource/SUM-307,Q35419830,Wikidata,Q35419830
+https://w3id.org/kge-mn/tourism/resource/FEA-01261,FEA-01261,Hushuu Haylastayn Sayr,,42.43333,108.68333,,https://w3id.org/kge-mn/tourism/resource/SUM-307,Q35420776,Wikidata,Q35420776
+https://w3id.org/kge-mn/tourism/resource/FEA-01262,FEA-01262,Huh Tolgoyn Sayr,,42.75,109.83333,,https://w3id.org/kge-mn/tourism/resource/SUM-307,Q35420814,Wikidata,Q35420814
+https://w3id.org/kge-mn/tourism/resource/FEA-01263,FEA-01263,Shavagiyn Sayr,,42.58333,109.75,,https://w3id.org/kge-mn/tourism/resource/SUM-307,Q49766980,Wikidata,Q49766980
+https://w3id.org/kge-mn/tourism/resource/FEA-01264,FEA-01264,Sogoogiyn Sayr,,42.65,109.88333,,https://w3id.org/kge-mn/tourism/resource/SUM-307,Q49767837,Wikidata,Q49767837
+https://w3id.org/kge-mn/tourism/resource/FEA-01265,FEA-01265,Tsagaan Eregiyn Sayr,,42.61667,109.85,,https://w3id.org/kge-mn/tourism/resource/SUM-307,Q49769789,Wikidata,Q49769789
+https://w3id.org/kge-mn/tourism/resource/FEA-01266,FEA-01266,Bayan Suhay Gol,,43.15,107.73333,,https://w3id.org/kge-mn/tourism/resource/SUM-300,Q55569377,Wikidata,Q55569377
+https://w3id.org/kge-mn/tourism/resource/FEA-01317,FEA-01317,Usgiy Aman Sayr,,44.53333,111.51667,,https://w3id.org/kge-mn/tourism/resource/SUM-146,Q35313763,Wikidata,Q35313763
+https://w3id.org/kge-mn/tourism/resource/FEA-01318,FEA-01318,Haylastayn Sayr,,44.35,111.4,,https://w3id.org/kge-mn/tourism/resource/SUM-146,Q35419889,Wikidata,Q35419889
+https://w3id.org/kge-mn/tourism/resource/FEA-01319,FEA-01319,Ruslo Tsagan-Ergiyn-Gol,,44.79611,110.20722,,https://w3id.org/kge-mn/tourism/resource/SUM-222,Q49754932,Wikidata,Q49754932
+https://w3id.org/kge-mn/tourism/resource/FEA-01352,FEA-01352,Sooktuy,,49.10528,111.08722,,https://w3id.org/kge-mn/tourism/resource/SUM-123,Q35297270,Wikidata,Q35297270
+https://w3id.org/kge-mn/tourism/resource/FEA-01353,FEA-01353,Kheshiliggor,,49.15,110.23333,,https://w3id.org/kge-mn/tourism/resource/SUM-028,Q35425339,Wikidata,Q35425339
+https://w3id.org/kge-mn/tourism/resource/FEA-01354,FEA-01354,Amagalantayn Gol,,48.98333,110.58333,,https://w3id.org/kge-mn/tourism/resource/SUM-071,Q55532119,Wikidata,Q55532119
+https://w3id.org/kge-mn/tourism/resource/FEA-01355,FEA-01355,Bambaldzhur Gol,,49.08333,110.38556,,https://w3id.org/kge-mn/tourism/resource/SUM-071,Q55567502,Wikidata,Q55567502
+https://w3id.org/kge-mn/tourism/resource/FEA-01356,FEA-01356,Barhïn Gol,,48.7,110.31667,,https://w3id.org/kge-mn/tourism/resource/SUM-071,Q55568098,Wikidata,Q55568098
+https://w3id.org/kge-mn/tourism/resource/FEA-01357,FEA-01357,Barun Khorey,,49.15333,110.44056,,https://w3id.org/kge-mn/tourism/resource/SUM-071,Q55568357,Wikidata,Q55568357
+https://w3id.org/kge-mn/tourism/resource/FEA-01373,FEA-01373,Hadatïn Sayr,,43.11667,110.65,,https://w3id.org/kge-mn/tourism/resource/SUM-311,Q35418902,Wikidata,Q35418902
+https://w3id.org/kge-mn/tourism/resource/FEA-01407,FEA-01407,Ara Unarshi Gol,,49.3,112.13333,,https://w3id.org/kge-mn/tourism/resource/SUM-123,Q55534788,Wikidata,Q55534788
+https://w3id.org/kge-mn/tourism/resource/FEA-01408,FEA-01408,Araiin Gol,,49.41667,112.36667,,https://w3id.org/kge-mn/tourism/resource/SUM-041,Q55534827,Wikidata,Q55534827
+https://w3id.org/kge-mn/tourism/resource/FEA-01409,FEA-01409,Bituu Gol,,49.46667,112.5,,https://w3id.org/kge-mn/tourism/resource/SUM-041,Q55572051,Wikidata,Q55572051
+https://w3id.org/kge-mn/tourism/resource/FEA-01473,FEA-01473,Dartaiin Gol,,49.16667,112.75,,https://w3id.org/kge-mn/tourism/resource/SUM-041,Q55587171,Wikidata,Q55587171
+https://w3id.org/kge-mn/tourism/resource/FEA-01502,FEA-01502,Dzuun Berhiyn Guu,,44.83333,113.7,,https://w3id.org/kge-mn/tourism/resource/SUM-201,Q35397436,Wikidata,Q35397436
+https://w3id.org/kge-mn/tourism/resource/FEA-01503,FEA-01503,Sayrïn Guu,,44.88333,113.73333,,https://w3id.org/kge-mn/tourism/resource/SUM-201,Q49766058,Wikidata,Q49766058
+https://w3id.org/kge-mn/tourism/resource/FEA-01504,FEA-01504,Urt Guu,,44.8,113.66667,,https://w3id.org/kge-mn/tourism/resource/SUM-201,Q49770176,Wikidata,Q49770176
+https://w3id.org/kge-mn/tourism/resource/FEA-01505,FEA-01505,Bayan Gol,,45.41667,113.58333,,https://w3id.org/kge-mn/tourism/resource/SUM-201,Q55569369,Wikidata,Q55569369
+https://w3id.org/kge-mn/tourism/resource/FEA-01544,FEA-01544,Bayan Galiin Gol,,48.61667,114.38333,,https://w3id.org/kge-mn/tourism/resource/SUM-245,Q55569361,Wikidata,Q55569361
+https://w3id.org/kge-mn/tourism/resource/FEA-01579,FEA-01579,Duchin River,,49.65,114.76667,,https://w3id.org/kge-mn/tourism/resource/SUM-131,Q56545461,Wikidata,Q56545461
+https://w3id.org/kge-mn/tourism/resource/FEA-01652,FEA-01652,Adagiin Gol,,46.3,115.75,,https://w3id.org/kge-mn/tourism/resource/SUM-151,Q55528402,Wikidata,Q55528402
+https://w3id.org/kge-mn/tourism/resource/FEA-01653,FEA-01653,Ashatayn Bulag Gol,,47.1,115.88333,,https://w3id.org/kge-mn/tourism/resource/SUM-191,Q55564415,Wikidata,Q55564415
+https://w3id.org/kge-mn/tourism/resource/FEA-01666,FEA-01666,Baruun Hobudo Gol,,46.05,115.51667,,https://w3id.org/kge-mn/tourism/resource/SUM-151,Q55568367,Wikidata,Q55568367
+https://w3id.org/kge-mn/tourism/resource/FEA-01667,FEA-01667,Baruun Nohoton Gol,,45.51667,115.7,,https://w3id.org/kge-mn/tourism/resource/SUM-151,Q55568369,Wikidata,Q55568369
+https://w3id.org/kge-mn/tourism/resource/FEA-01668,FEA-01668,Chono Gol,,45.83333,115.33333,,https://w3id.org/kge-mn/tourism/resource/SUM-151,Q55582753,Wikidata,Q55582753
+https://w3id.org/kge-mn/tourism/resource/FEA-01680,FEA-01680,Teliin Gol,,49.8,115.7,,https://w3id.org/kge-mn/tourism/resource/SUM-118,Q34962248,Wikidata,Q34962248
+https://w3id.org/kge-mn/tourism/resource/FEA-01702,FEA-01702,Tahir Guu,,46.66667,117.7,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q49768166,Wikidata,Q49768166
+https://w3id.org/kge-mn/tourism/resource/FEA-01703,FEA-01703,Abdaranta Bulag,,47.03333,118.0,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q55528001,Wikidata,Q55528001
+https://w3id.org/kge-mn/tourism/resource/FEA-01704,FEA-01704,Bayan Gol,,47.16667,118.08333,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q55569362,Wikidata,Q55569362
+https://w3id.org/kge-mn/tourism/resource/FEA-01705,FEA-01705,Shine Gol,,47.16667,117.88333,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q105036834,Wikidata,Q105036834
+https://w3id.org/kge-mn/tourism/resource/FEA-01757,FEA-01757,Baytsïn Gol,,46.9,119.9,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q55569436,Wikidata,Q55569436
+https://w3id.org/kge-mn/tourism/resource/FEA-01758,FEA-01758,Buyan Gol,,46.78333,119.48333,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q55577672,Wikidata,Q55577672
+https://w3id.org/kge-mn/tourism/resource/FEA-01759,FEA-01759,Buriyn Golïn Baruun Salaa,,46.78333,119.78333,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q55578224,Wikidata,Q55578224
+https://w3id.org/kge-mn/tourism/resource/FEA-01760,FEA-01760,Buriyn Golïn Dund Salaa,,46.75,119.8,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q55578225,Wikidata,Q55578225
+https://w3id.org/kge-mn/tourism/resource/FEA-01761,FEA-01761,Chamara Usatay Gol,,47.08333,118.63333,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q55581210,Wikidata,Q55581210
+https://w3id.org/kge-mn/tourism/resource/FEA-01769,FEA-01769,Umhiy Bulag,,47.55,118.91667,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q34924957,Wikidata,Q34924957
+https://w3id.org/kge-mn/tourism/resource/FEA-01770,FEA-01770,Malhin Gol,,47.9,117.83333,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q35484701,Wikidata,Q35484701

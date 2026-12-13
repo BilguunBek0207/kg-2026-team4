@@ -1,0 +1,108 @@
+\section{Language Definition}
+\label{sec:language}
+This phase removes language heterogeneity from the project. The inputs are the PF sheet, the purpose ER model and the standard dataset from Phase~2 (Section~\ref{sec:infogathering}). The outputs are (i) the \emph{language resource}: the concepts used in the KG, each with a unique ID, and words and a gloss in English and Mongolian, and (ii) the \emph{filtered resources}: the standard dataset, reduced to the elements that these concepts define. The phase has two activities: concept identification (Section~\ref{sec:lang-concepts}) and dataset filtering (Section~\ref{sec:lang-filter}).
+
+\subsection{Concept identification}\label{sec:lang-concepts}
+\noindent\textbf{Step 1 -- Concept selection.} We took candidate concepts from four places: the ETypes and relationships of the ER model; the data properties of each EType in the PF sheet and in the data dictionary of the standard dataset; the controlled vocabularies from Phase~2 (\texttt{level}, \texttt{feature\_type}, \texttt{attraction\_type}, \texttt{accommodation\_type}, \texttt{service\_type}, \texttt{activity\_category}, \texttt{season}, \texttt{currency}); and the list of 18 activities. We kept a candidate only if a competency question needs it or if it records provenance. Compound column names were reduced to one concept: all \texttt{*\_type} columns use \emph{type}, \texttt{name} and \texttt{name\_mn} use \emph{name} (with a language tag), and \texttt{duration\_hours}/\texttt{duration\_days} use \emph{duration} with the unit concepts \emph{hour} and \emph{day}. Inverse object properties (\texttt{offeredBy}, \texttt{isStopOf}, \ldots) use the concept of their main property. When we added CQ9--CQ14 after the Phase~1 feedback, we did not need any new concept: \emph{open season}, \emph{opening hours}, \emph{price}, \emph{currency}, \emph{duration} and \emph{winter} were already in the resource.
+
+\noindent\textbf{Step 2 -- UKC alignment.} For each concept we followed the three options of the course template. \textbf{Option 1:} we searched the word in the Universal Knowledge Core (UKC) portal (\url{https://ukc.datascientia.eu/concept}), chose the sense whose gloss fits our domain and recorded it as \texttt{UKC-<concept id>} (we also keep the global ID, GID). The English gloss and, if available, the Mongolian lemma (UKC lexicon \emph{mon}) come from the UKC. \textbf{Option 2:} if the UKC had no good concept but OpenStreetMap Map Features defines it, we used the URL of the OSM tag page as the ID. \textbf{Option 3:} otherwise we created a new concept in the project range \texttt{KGE25-4-xxxx} (namespace \url{https://w3id.org/kge-mn/tourism/concept/}) and wrote the words and glosses ourselves in both languages.
+Choosing the sense needed care, because many words have several meanings. For example, \emph{lake} has three UKC senses (a body of water and two pigments; we chose UKC-46230); \emph{spring} is both a water source (UKC-46531) and a season (UKC-73430); \emph{camp} has nine senses, and for the Mongolian ger camp we chose \emph{temporary lodgings in the country for travelers or vacationers} (UKC-15520). We solved \emph{range}, \emph{pass} and \emph{resort} in the same way. For object properties we used verb senses (e.g.\ \emph{lie} -- \emph{be located or situated somewhere}, UKC-105846, for \texttt{isLocatedIn}).
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{|>{\raggedright\arraybackslash}p{5cm}|c|c|c|c|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Kind of concept} & \color{white}\textbf{UKC (opt. 1)} & \color{white}\textbf{OSM (opt. 2)} & \color{white}\textbf{New (opt. 3)} & \color{white}\textbf{Total} \\ \hline
+ETypes & 7 & 1 & 2 & 10 \\ \hline
+Sub-types (type values) & 42 & 2 & 2 & 46 \\ \hline
+Object properties & 11 & 0 & 0 & 11 \\ \hline
+Data properties & 30 & 1 & 0 & 31 \\ \hline
+Other attribute values & 19 & 0 & 11 & 30 \\ \hline
+\textbf{Total} & \textbf{109} & \textbf{4} & \textbf{15} & \textbf{128} \\ \hline
+\end{tabular}
+\caption{Concepts of the language resource by kind and definition option}
+\label{tab:lang-counts}
+\end{table}
+
+Of the 128 concepts, 109 (85\%) are in the UKC. The concepts we had to create are typical \emph{Core} and \emph{Contextual} concepts of Mongolian tourism (Table~\ref{tab:lang-new}): the administrative unit \emph{soum}, the accommodation type \emph{homestay}, activities like \emph{camel riding} and \emph{sandboarding}, and our own ETypes \emph{service point} and \emph{activity offer}. All Common concepts (lake, hotel, price, season, \ldots) were in the UKC. So the more domain-specific a concept is, the more work the alignment needs.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{3.0cm}|>{\raggedright\arraybackslash}p{6.6cm}|>{\raggedright\arraybackslash}p{3.2cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{ConceptID} & \color{white}\textbf{Word (en)} & \color{white}\textbf{Gloss (en)} & \color{white}\textbf{Word (mn)} \\ \hline
+OSM tourism=attraction & tourist attraction & a place that tourists visit because of its natural, cultural or historical interest & аялал жуулчлалын үзвэр газар \\ \hline
+KGE25-4-0001 & service point & a point where travellers can obtain a service such as food, fuel, medical care, goods or transport & үйлчилгээний цэг \\ \hline
+KGE25-4-0002 & activity offer & an activity offered by an accommodation in a given season, possibly with a price and a duration & үйл ажиллагааны санал \\ \hline
+KGE25-4-0003 & soum & an administrative unit of the second level in Mongolia; a subdivision of an aimag & сум \\ \hline
+OSM boundary=protected\_area & protected area & an area of land legally protected because of its natural or cultural value & тусгай хамгаалалттай газар \\ \hline
+KGE25-4-0004 & homestay & accommodation in which a traveller stays in the home of a local (often herder) family & айлын буудал \\ \hline
+OSM tourism=guest\_house & guest house & a small, usually family-run house offering inexpensive rooms to travellers & зочны байр \\ \hline
+OSM opening\_hours & opening hours & the hours during which a service point is open to the public & ажиллах цаг \\ \hline
+KGE25-4-0005 & camel riding & riding a camel as a tourist activity, typically in the Gobi desert or on sand dunes & тэмээ унах \\ \hline
+KGE25-4-0006 & rafting & descending river rapids on an inflatable raft & рафтинг \\ \hline
+KGE25-4-0007 & wildlife watching & observing and photographing wild animals in their natural habitat & зэрлэг амьтан ажиглах \\ \hline
+KGE25-4-0008 & bird watching & observing and studying birds in their natural habitat & шувуу ажиглах \\ \hline
+KGE25-4-0009 & hot spring bathing & bathing in the water of a natural hot spring for relaxation or health & рашаан сувилал \\ \hline
+KGE25-4-0010 & sandboarding & sliding down sand dunes on a board & элсэн гулгалт \\ \hline
+KGE25-4-0011 & cultural visit, religious visit & visiting monasteries, temples or other places of cultural or religious heritage & соёл, шашны газар үзэх \\ \hline
+KGE25-4-0012 & museum visit & visiting a museum to see its exhibits & музей үзэх \\ \hline
+KGE25-4-0013 & fossil tour, archaeology tour & a tour to fossil or archaeological sites & олдвор, археологийн аялал \\ \hline
+KGE25-4-0014 & outdoor activity & a category of physically active activities that take place in the open air & гадаа үйл ажиллагаа \\ \hline
+KGE25-4-0015 & nature activity & a category of activities centred on observing nature, wildlife and plants & байгалийн үйл ажиллагаа \\ \hline
+\end{tabular}
+\caption{Concepts not found in the UKC (definition options 2 and 3)}
+\label{tab:lang-new}
+\end{table}
+
+\noindent\textbf{Mongolian words.} The UKC Mongolian lexicon has a lemma for 89 of the 109 UKC concepts we use, but almost no Mongolian glosses. So the Domain Expert checked every Mongolian word, changed lemmas that are not used in tourism (e.g.\ the UKC lemma for \emph{camping} is the general word \emph{аялал} `trip'; we use \emph{майхан аялал}) and wrote all Mongolian glosses. When the UKC had no Mongolian word (e.g.\ \emph{wetland}, \emph{national park}, \emph{boating}, \emph{yurt}), we used the terms of Mongolian tourism sources (\emph{намгархаг газар}, \emph{байгалийн цогцолборт газар}, \emph{завиар аялах}, \emph{гэр}).
+
+\noindent\textbf{Step 3 -- Building the language resource.} We collected the concepts in the course template (\texttt{Team4\_Language\_Resource.xlsx}). The first five columns are those of the template: \emph{ConceptID}, \emph{Word-en}, \emph{Gloss-en}, \emph{Word-Other language} and \emph{Gloss-Other language} (Mongolian). To make each concept traceable we added: the concept label (\texttt{ConceptLabel\_ConceptID}, e.g.\ \texttt{Lake\_UKC-46230}), the kind of concept, the definition option, the UKC GID, the UKC Mongolian lemma, the purpose element it comes from, the dataset columns and values it defines, and its name in the KG. Two more sheets give the column-to-concept and value-to-concept mappings used for filtering. The resource is also published as CSV and as a SKOS concept scheme (\texttt{language\_resource.ttl}, with English and Mongolian \texttt{prefLabel}/\texttt{altLabel}/\texttt{definition}).
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{4.4cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{ConceptID} & \color{white}\textbf{Word-en} & \color{white}\textbf{Gloss-en} & \color{white}\textbf{Word-mn} & \color{white}\textbf{Gloss-mn} \\ \hline
+UKC-46230 & lake & a body of (usually fresh) water surrounded by land & нуур & хуурай газраар хүрээлэгдсэн (ихэвчлэн цэнгэг) усан сан \\ \hline
+UKC-15520 & tourist camp, ger camp, camp & temporary lodgings in the country for travelers or vacationers & жуулчны бааз, гэр бааз & хөдөө нутагт аялагч, амрагчдад зориулсан түр байрлах газар (ихэвчлэн гэрт) \\ \hline
+UKC-45669 & aimag, province & the territory occupied by one of the constituent administrative districts of a nation & аймаг & Монгол Улсын засаг захиргааны нэгдүгээр шатны нэгж \\ \hline
+UKC-105846 & is located in, lie & be located or situated somewhere; occupy a certain position & -д байрлана & тодорхой газарт оршино; тодорхой байрлал эзэлнэ \\ \hline
+UKC-65568 & capacity & the amount that can be contained & багтаамж & багтаах боломжтой хэмжээ (зочдын тоо) \\ \hline
+UKC-73445 & open season, season & a period of the year marked by special events or activities in some field & ажиллах улирал & жилийн тухайн үйл ажиллагаа явагддаг хугацаа \\ \hline
+UKC-2231 & horseback riding, horse riding & the sport of siting on the back of a horse while controlling its movements & морь унах & морины хөдөлгөөнийг удирдан нуруун дээр нь сууж явах спорт \\ \hline
+UKC-73431 & summer & the warmest season of the year; in the northern hemisphere it extends from the summer solstice to the autumnal equinox & зун & жилийн хамгийн дулаан улирал \\ \hline
+\end{tabular}
+\caption{Excerpt of the language resource (\texttt{Team4\_Language\_Resource.xlsx})}
+\label{tab:lang-excerpt}
+\end{table}
+
+\subsection{Dataset filtering}\label{sec:lang-filter}
+Filtering aligns the data layer with the language layer. A script (\texttt{filter\_dataset.py}) reads the standard dataset and applies four rules: (1)~every file must match an EType concept; (2)~every column must be mapped to a concept, otherwise it is removed; (3)~every value of a controlled-vocabulary column must be mapped to a concept -- an entity whose type has no concept is removed, and the concept ID of its type is added in a new column (\texttt{type\_concept\_id}, \texttt{activity\_concept\_id}); (4)~links to removed entities are cleared, and weak entities (\emph{ActivityOffer}, \emph{RouteStop}) that lose a required link are removed. Every removal is written to \texttt{filtering\_log.csv}.
+In this submission we ran the filtering on the standard dataset v0.9 (administrative units, Natural Earth features and all data produced by the team), which is the version in the team repository. The bulk OpenStreetMap and Wikidata records of v1.0 (Table~\ref{tab:ig-dataset}) are filtered with the same script and rules. The column decisions below are the same for v1.0, and the value mapping already includes the OSM and Wikidata type values of v1.0 (e.g.\ \emph{cafe}, \emph{pharmacy}, \emph{railway station}, \emph{guesthouse}). v1.0 records whose type has no concept will be removed and logged.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{3.4cm}|c|c|c|c|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{File} & \color{white}\textbf{EType} & \color{white}\textbf{EType concept} & \color{white}\textbf{Rows in} & \color{white}\textbf{Rows out} & \color{white}\textbf{Cols in} & \color{white}\textbf{Cols out} \\ \hline
+administrative\_unit.csv & AdministrativeUnit & UKC-45009 & 361 & 361 & 11 & 11 \\ \hline
+tourist\_attraction.csv & TouristAttraction & OSM tourism=attraction & 17 & 17 & 14 & 14 \\ \hline
+geographic\_feature.csv & GeographicFeature & UKC-46140 & 24 & 24 & 12 & 11 \\ \hline
+accommodation.csv & Accommodation & UKC-13946 & 50 & 50 & 16 & 13 \\ \hline
+service\_point.csv & ServicePoint & KGE25-4-0001 & 0 & 0 & 10 & 10 \\ \hline
+activity.csv & Activity & UKC-2006 & 18 & 18 & 3 & 3 \\ \hline
+activity\_offer.csv & ActivityOffer & KGE25-4-0002 & 9 & 9 & 10 & 10 \\ \hline
+tour\_route.csv & TourRoute & UKC-31663 & 2 & 2 & 7 & 7 \\ \hline
+route\_stop.csv & RouteStop & UKC-5348 & 21 & 21 & 5 & 5 \\ \hline
+\textbf{Total} &  &  & 502 & 502 & 88 & 84 \\ \hline
+\end{tabular}
+\caption{Filtered resources: rows and columns before (in) and after (out) filtering (run on standard dataset v0.9)}
+\label{tab:lang-filter}
+\end{table}
+
+\noindent\textbf{Removed elements.} These columns were removed because no concept defines them: \texttt{geographic\_feature.note} (a free-text note on data quality, not a property of the ER model); \texttt{accommodation.accommodation\_subtype} (the original free label, replaced by \texttt{accommodation\_type} with the concept \emph{type}); \texttt{accommodation.phone\_unverified} (phone numbers without a source; there is no concept for unverified contact data); \texttt{accommodation.location\_source} (provenance used only during integration; \texttt{source} is used instead). No entity was removed: every type value in the dataset has a concept.
+
+\noindent\textbf{Result.} The language resource has 128 concepts (109 UKC, 4 OSM, 15 new); 90 of them are used by the filtered data. We keep the others because the ER model or the CQs need them, although there is no data yet (e.g.\ \emph{opening hours}, \emph{entrance fee}, the season \emph{winter}). The filtered resources are the input of the Knowledge Definition phase, where the concepts become the classes and properties of the teleontology.
+
+\noindent\textbf{Open issues.} (i) The new concepts (Option~3) should be sent to the UKC after a quality check; (ii) some Mongolian words of UKC concepts are rare or descriptive and will be checked by a second native speaker; (iii) the OSM concepts (Option~2) have no Mongolian gloss in their source, so we translated them ourselves.

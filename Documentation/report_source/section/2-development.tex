@@ -1,0 +1,18 @@
+\section{Project Development}
+\label{sec:development}
+To reach the project goals we build an Entity Graph (EG) with information about tourist destinations, natural and cultural attractions, accommodation, nearby services, tourism activities, tour routes and their administrative locations.
+
+Most of the EG comes from existing open knowledge resources and datasets (Section~\ref{sec:resources}). We add a small amount of data that we produce ourselves. In this way we get the good coverage of known sources, plus project-specific information that public datasets do not have.
+
+The work follows the phases of iTelos. Phase 1 defines the purpose, requirements and scope. Phase 2 collects and prepares the data. Phases 3 and 4 define the language and the knowledge, by mapping our concepts to the UKC and to reference ontologies. Phase 5 defines the entities, builds the Entity Graph and evaluates it with the competency questions.
+
+\subsection{Data Production}
+\label{sec:dataproduction}
+Open datasets give useful information about tourism in Mongolia, but some attributes and relations needed by the competency questions (CQs) are missing or not detailed enough. So the team also produces data:
+\begin{itemize}
+\item \textbf{Tour routes and stops} (TourRoute, RouteStop; CQ3): collected by hand from public itineraries of tour operators. We store one row per stop with the route ID, stop order, day number and attraction.
+\item \textbf{Activity offers} (ActivityOffer; CQ5, CQ7): collected from the websites of ger camps and resorts in the pilot aimags (Khuvsgul, Arkhangai and Tuv). Each offer has the activity, the provider, the season and the price.
+\item \textbf{Missing accommodation attributes:} capacity and open season of ger camps and other accommodation, when OpenStreetMap (OSM) does not have them.
+\item \textbf{Administrative locations:} we link each point entity to its soum and aimag with a point-in-polygon check on the OSM boundaries. This gives the \emph{is located in} relations.
+\end{itemize}
+All produced data are kept in tables with stable IDs. Each row has its source and collection date, so it can be traced and updated later. In the next phases we will convert these records to RDF and link them to OSM, GeoNames and Wikidata IDs where possible. Our goal is five-star Linked Open Data that other projects can reuse.

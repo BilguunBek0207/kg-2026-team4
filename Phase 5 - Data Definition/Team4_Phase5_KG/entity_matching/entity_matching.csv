@@ -1,0 +1,42 @@
+check,etype,kept,kept_name,kept_source,matched,matched_name,distance_km,matched_source,decision
+"identifying set {EType, name, soum, position}",FuelStation_GID-18641,SVC-00182,Fuel station (Петровис),OpenStreetMap,SVC-05388,Fuel station,0.088,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",FuelStation_GID-18641,SVC-04677,MT,OpenStreetMap,SVC-05603,MT,0.097,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-00681,Dulaan Haan Uul,Wikidata,FEA-00682,Dulaan-Haan Uul,8.089,Wikidata,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-01012,Gorhi Uul,Wikidata,FEA-01043,Gorhi Uul,8.294,Wikidata,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-01415,Uhaa Tolgoy,Wikidata,FEA-01416,Uhaa Tolgoy Uul,10.578,Wikidata,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-01903,Khoitu-Agui-Ula,OpenStreetMap,FEA-01904,Khoitu-Agui-Ula,8.271,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-01960,Djigleg-Ula,OpenStreetMap,FEA-01961,Djigleg-Ula,5.727,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-01971,Bostag-Ula,OpenStreetMap,FEA-01972,Bostag-Ula,6.931,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-02258,khiliin ovoo,OpenStreetMap,FEA-02260,khiliin ovoo,6.081,OpenStreetMap,"keep both: generic name, different position"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-02258,khiliin ovoo,OpenStreetMap,FEA-02262,khiliin ovoo,11.599,OpenStreetMap,"keep both: generic name, different position"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-02284,Argalant,OpenStreetMap,FEA-02286,Argalant,5.15,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-02334,Khaich,OpenStreetMap,FEA-02335,Khaich,7.922,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-02391,tseg,OpenStreetMap,FEA-02392,tseg,8.53,OpenStreetMap,"keep both: generic name, different position"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-02439,tseg,OpenStreetMap,FEA-02441,tseg,8.271,OpenStreetMap,"keep both: generic name, different position"
+"identifying set {EType, name, soum, position}",Mountain_GID-49901,FEA-02581,Khukh adar uul,OpenStreetMap,FEA-02636,Khukh adar,6.607,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",Restaurant_GID-22500,SVC-06809,Vegan cafe,OpenStreetMap,SVC-06848,Vegan café,0.008,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",TouristAttraction_OSM-tourism-attraction,ATR-0486,Khiid,OpenStreetMap,ATR-1401,Khiid,1.012,OpenStreetMap,"keep both: generic name, different position"
+"identifying set {EType, name, soum, position}",TouristAttraction_OSM-tourism-attraction,ATR-1188,Cave,OpenStreetMap,ATR-1191,Cave,0.602,OpenStreetMap,"keep both: generic name, different position"
+"identifying set {EType, name, soum, position}",TouristAttraction_OSM-tourism-attraction,ATR-1212,Temple,OpenStreetMap,ATR-1213,Temple,0.126,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",TouristAttraction_OSM-tourism-attraction,ATR-1392,Muzei,OpenStreetMap,ATR-1393,Muzei,0.028,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",TouristAttraction_OSM-tourism-attraction,ATR-1573,Stupa,OpenStreetMap,ATR-1574,Stupa,0.008,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",TouristAttraction_OSM-tourism-attraction,ATR-1573,Stupa,OpenStreetMap,ATR-1575,Stupa,0.017,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",TouristAttraction_OSM-tourism-attraction,ATR-1573,Stupa,OpenStreetMap,ATR-1576,Stupa,0.054,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",TouristAttraction_OSM-tourism-attraction,ATR-1573,Stupa,OpenStreetMap,ATR-1577,Stupa,0.052,OpenStreetMap,"merge: same entity, keep the more reliable source"
+"identifying set {EType, name, soum, position}",TouristAttraction_OSM-tourism-attraction,ATR-1573,Stupa,OpenStreetMap,ATR-1578,Stupa,0.049,OpenStreetMap,"merge: same entity, keep the more reliable source"
+same Wikidata QID Q25631254,TouristAttraction_OSM-tourism-attraction / Mountain_GID-49901,ATR-0351,Tsetsee Gun,OpenStreetMap,FEA-01822,Tsetsee Gun,,OpenStreetMap,"same place in two roles: link, do not merge"
+same Wikidata QID Q4476814,TouristAttraction_OSM-tourism-attraction,ATR-0014,Uran Togoo Volcano,Team (manual),ATR-1361,Uran-Togoo Tulga uulyn dursgalt gazar,,OpenStreetMap,same entity
+"attraction = feature (name, soum)",TouristAttraction / Lake_GID-49734,ATR-0001,Khuvsgul Lake,Team (manual),FEA-00001,Khuvsgul Nuur,,Natural Earth,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / SandDunes_GID-49441,ATR-0003,Khongoryn Els,Team (manual),FEA-03136,Khongoryn Els,,OpenStreetMap,two roles of one place: has_isSituatedAt (link to add)
+"attraction = feature (name, soum)",TouristAttraction / Spring_GID-50318,ATR-0006,Tsenkher Hot Spring,Team (manual),FEA-00120,Tsenkher Hot Spring,,Wikidata,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / MountainRange_GID-50124,ATR-0155,Turgen,Wikidata,FEA-00042,Turgen,,Wikidata,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / Mountain_GID-49901,ATR-0202,Asgatyn davaany khyar,OpenStreetMap,FEA-01778,Asgatyn davaany khyar,,OpenStreetMap,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / Cave_GID-49272,ATR-0260,Taliin Agui,OpenStreetMap,FEA-01810,Taliin Agui,,OpenStreetMap,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / Mountain_GID-49901,ATR-0351,Tsetsee Gun,OpenStreetMap,FEA-01822,Tsetsee Gun,,OpenStreetMap,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / SandDunes_GID-49441,ATR-0353,Khongoryn Els,OpenStreetMap,FEA-03136,Khongoryn Els,,OpenStreetMap,two roles of one place: has_isSituatedAt (link to add)
+"attraction = feature (name, soum)",TouristAttraction / Mountain_GID-49901,ATR-0362,Ulaan lonkh uul,OpenStreetMap,FEA-02802,Ulaan lonkh uul,,OpenStreetMap,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / Lake_GID-49734,ATR-0366,Oigon nuur,OpenStreetMap,FEA-00066,Oigon Lake,,Wikidata,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / Mountain_GID-49901,ATR-0401,Ikhsansar uul,OpenStreetMap,FEA-02001,Ikh Sansar uul,,OpenStreetMap,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / Lake_GID-49734,ATR-0511,Shireet nuur,OpenStreetMap,FEA-03135,Shireet nuur,,OpenStreetMap,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / Lake_GID-49734,ATR-1010,Nuurmogoi,OpenStreetMap,FEA-03112,Nuurmogoi,,OpenStreetMap,two roles of one place: has_isSituatedAt (already linked)
+"attraction = feature (name, soum)",TouristAttraction / Spring_GID-50318,ATR-1026,Talyn Meltes,OpenStreetMap,FEA-02024,talyn meltes,,OpenStreetMap,two roles of one place: has_isSituatedAt (link to add)

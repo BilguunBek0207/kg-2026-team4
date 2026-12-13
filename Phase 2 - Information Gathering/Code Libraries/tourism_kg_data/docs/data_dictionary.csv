@@ -1,0 +1,89 @@
+file,etype,property,description,example
+administrative_unit.csv,AdministrativeUnit,unit_id,"Identifier: ISO 3166-2 code for aimags/capital, SUM-nnn for soums/districts",MN-035
+administrative_unit.csv,AdministrativeUnit,name,Name (English / Latin script),Orkhon
+administrative_unit.csv,AdministrativeUnit,level,aimag | capital | soum | district,aimag
+administrative_unit.csv,AdministrativeUnit,code,ISO 3166-2:MN code,MN-035
+administrative_unit.csv,AdministrativeUnit,area_km2,Approximate area (km2),734.0
+administrative_unit.csv,AdministrativeUnit,part_of_unit_id,is part of -> AdministrativeUnit,MN-059
+administrative_unit.csv,AdministrativeUnit,name_mn,Name in Mongolian Cyrillic,Орхон
+administrative_unit.csv,AdministrativeUnit,latitude,WGS84 latitude (decimal degrees),49.01885
+administrative_unit.csv,AdministrativeUnit,longitude,WGS84 longitude (decimal degrees),104.27207
+administrative_unit.csv,AdministrativeUnit,source,Source dataset,geoBoundaries
+administrative_unit.csv,AdministrativeUnit,source_id,"Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)",14279143B15424694570155
+tourist_attraction.csv,TouristAttraction,attraction_id,Identifier of the tourist attraction,ATR-0001
+tourist_attraction.csv,TouristAttraction,name,Name (English / Latin script),Khuvsgul Lake
+tourist_attraction.csv,TouristAttraction,attraction_type,National Park | Lake | Monastery | ...,Lake
+tourist_attraction.csv,TouristAttraction,description,Short description (original label from the team sheet),Freshwater Lake
+tourist_attraction.csv,TouristAttraction,latitude,WGS84 latitude (decimal degrees),51.1
+tourist_attraction.csv,TouristAttraction,longitude,WGS84 longitude (decimal degrees),100.48
+tourist_attraction.csv,TouristAttraction,entrance_fee,Entrance fee (MNT) - not yet collected,
+tourist_attraction.csv,TouristAttraction,located_in_unit_id,"is located in -> AdministrativeUnit (soum if known, else aimag)",SUM-303
+tourist_attraction.csv,TouristAttraction,situated_at_feature_id,is situated at -> GeographicFeature,FEA-00001
+tourist_attraction.csv,TouristAttraction,name_mn,Name in Mongolian Cyrillic,Хөвсгөл нуур
+tourist_attraction.csv,TouristAttraction,elevation_m,Elevation in metres,1645.0
+tourist_attraction.csv,TouristAttraction,coordinate_quality,approximate = coordinates added manually during cleaning,approximate
+tourist_attraction.csv,TouristAttraction,source,Source dataset,Team (manual)
+tourist_attraction.csv,TouristAttraction,source_id,"Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)",placeandresort.csv
+geographic_feature.csv,GeographicFeature,feature_id,takes place at -> GeographicFeature (for ActivityOffer) / identifier (GeographicFeature),FEA-00001
+geographic_feature.csv,GeographicFeature,name,Name (English / Latin script),Khuvsgul Nuur
+geographic_feature.csv,GeographicFeature,feature_type,Lake | River | Mountain Range | Desert | Plateau | ...,Lake
+geographic_feature.csv,GeographicFeature,latitude,WGS84 latitude (decimal degrees),51.0302
+geographic_feature.csv,GeographicFeature,longitude,WGS84 longitude (decimal degrees),100.48879
+geographic_feature.csv,GeographicFeature,elevation_m,Elevation in metres,
+geographic_feature.csv,GeographicFeature,located_in_unit_id,"is located in -> AdministrativeUnit (soum if known, else aimag)",SUM-303
+geographic_feature.csv,GeographicFeature,name_mn,Name in Mongolian Cyrillic,
+geographic_feature.csv,GeographicFeature,wikidata_qid,Wikidata item,Q192215
+geographic_feature.csv,GeographicFeature,note,Data-quality note,partly outside Mongolia
+geographic_feature.csv,GeographicFeature,source,Source dataset,Natural Earth
+geographic_feature.csv,GeographicFeature,source_id,"Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)",ne_10m_lakes:1159113373
+accommodation.csv,Accommodation,accommodation_id,Identifier of the accommodation,ACC-00001
+accommodation.csv,Accommodation,name,Name (English / Latin script),Toilogt Eco Ger Camp
+accommodation.csv,Accommodation,accommodation_type,Tourist Camp | Resort | Lodge | Homestay | Hotel ...,Tourist Camp
+accommodation.csv,Accommodation,capacity,Number of guests,120
+accommodation.csv,Accommodation,latitude,WGS84 latitude (decimal degrees),
+accommodation.csv,Accommodation,longitude,WGS84 longitude (decimal degrees),
+accommodation.csv,Accommodation,phone,Phone from a verifiable source,
+accommodation.csv,Accommodation,open_season,"Open months, MM-MM (01-12 = all year)",05-10
+accommodation.csv,Accommodation,located_in_unit_id,"is located in -> AdministrativeUnit (soum if known, else aimag)",SUM-003
+accommodation.csv,Accommodation,accommodation_subtype,Original type label,Ger Camp
+accommodation.csv,Accommodation,listed_near_attraction_id,Attraction under which the team listed the camp (provenance),ATR-0001
+accommodation.csv,Accommodation,phone_unverified,Phone from team sheet without recorded source,+976 99112233
+accommodation.csv,Accommodation,verified,False = not yet checked against a public source,False
+accommodation.csv,Accommodation,source,Source dataset,Team (manual)
+accommodation.csv,Accommodation,source_id,"Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)",placeandresort.csv:row2
+accommodation.csv,Accommodation,location_source,Public listing stating the soum,https://uk.trip.com/hotels/alag-erdene-hotel-detai
+service_point.csv,ServicePoint,service_id,Identifier of the service point,
+service_point.csv,ServicePoint,name,Name (English / Latin script),
+service_point.csv,ServicePoint,service_type,Restaurant | Cafe | Fuel Station | ...,
+service_point.csv,ServicePoint,opening_hours,Opening hours (OSM syntax),
+service_point.csv,ServicePoint,latitude,WGS84 latitude (decimal degrees),
+service_point.csv,ServicePoint,longitude,WGS84 longitude (decimal degrees),
+service_point.csv,ServicePoint,phone,Phone from a verifiable source,
+service_point.csv,ServicePoint,located_in_unit_id,"is located in -> AdministrativeUnit (soum if known, else aimag)",
+service_point.csv,ServicePoint,source,Source dataset,
+service_point.csv,ServicePoint,source_id,"Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)",
+activity.csv,Activity,activity_id,Identifier of the activity,ACT-01
+activity.csv,Activity,name,Name (English / Latin script),Hiking
+activity.csv,Activity,activity_category,Outdoor | Water | Nature | Culture | Wellness | Leisure,Outdoor
+activity_offer.csv,ActivityOffer,accommodation_id,Identifier of the accommodation,ACC-00004
+activity_offer.csv,ActivityOffer,activity_id,Identifier of the activity,ACT-02
+activity_offer.csv,ActivityOffer,season,summer | winter,summer
+activity_offer.csv,ActivityOffer,price,Price,8
+activity_offer.csv,ActivityOffer,currency,ISO 4217 currency,USD
+activity_offer.csv,ActivityOffer,duration_hours,Duration (hours),1
+activity_offer.csv,ActivityOffer,feature_id,takes place at -> GeographicFeature (for ActivityOffer) / identifier (GeographicFeature),FEA-00001
+activity_offer.csv,ActivityOffer,price_note,"Price as published (range, unit)",8 USD per hour or 25 USD per day
+activity_offer.csv,ActivityOffer,source,Source dataset,https://mongolia-guide.com/host/blue-pearl-khuvsgu
+activity_offer.csv,ActivityOffer,collection_date,Date the record was collected,2026-11-19
+tour_route.csv,TourRoute,route_id,Identifier of the tour route,TR-01
+tour_route.csv,TourRoute,name,Name (English / Latin script),Mongolia's natural splendors: a 20-day tour
+tour_route.csv,TourRoute,duration_days,Number of days,20
+tour_route.csv,TourRoute,start_unit_id,starts at -> AdministrativeUnit,MN-1
+tour_route.csv,TourRoute,operator,Tour operator,Local travel agency (listed on TravelLocal)
+tour_route.csv,TourRoute,source,Source dataset,https://www.travellocal.com/en/mongolia/tours/t/20
+tour_route.csv,TourRoute,collection_date,Date the record was collected,2026-11-19
+route_stop.csv,RouteStop,route_id,Identifier of the tour route,TR-01
+route_stop.csv,RouteStop,stop_order,Order of the stop in the route,1
+route_stop.csv,RouteStop,day_number,Day of the route,2
+route_stop.csv,RouteStop,attraction_id,Identifier of the tourist attraction,ATR-0013
+route_stop.csv,RouteStop,source,Source dataset,https://www.travellocal.com/en/mongolia/tours/t/20

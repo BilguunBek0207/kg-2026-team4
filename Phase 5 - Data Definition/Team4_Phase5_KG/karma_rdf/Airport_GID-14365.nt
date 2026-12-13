@@ -1,0 +1,459 @@
+<https://w3id.org/kge-mn/tourism/resource/SVC-00001> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Өлгий олон улсын нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00001> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ulgii International Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00001> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-210> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00001> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q2525980"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00001> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-210> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00001> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.99167"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00001> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00001"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00001> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "89.91972"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00003> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Булган Нисэх Буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00003> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00003"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00003> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bulgan Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-088> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00003> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00003> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "91.58194"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00003> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.10167"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00003> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q4460623"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00003> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-088> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00004> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.97333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-264> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00004> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-264> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00004> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "92.07972"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00004> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00004"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00004> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00004> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q1626999"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00004> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ulaangom Airport"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00005> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q2984444"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00005> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00005"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00005> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ховд нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00005> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khovd Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00005> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-093> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00005> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "91.62583"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00005> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.96139"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00005> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-093> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00006> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00006> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00006"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00006> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-024> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00006> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Baruunturuun Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00006> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "94.39917"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-024> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00006> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q3468740"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00006> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.65833"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00007> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00007"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00007> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-004> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00007> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q889486"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00007> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00007> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.71278"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00007> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Donoi Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00007> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Доной нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00007> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "96.52417"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00008> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "96.21917"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00008> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q952609"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00008> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00008"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00008> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.37583"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-327> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00008> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-327> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00008> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00008> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Алтай нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00008> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Altai Airport"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00009> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q4502623"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00009> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00009> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-003> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00009> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "100.1375"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00009> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00009"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00009> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "50.43944"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00009> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khatgal Airport"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-165> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00010> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.02639"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00010> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-165> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00010> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q16926596"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00010> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00010"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00010> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00010> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ovoot Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00010> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "101.33611"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00011> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00011"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00011> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "100.7"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00011> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.17056"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00011> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bayankhongor Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00011> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-066> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00011> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q1330977"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-066> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00011> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00012> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.66306"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00012> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00012"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00012> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Murun Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00012> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q2984299"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00012> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-195> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-195> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00012> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "100.09917"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00012> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SUM-149> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00013> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00013> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-149> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00013> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q11824310"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00013> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00013"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00013> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tsetserleg Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00013> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "101.478"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00013> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.4656"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00014> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khujirt Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00014> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.9253"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00014> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "102.778"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00014> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00014"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00014> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q564109"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00014> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00014> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-320> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-320> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00015> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q1635473"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00015> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "102.80194"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00015> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Arvaikheer Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00015> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-014> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00015> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00015> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.25028"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00015> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00015"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00016> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-305> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-305> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00016> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.24667"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00016> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Kharkhorin Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00016> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Хархорин нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00016> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00016> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q4461114"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00016> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "102.82611"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00016> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00016"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00017> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "103.48417"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00017> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00017> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bulgan Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00017> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-086> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00017> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.85417"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00017> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00017"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-086> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00017> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q1635483"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00018> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00018> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-304> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-304> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00018> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dalanzadgad Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00018> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.60861"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00018> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "104.36694"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00018> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00018"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00018> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q1431182"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00019> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "45.76667"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00019> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-235> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00019> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.28333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00019> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q1627007"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00019> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-235> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00019> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00019"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00019> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Mandalgovi Airport"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00020> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00020> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.81876"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00020> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Chinggis Khaan International Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00020> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-244> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00020> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.64338"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-244> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00020> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Чингис хаан олон улсын нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00020> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q14697701"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00020> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00020"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00025> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "105.57889"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00025> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00025> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-121> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00025> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00025> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00025"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00025> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q3468780"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00025> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Таван толгой нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00025> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tavan Tolgoi Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00025> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.77361"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-121> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00026> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00026> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q6400189"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00026> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00026> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.14361"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00026> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ханбумбат нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00026> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00026"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-300> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00026> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.84389"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00026> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-300> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00026> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khanbumbat Airport"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00028> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q837745"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-299> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00028> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Буянт-Ухаа олон улсын нисэх онгоцны буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00028> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-299> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00028> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00028"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00028> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.84306"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00028> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.76639"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00028> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Buyant-Ukhaa International Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00028> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00046> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00046> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "111.50778"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00046> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-123> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00046> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.015"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00046> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00046"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00046> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q4358624"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00046> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00046> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dadal Airport"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00048> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.66028"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00048> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00048"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00048> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-021> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00048> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Baruun-Urt Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00048> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "113.28528"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00048> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00048> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00048> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q2785149"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00049> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00049> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "114.64611"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00049> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.13556"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-167> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00049> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Choibalsan Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00049> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00049"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00049> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Чойбалсан нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00049> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-167> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00049> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q1932815"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00049> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00050> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.7147"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00050> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-290> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00050> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Uliastai Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SUM-290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00050> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q27728449"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00050> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00050> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00050"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00050> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "96.8472"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SUM-276> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00051> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q27728431"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00051> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-276> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00051> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.74"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00051> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00051> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "98.28"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00051> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00051"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00051> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00051> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tosontsengel (tugpahanan)"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/SUM-276> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00052> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tosontsengel Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00052> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q139582365"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00052> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-276> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00052> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00052> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00052"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00052> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.7408"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00052> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "98.2758"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00052> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00053> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00053> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q27728432"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00053> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-154> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00053> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00053"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00053> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00053> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Erdenet"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00053> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "101.4"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-154> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00053> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.5"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00055> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.7528"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00055> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q27728429"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-304> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00055> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Umnugobitour"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00055> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00055"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00055> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-304> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00055> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00055> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "104.128"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00055> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00075> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-020> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00075> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Maanit Airfield"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00075> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q4273720"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00075> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.36592"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00075> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00075"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00075> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00075> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "107.45599"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00075> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-00090> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-00090"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00090> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "110.7"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00090> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-308> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00090> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "Q27728430"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00090> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.32"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00090> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Underkhaan"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00090> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Wikidata"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-00090> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07527> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-071> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07527> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Онгоцны буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07527> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "110.608"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07527> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07527> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07527> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07527> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07527"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-071> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07527> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "48.6067"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07527> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/1042101442"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07528> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07528> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "44.97942"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07528> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Sainshand Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07528> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "110.17774"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07528> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-011> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07528> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/1042101461"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07528> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07528"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07528> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07533> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07533> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.66737"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07533> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07533> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "node/1984294498"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07533> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-021> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07533> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "113.28627"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07533> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Baruun-Urt Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07533> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07533"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07654> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07654"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07654> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07654> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-200> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07654> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.74327"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07654> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "107.37692"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-200> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07654> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Nalaikh Military Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07654> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07654> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/168831944"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07654> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Налайх цэргийн нисэх буудал"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07655> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Undurkhaan Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07655> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07655"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07655> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "110.60979"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07655> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07655> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-308> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07655> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/206503360"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07655> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.3052"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07655> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07655> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Өндөрхаан нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07656> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07656"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07656> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.86134"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07656> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.11748"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-300> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07656> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07656> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-300> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07656> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/206629215"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07656> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Oyu-Tolgoi"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07656> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07657> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/215497442"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07657> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "50.06701"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07657> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-281> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07657> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07657> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ulaangom Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07657> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07657> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Аэропорт Улангом"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07657> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "91.93787"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-281> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07657> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07657"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07661> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07661"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07661> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07661> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Отгонтэнгэр нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SUM-004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07661> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07661> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Otgontenger Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07661> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/297823696"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07661> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-004> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07661> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.70815"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07661> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "96.52512"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07662> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07662> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-165> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07662> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Овоот Толгойн нисэх онгоцны буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07662> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ovoot Tolgoi Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07662> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/297826185"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07662> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "101.3332"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07662> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-165> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07662> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07662"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07662> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.0126"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07663> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "46.37685"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07663> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Алтай нисэх буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07663> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07663> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/309920605"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07663> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Altai Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07663> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "96.21753"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-327> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07663> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-327> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07663> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07663"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07663> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07665> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/394118188"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07665> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-304> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07665> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Gurvan Saikan Airport"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07665> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-304> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07665> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "43.60945"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07665> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Гурван Сайхан нисэх онгоцны буудал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07665> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "104.3642"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07665> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07665> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07665"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/SVC-07670> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Airport_GID-14365> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07670> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dadal"@en .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07670> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "49.01495"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07670> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "OpenStreetMap"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07670> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "way/835351242"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07670> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/SUM-123> .
+<https://w3id.org/kge-mn/tourism/resource/SUM-123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07670> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "111.50779"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/SVC-07670> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "SVC-07670"^^<http://www.w3.org/2001/XMLSchema#string> .
+

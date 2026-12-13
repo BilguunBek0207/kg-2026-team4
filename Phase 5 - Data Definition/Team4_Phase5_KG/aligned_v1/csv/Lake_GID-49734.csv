@@ -1,0 +1,341 @@
+has_identifier_GID-39085,has_name_GID-2@en,has_name_GID-2@mn,has_latitude_GID-46263,has_longitude_GID-46270,has_elevation_GID-28270,has_isLocatedIn_GID-113597,has_wikidataIdentifier_GID-39085,has_source_GID-35781,has_sourceIdentifier_GID-39085
+FEA-00001,Khuvsgul Nuur,Хөвсгөл нуур,51.0302,100.48879,1645.0,SUM-303,Q192215,Natural Earth,ne_10m_lakes:1159113373
+FEA-00002,Khar-Us,Хар-Ус нуур,48.06477,92.34929,1157.0,SUM-093,Q1323267,Natural Earth,ne_10m_lakes:1159114107
+FEA-00003,Buir,Буйр нуур,47.82177,117.71951,,SUM-297,Q715788,Natural Earth,ne_10m_lakes:1159114715
+FEA-00004,Uureg,Үүрэг нуур,50.15225,91.0165,1425.0,SUM-232,Q978800,Natural Earth,ne_10m_lakes:1159115657
+FEA-00005,Dood Tsagaan,Доод цагаан нуур,51.39153,99.35948,1600.0,SUM-231,Q2721959,Natural Earth,ne_10m_lakes:1159115863
+FEA-00006,Achit,Ачит нуур,49.47772,90.52866,1435.0,SUM-205,Q968728,Natural Earth,ne_10m_lakes:1159118491
+FEA-00007,Telmen,Тэлмэн нуур,48.8388,97.32329,1789.0,SUM-204,Q2570858,Natural Earth,ne_10m_lakes:1159119433
+FEA-00008,Sangiin Dalai,Сангийн далай нуур,49.22722,99.10544,1988.0,SUM-081,Q2721984,Natural Earth,ne_10m_lakes:1159119451
+FEA-00009,Khukh Lake,,49.51658,115.58877,,SUM-117,Q121436287,Natural Earth,ne_10m_lakes:1159119481
+FEA-00010,Uvs,Увс нуур,50.33962,92.76862,759.0,SUM-133,Q81150,Natural Earth,ne_10m_lakes:1159126709
+FEA-00011,Khyargas Nuur,Хяргас нуур,49.14553,93.37361,1028.0,SUM-332,Q1125601,Natural Earth,ne_10m_lakes:1159126887
+FEA-00012,Khar,Хар нуур,47.8989,93.27041,1132.0,SUM-114,Q1445991,Natural Earth,ne_10m_lakes:1159126941
+FEA-00013,Airag,Айраг нуур,48.90665,93.44313,1030.0,SUM-332,Q2426550,Natural Earth,ne_10m_lakes:1159127061
+FEA-00028,Khurgan Lake,Хурган нуур,48.5461,88.6061,2072.0,SUM-110,Q578597,Wikidata,Q578597
+FEA-00030,Khoton Lake,Хотон нуур,48.65,88.3,2084.0,SUM-110,Q2462341,Wikidata,Q2462341
+FEA-00031,Dayan Lake,Даян нуур,48.35889,88.83194,,SUM-233,Q3700940,Wikidata,Q3700940
+FEA-00036,Tolbo Lake,Толбо нуур,48.54889,90.05083,,SUM-274,Q2000554,Wikidata,Q2000554
+FEA-00045,Khar-Us Lake,,49.0932,91.9125,,SUM-217,Q35705290,Wikidata,Q35705290
+FEA-00047,Durgun Lake,Дөргөн нуур,47.6709,93.4621,1100.0,SUM-114,Q2426564,Wikidata,Q2426564
+FEA-00051,Ihes Nuur,Ихэс нуур,46.45,94.06667,,SUM-127,Q35710862,Wikidata,Q35710862
+FEA-00052,Tsetseg Nuur,Цэцэг нуур,46.66667,93.25,,SUM-104,Q49313898,Wikidata,Q49313898
+FEA-00058,Bayan Lake,Баян нуур,48.4572,95.1115,,SUM-242,Q3633120,Wikidata,Q3633120
+FEA-00061,Gegeen Lake,Гэгээн нуур,46.68333,96.76667,,SUM-261,Q60769792,Wikidata,Q60769792
+FEA-00065,Khar Lake,Хар нуур (Завхан),48.35,96.1,1980.0,SUM-156,Q1062882,Wikidata,Q1062882
+FEA-00066,Oigon Lake,Ойгон нуур,49.15,96.56667,,SUM-278,Q2637623,Wikidata,Q2637623
+FEA-00067,Bust nuur,Бүст нуур,49.13889,97.47778,,SUM-266,Q4100113,Wikidata,Q4100113
+FEA-00068,Baga Nuur,,48.4194,95.9583,,SUM-156,Q16836897,Wikidata,Q16836897
+FEA-00075,Terkhiin Tsagaan Lake,Тэрхийн цагаан нуур,48.17083,99.72222,1337.0,SUM-265,Q2667673,Wikidata,Q2667673
+FEA-00078,Tunamal Nuur,Тунамал нуур,49.41389,98.52861,,SUM-096,Q49313966,Wikidata,Q49313966
+FEA-00079,Yestiin Lake,Естийн нуур,47.54039,99.84786,,SUM-119,Q65406707,Wikidata,Q65406707
+FEA-00083,Buun Tsagaan Lake,Бөөн цагаан нуур,45.5961,99.142,1312.0,SUM-018,Q749776,Wikidata,Q749776
+FEA-00101,Orog Lake,Орог нуур,45.055,100.70472,1216.0,SUM-074,Q768099,Wikidata,Q768099
+FEA-00112,Taatsiin Tsagaan Lake,Таацын цагаан нуур,45.156,101.4689,,SUM-022,Q18817221,Wikidata,Q18817221
+FEA-00121,Tsagaan Buurug Lake,,48.65947,101.20364,,SUM-154,Q132645555,Wikidata,Q132645555
+FEA-00124,Ugii Lake,Өгий нуур,47.76083,102.76722,1337.0,SUM-209,Q2000570,Wikidata,Q2000570
+FEA-00129,Lake Glendive,,47.11993,104.71127,,SUM-155,Q48815159,Wikidata,Q48815159
+FEA-00130,Hargal Nuur,Харгал нуур,49.92667,102.75333,,SUM-269,Q65406915,Wikidata,Q65406915
+FEA-00131,Ulaan Lake,Улаан нуур,44.5,103.617,1008.0,SUM-090,Q2462331,Wikidata,Q2462331
+FEA-00148,Khukh Lake,Хар зүрхний хөх нуур,48.02033,108.94786,,SUM-112,Q65407753,Wikidata,Q65407753
+FEA-00160,Ganga Lake,Ганга нуур,45.25,114.0,,SUM-126,Q5520992,Wikidata,Q5520992
+FEA-00161,Hoh Nuur,Дорнодын Хөх нуур,49.5,115.58333,560.0,SUM-117,Q20160756,Wikidata,Q20160756
+FEA-00162,Baruun shavart nuur,Баруун шаварт нуур,47.4425,117.24056,,SUM-297,Q20608214,Wikidata,Q20608214
+FEA-00183,Har Nuur,,48.28333,88.8,,SUM-233,Q35705270,Wikidata,Q35705270
+FEA-00220,Har Nuur,,48.36667,89.25,,SUM-006,Q35705276,Wikidata,Q35705276
+FEA-00221,Ikh Khag Nuur,,49.0,88.53333,,SUM-110,Q35710885,Wikidata,Q35710885
+FEA-00222,Khara Nuur,,48.84969,88.54225,,SUM-110,Q35718299,Wikidata,Q35718299
+FEA-00223,Darihan Nuur,,48.25,89.3,,SUM-006,Q49301368,Wikidata,Q49301368
+FEA-00224,Urt Nuur,,48.56667,88.06667,,SUM-110,Q49314667,Wikidata,Q49314667
+FEA-00302,Tal lake,Тал Нуур,48.05,90.16667,2557.0,SUM-140,Q4450271,Wikidata,Q4450271
+FEA-00333,Har Nuur,,47.23333,90.73333,,SUM-087,Q35705256,Wikidata,Q35705256
+FEA-00334,Har Nuur,,47.9,90.06667,,SUM-006,Q35705263,Wikidata,Q35705263
+FEA-00335,Chigirtey Nuur,,47.88333,90.46667,,SUM-140,Q49300519,Wikidata,Q49300519
+FEA-00336,Nogoon Nuur (lanaw sa Bayan-Ulgiy Aymag),,47.28333,90.56667,,SUM-087,Q49307086,Wikidata,Q49307086
+FEA-00337,Tsunhal Nur,,46.66667,91.58333,,SUM-087,Q49313906,Wikidata,Q49313906
+FEA-00361,Bayan Nuur,,48.83333,90.9,,SUM-060,Q34799468,Wikidata,Q34799468
+FEA-00368,Shaazgai Lake,,49.23415,91.27854,,SUM-315,Q107265826,Wikidata,Q107265826
+FEA-00409,Baga Nuur,,47.75,93.7,,SUM-143,Q34798837,Wikidata,Q34798837
+FEA-00412,Tonhil Nuur,,46.18333,93.9,,SUM-275,Q49313522,Wikidata,Q49313522
+FEA-00418,Tonkhil Lake,,46.18565,93.90501,,SUM-275,Q111309202,Wikidata,Q111309202
+FEA-00437,Bayan Lake,,49.98424,93.96722,,SUM-337,Q111547369,Wikidata,Q111547369
+FEA-00469,Sangiyn Dalay Nuur (lanaw sa Govĭ-Altay Aymag),,47.4,94.95,,SUM-312,Q49309982,Wikidata,Q49309982
+FEA-00474,Biger Lake,,45.76667,97.16667,,SUM-070,Q9171586,Wikidata,Q9171586
+FEA-00511,Araiin Nuur,,47.33333,95.75,,SUM-173,Q34798278,Wikidata,Q34798278
+FEA-00513,Holboo Nuur,,48.58333,95.41667,,SUM-242,Q35708135,Wikidata,Q35708135
+FEA-00516,Shargiin Tsagaan Lake,,46.26224,95.01328,,SUM-248,Q111303422,Wikidata,Q111303422
+FEA-00551,Buur Nuur,,45.08333,96.05,,SUM-109,Q49300056,Wikidata,Q49300056
+FEA-00562,Holboo Nuur,,49.0225,97.17472,,SUM-204,Q35708143,Wikidata,Q35708143
+FEA-00563,Huh Nuur,,47.58333,97.33333,,SUM-004,Q35710661,Wikidata,Q35710661
+FEA-00564,Tsagaan Nuur (lanaw sa Dzavhan Aymag),,48.73333,95.85,,SUM-105,Q49313881,Wikidata,Q49313881
+FEA-00587,Gandan Nuur,,49.20944,98.75722,,SUM-096,Q35699626,Wikidata,Q35699626
+FEA-00588,Jugnayn Nuur,,49.34722,97.53139,,SUM-107,Q35716977,Wikidata,Q35716977
+FEA-00589,Dzuun Nuur,,49.06667,99.48972,,SUM-251,Q49302112,Wikidata,Q49302112
+FEA-00641,Hutag Nuur,,45.21667,98.33333,,SUM-113,Q35710242,Wikidata,Q35710242
+FEA-00643,Khadat Lake,,48.15427,99.52434,,SUM-265,Q118391017,Wikidata,Q118391017
+FEA-00663,Erhilĭ Nuur,,49.93389,99.92444,,SUM-003,Q49317574,Wikidata,Q49317574
+FEA-00690,Tsengel Nuur,,49.75,101.01667,,SUM-280,Q49313896,Wikidata,Q49313896
+FEA-00763,Holboljin Nuur,,45.33333,100.76667,,SUM-074,Q35708127,Wikidata,Q35708127
+FEA-00764,Suhayta Oboonii Nuur,,45.08333,102.3,,SUM-161,Q49312168,Wikidata,Q49312168
+FEA-00782,Data Nuur,,48.51667,101.9,,SUM-294,Q49301380,Wikidata,Q49301380
+FEA-00783,Sharga Nuur,,48.93194,101.94611,,SUM-031,Q49310333,Wikidata,Q49310333
+FEA-00784,Tsegeen Nuur,,49.1,101.86667,,SUM-031,Q49313895,Wikidata,Q49313895
+FEA-00819,Tsaydamiin Nuur (lanaw sa Arhangay Aymag),,47.88333,102.63333,,SUM-213,Q49313888,Wikidata,Q49313888
+FEA-00860,Ih Tsagaan Nuur,,47.9,104.28333,,SUM-132,Q35710846,Wikidata,Q35710846
+FEA-00861,Ih Tuhum Nuur,,46.9,105.0,,SUM-080,Q35710854,Wikidata,Q35710854
+FEA-00872,Airkhan Lake,,49.62514,102.66428,,SUM-323,Q109735726,Wikidata,Q109735726
+FEA-00904,Sangiin Dalay Nuur,,46.66667,103.3,,SUM-215,Q49309981,Wikidata,Q49309981
+FEA-01085,Tsagaan Nuur (lanaw sa Darhan-Uul Aymag),,49.65,106.03333,,SUM-181,Q49313876,Wikidata,Q49313876
+FEA-01086,Bulangiin Lake,,49.51531,105.91328,,SUM-130,Q130278328,Wikidata,Q130278328
+FEA-01101,Tsagaan Nuur,,49.96667,105.35,,SUM-099,Q49313884,Wikidata,Q49313884
+FEA-01201,Baga Tsegeenii Nuur,,46.5,107.61667,,SUM-098,Q34798851,Wikidata,Q34798851
+FEA-01202,Duutayn Nuur,,46.28333,107.91667,,SUM-098,Q49302084,Wikidata,Q49302084
+FEA-01203,Ushuugiin Ulaan Nuur,,45.68333,109.93333,,SUM-002,Q49316757,Wikidata,Q49316757
+FEA-01359,Tsagaan Nuur (lanaw sa Hentiy Aymag),,49.15,111.1,,SUM-123,Q49313883,Wikidata,Q49313883
+FEA-01361,Kurkera Nuur,,49.26667,111.2,,SUM-123,Q35720146,Wikidata,Q35720146
+FEA-01380,Sebhuuliin Nuur,,43.76667,111.85,,SUM-331,Q49310169,Wikidata,Q49310169
+FEA-01405,Gurniy Nuur,,47.83333,112.15,,SUM-039,Q35704591,Wikidata,Q35704591
+FEA-01406,Jirgalant Nuur,,46.66667,112.31667,,SUM-292,Q35716445,Wikidata,Q35716445
+FEA-01472,Bor Davst Nuur,,46.71667,114.71667,,SUM-260,Q34801352,Wikidata,Q34801352
+FEA-01501,Baraan Nuur,,45.13333,114.26667,,SUM-126,Q34799279,Wikidata,Q34799279
+FEA-01538,Ara Tsaydam Nuur,,47.33333,114.98333,738.0,SUM-191,Q34798271,Wikidata,Q34798271
+FEA-01539,Bayan Urhutu Nuur,,48.86667,114.63333,672.0,SUM-166,Q34799485,Wikidata,Q34799485
+FEA-01540,Tsagaan Nuur,,48.5,113.91667,,SUM-245,Q49313877,Wikidata,Q49313877
+FEA-01541,Tsaydamiin Nuur,,48.11454,114.41806,,SUM-063,Q49313889,Wikidata,Q49313889
+FEA-01542,Yihe Dzooso Nuur,,48.83333,113.85,,SUM-245,Q49316334,Wikidata,Q49316334
+FEA-01543,Uldzeyte Nuur,,49.21667,114.91667,,SUM-166,Q49316751,Wikidata,Q49316751
+FEA-01545,"Tsagaan Nuur (lanaw sa Dornod Aymag, lat 49,40, long 113,25)",,49.4,113.25,,SUM-050,Q49313879,Wikidata,Q49313879
+FEA-01575,Dabasan Isagarn Nuur,,49.65,114.66667,,SUM-131,Q49301303,Wikidata,Q49301303
+FEA-01576,Delger Nuur,,49.71667,114.56667,,SUM-131,Q49301561,Wikidata,Q49301561
+FEA-01577,Shohoy Nuur,,49.53333,114.66667,,SUM-131,Q49310420,Wikidata,Q49310420
+FEA-01578,Yihe Dalay Nuur,,49.91667,114.36667,,SUM-131,Q49316332,Wikidata,Q49316332
+FEA-01638,Hobō,,46.88333,116.21667,,SUM-191,Q35707868,Wikidata,Q35707868
+FEA-01639,Ih Haluun Shavart Nuur,,47.73333,115.78333,,SUM-191,Q35710838,Wikidata,Q35710838
+FEA-01640,Shabartua Nuur,,48.76667,115.93333,,SUM-117,Q49310296,Wikidata,Q49310296
+FEA-01641,Shuvuut Ulaan Nuur,,47.83333,115.7,,SUM-191,Q49310451,Wikidata,Q49310451
+FEA-01678,Boloo Nuur,,49.66667,115.46667,,SUM-166,Q34801306,Wikidata,Q34801306
+FEA-01679,Boro Tologoyn Nuur,,49.41667,115.05,,SUM-166,Q34801435,Wikidata,Q34801435
+FEA-01681,Hyartïn Nuur,,49.5,115.83333,,SUM-117,Q35710316,Wikidata,Q35710316
+FEA-01682,Ongoy,,50.0,115.16667,,SUM-118,Q49307513,Wikidata,Q49307513
+FEA-01692,Baruun Shavar Nuur,,47.44634,117.25242,,SUM-297,Q105025814,Wikidata,Q105025814
+FEA-01696,Shiliyn Shand,,49.61667,116.5,,SUM-118,Q49310397,Wikidata,Q49310397
+FEA-01697,Targan Tsagaan Nuur,,49.81667,116.66667,,SUM-118,Q49313000,Wikidata,Q49313000
+FEA-01701,Bayan Buride Nuur,,47.23333,118.05,669.0,SUM-297,Q34799459,Wikidata,Q34799459
+FEA-01756,Bulangiyn Shavar Nuur,,47.31667,117.56667,,SUM-297,Q49299939,Wikidata,Q49299939
+FEA-01771,Gal Nuur,,47.86667,117.9,,SUM-297,Q35699461,Wikidata,Q35699461
+FEA-01772,Sumburin Tsagan Lake,,47.56667,118.61667,,SUM-297,Q104933388,Wikidata,Q104933388
+FEA-02512,Orkhon-Tamiriin belchir,Орхон-Тамирын бэлчир,47.79481,102.61454,,SUM-209,,OpenStreetMap,node/9896944527
+FEA-02522,Ulaanii nuur,Улааны нуур,47.67835,99.53112,,SUM-301,,OpenStreetMap,node/9897670770
+FEA-02523,Tsetsegt nuur,Цэцэгт нуур,47.67738,99.60916,,SUM-301,,OpenStreetMap,node/9897670771
+FEA-02524,Lake,Нуур,47.80904,100.20077,,SUM-119,,OpenStreetMap,node/9897696823
+FEA-02536,Shavart lake,Шаварт нуур,48.29188,101.27334,,SUM-154,,OpenStreetMap,node/9899784165
+FEA-02909,ozero Dzun-Khol-Nur,озеро Дзун-Хол-Нур,49.3845,90.639,,SUM-205,,OpenStreetMap,way/23196613
+FEA-02910,Khedee nuur,Хөдөө нуур,48.15798,99.53125,,SUM-265,,OpenStreetMap,way/23201173
+FEA-02911,Noot nuur,Ноот нуур,48.06612,99.48637,,SUM-265,,OpenStreetMap,way/23201174
+FEA-02912,Khunt nuur,Хунт нуур,48.07588,99.5155,,SUM-265,,OpenStreetMap,way/23201175
+FEA-02913,Shivertiin nuur,,48.10957,99.17458,,SUM-265,,OpenStreetMap,way/23201256
+FEA-02914,Salmiin nuur,,48.12611,99.14573,,SUM-265,,OpenStreetMap,way/23201257
+FEA-02915,Bayannuur,Баяннуур,47.61759,117.60185,,SUM-297,,OpenStreetMap,way/25543654
+FEA-02916,Tore-Khol Lake,озеро Торе-Холь,50.05466,94.99283,,SUM-024,,OpenStreetMap,way/26146240
+FEA-02917,Kholboo Nuur,Холбоо нуур,49.02775,97.15037,,SUM-204,,OpenStreetMap,way/26147763
+FEA-02918,Zuun nuur,Зүүн нуур,49.06268,99.48036,,SUM-251,,OpenStreetMap,way/26147981
+FEA-02919,Erkhel nuur,Эрхэл нуур,49.93556,99.9315,,SUM-003,,OpenStreetMap,way/26751426
+FEA-02920,Duruu lake,Дөрөө цагаан нуур,49.03751,101.19709,,SUM-106,,OpenStreetMap,way/26755349
+FEA-02921,Khuiten nuur,Хүйтэн нуур,47.33814,101.82507,,SUM-273,,OpenStreetMap,way/26976904
+FEA-02922,Toson lake,Тосон нуур,47.18285,109.14159,,SUM-138,,OpenStreetMap,way/27095450
+FEA-02923,Khangal Lake,Хангал Нуур,48.13725,109.3845,,SUM-216,,OpenStreetMap,way/27120881
+FEA-02924,Tsagaan nuur,Цагаан нуур,48.59237,110.61525,,SUM-071,,OpenStreetMap,way/27120970
+FEA-02925,Tsagaan nuur,Цагаан нуур,47.50537,109.4956,,SUM-180,,OpenStreetMap,way/27122362
+FEA-02926,Bul nuur,,46.26957,100.437,,SUM-037,,OpenStreetMap,way/28049178
+FEA-02927,Shatsagay Nuur,,49.23454,91.28005,,SUM-315,,OpenStreetMap,way/28086487
+FEA-02928,Jijig nuur,Жижиг нуур,48.4475,90.20354,,SUM-274,,OpenStreetMap,way/28086547
+FEA-02929,Dund nuur,Дунд-Нур,49.49462,89.79663,,SUM-205,,OpenStreetMap,way/28909650
+FEA-02930,Tsagaan nuur,Цаган-Нуур,49.5095,89.75862,,SUM-205,,OpenStreetMap,way/28909686
+FEA-02931,Ekhen nuur,Эхэн-Нур,49.48475,89.75288,,SUM-205,,OpenStreetMap,way/28909688
+FEA-02932,Adag-Nur,Адаг-Нур,49.51582,89.84641,,SUM-205,,OpenStreetMap,way/28909842
+FEA-02933,ozero Bayan-Nur,озеро Баян-Нур,49.56259,89.46884,,SUM-205,,OpenStreetMap,way/28909926
+FEA-02934,ozero Burityn-Nur,озеро Буритын-Нур,49.50857,89.53039,,SUM-205,,OpenStreetMap,way/28909942
+FEA-02935,ozero Khalbo-Nur,озеро Халбо-Нур,49.59837,89.57025,,SUM-205,,OpenStreetMap,way/28910008
+FEA-02936,Khedee nuur,,47.10626,92.79733,,SUM-334,,OpenStreetMap,way/28925294
+FEA-02937,Khar nuur,,48.616,88.92387,,SUM-110,,OpenStreetMap,way/28931694
+FEA-02938,Tsagar-Bulangiin-Nur,Цагар-Булангийн-Нур,48.76188,88.10675,,SUM-110,,OpenStreetMap,way/28932148
+FEA-02939,Sangiin Dalai nuur,,46.67191,103.30027,,SUM-215,,OpenStreetMap,way/28937048
+FEA-02940,Khiimel nuur,Хиймэл нуур,49.6193,94.37764,,SUM-024,,OpenStreetMap,way/31131714
+FEA-02941,Ishgent nuur,,49.62034,105.75874,,SUM-322,,OpenStreetMap,way/37662764
+FEA-02942,Khorkhoit nuur,Хорхойт нуур,51.22766,99.55797,,SUM-231,,OpenStreetMap,way/37670273
+FEA-02943,Burgast nuur,Бургаст нуур,51.24085,99.52657,,SUM-231,,OpenStreetMap,way/37670282
+FEA-02944,Khukh golyn nuur,Хөх голын нуур,47.15681,91.40241,,SUM-087,,OpenStreetMap,way/37923343
+FEA-02945,Tsagaan nuur,,47.64869,97.25543,,SUM-004,,OpenStreetMap,way/42208965
+FEA-02946,Khekh nuur,,47.60009,97.34309,,SUM-004,,OpenStreetMap,way/42209066
+FEA-02947,Ulaan nuur,Улаан нуур,49.08477,97.18892,,SUM-204,,OpenStreetMap,way/50126595
+FEA-02948,Yalaat nuur,Ялаат нуур,48.85785,96.94681,,SUM-204,,OpenStreetMap,way/50126614
+FEA-02949,Takhilt nuur,Тахилт нуур,48.80861,96.81019,,SUM-204,,OpenStreetMap,way/50126615
+FEA-02950,Khagiin khar Lake,Хагийн Хар Нуур,48.41032,107.91179,,SUM-147,,OpenStreetMap,way/50158686
+FEA-02951,Tsetsegt nuur,Цэцэгт нуур,49.10292,97.18476,,SUM-204,,OpenStreetMap,way/54239522
+FEA-02952,Airag nuur,Айраг нуур,49.0033,96.09866,,SUM-254,,OpenStreetMap,way/54239982
+FEA-02953,Gun nuur,,48.40667,101.88927,,SUM-294,,OpenStreetMap,way/58491864
+FEA-02954,Yakhi nuur,Яхь нуур,48.63925,114.43439,,SUM-245,,OpenStreetMap,way/61241072
+FEA-02955,Tsuurum,Цөөрөм,49.10523,104.11033,,SUM-034,,OpenStreetMap,way/61401857
+FEA-02956,Nijnii Mukei,Нижний Мукэй,49.96995,115.27508,,SUM-118,,OpenStreetMap,way/61561596
+FEA-02957,托莫尔特诺尔,,49.28926,116.33131,,SUM-117,,OpenStreetMap,way/61561599
+FEA-02958,查干诺尔,,49.81047,116.66829,,SUM-118,,OpenStreetMap,way/61561601
+FEA-02959,Guremiin nuur,,47.82894,112.15808,,SUM-039,,OpenStreetMap,way/62067245
+FEA-02960,Airig nuur,Айриг нуур,48.69059,101.42601,,SUM-154,,OpenStreetMap,way/103152467
+FEA-02961,Achimag nuur,Ачимаг нуур,49.66238,100.48725,,SUM-280,,OpenStreetMap,way/103152470
+FEA-02962,Ikh khag nuur,Их хаг нуур,49.68213,100.53963,,SUM-280,,OpenStreetMap,way/103152474
+FEA-02963,Khagiin nuur,Хагийн нуур,49.00686,102.09192,,SUM-031,,OpenStreetMap,way/103152478
+FEA-02964,Khar nuur,Хар нуур,48.29028,88.79957,,SUM-233,,OpenStreetMap,way/104167809
+FEA-02965,Dzagast-Nur,Дзагаст-Нур,49.07978,88.51286,,SUM-110,,OpenStreetMap,way/104167943
+FEA-02966,Sagsag nuur,Сагсаг нуур,48.30722,88.92387,,SUM-233,,OpenStreetMap,way/104167969
+FEA-02967,Tunaman nuur,Тунаман нуур,49.41514,98.52325,,SUM-096,,OpenStreetMap,way/129198042
+FEA-02968,Ikh tsagaan nuur,Их цагаан нуур,49.16022,111.10587,,SUM-123,,OpenStreetMap,way/130003841
+FEA-02969,Baga tsagaan nuur,Бага цагаан нуур,49.14549,111.10503,,SUM-123,,OpenStreetMap,way/130003842
+FEA-02970,Tsegeen nuur,,48.21119,110.38644,,SUM-216,,OpenStreetMap,way/130012426
+FEA-02971,Bayan-Nur,Баян-Нур,49.98705,93.9613,,SUM-337,,OpenStreetMap,way/130115043
+FEA-02972,Khunt-Nur,Хунт-Нур,48.64194,96.58433,,SUM-278,,OpenStreetMap,way/131513450
+FEA-02973,Khunt huur,,48.48458,95.34029,,SUM-242,,OpenStreetMap,way/136094215
+FEA-02974,ozero Pogranichnoye,озеро Пограничное,49.51692,112.46787,,SUM-041,,OpenStreetMap,way/158545366
+FEA-02975,Tekhemii nuur,,46.89848,104.96267,,SUM-080,,OpenStreetMap,way/194622776
+FEA-02976,Elzit nuur,Элзит нуур,46.96165,106.85622,,SUM-044,,OpenStreetMap,way/195505006
+FEA-02977,ELZIIT NUUR,,46.96939,106.88074,,SUM-044,,OpenStreetMap,way/195505008
+FEA-02978,Mandaliin ulaan nuur,,45.6786,106.32907,,SUM-235,,OpenStreetMap,way/199040924
+FEA-02979,LAKE,,45.27817,113.97923,,SUM-126,,OpenStreetMap,way/200579495
+FEA-02980,Chigirtai nuur,Чигиртай нуур,48.25203,89.31489,,SUM-006,,OpenStreetMap,way/206347361
+FEA-02981,Maikhan-Nur,Майхан-Нур,50.10664,90.22328,,SUM-073,,OpenStreetMap,way/206948752
+FEA-02982,Dut-Nur,Дут-Нур,50.10667,90.17031,,SUM-073,,OpenStreetMap,way/206948758
+FEA-02983,Alag nuur,Алаг нуур,45.13963,94.44549,,SUM-082,,OpenStreetMap,way/207300500
+FEA-02984,Baga-Nur,Бага-Нур,49.92146,93.84156,,SUM-337,,OpenStreetMap,way/210525736
+FEA-02985,Shavart-Nur,Шаварт-Нур,49.91389,93.72478,,SUM-337,,OpenStreetMap,way/210525747
+FEA-02986,Khukh Nuur,Хөх нуур,49.83201,91.71357,,SUM-264,,OpenStreetMap,way/210537255
+FEA-02987,Tsagaan nuur,Цагаан нуур,48.90813,94.86032,,SUM-221,,OpenStreetMap,way/210593624
+FEA-02988,Tsagaan nuur,Цагаан нуур,48.94929,95.26987,,SUM-338,,OpenStreetMap,way/210593625
+FEA-02989,Olgoi nuur,,48.90935,92.08783,,SUM-211,,OpenStreetMap,way/216212714
+FEA-02990,Sangiin-dalai,Сангийн-далай,48.66459,92.94893,,SUM-332,,OpenStreetMap,way/216995735
+FEA-02992,Khutag nuur,Хутаг нуур,45.23026,98.34157,,SUM-113,,OpenStreetMap,way/217496982
+FEA-02993,Kholboo nuur,Холбоо нуур,48.58124,95.41579,,SUM-242,,OpenStreetMap,way/221909731
+FEA-02994,Taigan nuur,Тайган нуур,46.36745,97.39867,,SUM-134,,OpenStreetMap,way/227945070
+FEA-02995,Tsagaan nuur,,47.85685,104.30847,,SUM-059,,OpenStreetMap,way/228923186
+FEA-02996,Gurvanii nuur,,48.18761,114.436,,SUM-063,,OpenStreetMap,way/229148634
+FEA-02997,Tsaidamiin Nuur,Цайдамийн Нуур,48.11445,114.41321,,SUM-063,,OpenStreetMap,way/229148635
+FEA-02998,Sumiin Nuur,Сумийн Нуур,49.12841,114.82918,,SUM-166,,OpenStreetMap,way/229355734
+FEA-02999,Dund Bayan nuur,,48.43376,114.12376,,SUM-245,,OpenStreetMap,way/229357169
+FEA-03000,Baruun Bayan nuur,,48.40961,114.07945,,SUM-245,,OpenStreetMap,way/229357176
+FEA-03001,Tsuutsengiin tsagaan nuur,,48.39426,113.97819,,SUM-245,,OpenStreetMap,way/229357187
+FEA-03002,Erkhet nuur,,49.90309,99.39406,,SUM-012,,OpenStreetMap,way/229361130
+FEA-03003,Nogoon nuur,Ногоон нуур,49.11529,96.54854,,SUM-278,,OpenStreetMap,way/229414080
+FEA-03004,Shorvog nuur,Шорвог нуур,49.1025,96.49669,,SUM-278,,OpenStreetMap,way/229414081
+FEA-03005,Ikh Toiruulag nuur,Их Тойруулаг нуур,46.72703,93.21619,,SUM-197,,OpenStreetMap,way/229514691
+FEA-03006,Tsagaan nuur,Цагаан нуур,47.02947,93.42398,,SUM-128,,OpenStreetMap,way/229514692
+FEA-03007,Shargyn tsagaan nuur,Шаргын цагаан нуур,46.26356,95.0071,,SUM-248,,OpenStreetMap,way/229516455
+FEA-03008,Umbiin nuur,,46.78026,107.73364,,SUM-044,,OpenStreetMap,way/229520214
+FEA-03009,Khaya nuur,,45.39556,102.82602,,SUM-270,,OpenStreetMap,way/229842545
+FEA-03010,Gun nuur,Гүн нуур,48.58168,94.37156,,SUM-291,,OpenStreetMap,way/230197200
+FEA-03011,Ganga nuur,Ганга нуур,45.30515,113.81032,,SUM-126,,OpenStreetMap,way/230476889
+FEA-03012,Sangiin dalai nuur,,46.92383,97.79162,,SUM-042,,OpenStreetMap,way/230717864
+FEA-03013,Duut nuur,,48.52423,101.90176,,SUM-294,,OpenStreetMap,way/230796876
+FEA-03015,Ekhiin Gol,,43.24642,98.99984,,SUM-252,,OpenStreetMap,way/231310634
+FEA-03017,Bayan Boriin Tsagaan nuur,,45.79487,108.51858,,SUM-056,,OpenStreetMap,way/231658278
+FEA-03018,Bosgon nuur,Босгон нуур,46.75591,109.54087,,SUM-129,,OpenStreetMap,way/231790429
+FEA-03019,Tsaidam nuur,Цайдам нуур,46.75137,109.38228,,SUM-129,,OpenStreetMap,way/231790430
+FEA-03020,Khunt nuur,,46.90847,109.2857,,SUM-058,,OpenStreetMap,way/231790431
+FEA-03021,Evriin Burdiin nuur,,46.98675,108.78062,,SUM-055,,OpenStreetMap,way/231790433
+FEA-03022,Tekhemiin nuur,,47.29908,110.38092,,SUM-196,,OpenStreetMap,way/231803083
+FEA-03023,hudag,,46.81756,102.24689,,SUM-025,,OpenStreetMap,way/241193098
+FEA-03024,Khuiten bulag,Хүйтэн булаг,46.81389,102.2544,,SUM-025,,OpenStreetMap,way/241424449
+FEA-03025,Shar nuur,Шар нуур,51.66207,100.47669,,SUM-303,,OpenStreetMap,way/257602459
+FEA-03027,Nuur,,46.28359,102.4734,,SUM-262,,OpenStreetMap,way/295643006
+FEA-03028,salt lake,,47.83853,102.63447,,SUM-209,,OpenStreetMap,way/315813884
+FEA-03029,ozero Tszargin-Nogon-Nur,озеро Цзаргин-Ногон-Нур,49.94292,89.71285,,SUM-205,,OpenStreetMap,way/330488865
+FEA-03030,Ikh dalai lake,Их далай нуур,49.92025,114.36446,,SUM-131,,OpenStreetMap,way/332602873
+FEA-03031,Shar Lake,Шар нуур,48.78005,89.88143,,SUM-092,,OpenStreetMap,way/345556211
+FEA-03032,Tseegen Nuur,Цээгэн Нуур,48.73207,95.86257,,SUM-105,,OpenStreetMap,way/345624587
+FEA-03033,Jirmiin tsagaan nuur,,47.93295,106.08677,,SUM-013,,OpenStreetMap,way/352186041
+FEA-03034,Tuul gol,Туул гол,47.89817,107.21837,,SUM-069,,OpenStreetMap,way/355204171
+FEA-03036,Gun Tsengeleg nuur,Гүн Цэнгэлэг нуур,48.45339,113.20252,,SUM-094,,OpenStreetMap,way/386114998
+FEA-03037,Khudgiin barilga,Худгийн барилга,47.84589,106.72601,,SUM-299,,OpenStreetMap,way/386665213
+FEA-03038,Uyeriin dalan,Үерийн далан,47.92597,106.88305,,SUM-053,,OpenStreetMap,way/388095472
+FEA-03039,Ovoot nuur,Овоот нуур,47.97739,99.83742,,SUM-301,,OpenStreetMap,way/391102898
+FEA-03041,Ikh lake,Их нуур,48.47009,101.38312,,SUM-154,,OpenStreetMap,way/399068028
+FEA-03042,Baga Khag Nur,Бага Хаг Нур,48.98037,88.56024,,SUM-110,,OpenStreetMap,way/420539117
+FEA-03043,Ikh Khag Nur,Их Хаг Нур,49.00703,88.54729,,SUM-110,,OpenStreetMap,way/420539122
+FEA-03044,usan orgiluur,усан оргилуур,47.47639,101.45376,,SUM-149,,OpenStreetMap,way/422668826
+FEA-03045,Tuin gol,Түйн гол,45.41474,100.60145,,SUM-182,,OpenStreetMap,way/422673717
+FEA-03046,Khukh nuur,Хөх нуур,47.10109,100.44779,,SUM-172,,OpenStreetMap,way/424046203
+FEA-03047,Baga-Khatugiin Nuur,Бага-Хатугийн Нуур,49.05685,88.39151,,SUM-110,,OpenStreetMap,way/424886918
+FEA-03048,Baga dalai lake,Бага далай нуур,49.97276,114.38623,,SUM-131,,OpenStreetMap,way/440270538
+FEA-03049,Bayan nuur,Баян нуур,48.12315,114.59684,,SUM-167,,OpenStreetMap,way/445009104
+FEA-03050,Zagast lake,Загаст нуур,48.56973,88.02417,,SUM-110,,OpenStreetMap,way/448241915
+FEA-03051,Dod-Nur,Дод-Нур,48.82287,87.87895,,SUM-110,,OpenStreetMap,way/456145440
+FEA-03052,Nariin khairtyn deed nuur,Нарийн хайртын дээд нуур,47.82516,90.10442,,SUM-140,,OpenStreetMap,way/458018735
+FEA-03053,巴嘎哈伦沙巴尔特诺尔,,47.77037,115.7877,,SUM-191,,OpenStreetMap,way/458200963
+FEA-03054,呼热诺尔,,47.80059,115.76191,,SUM-191,,OpenStreetMap,way/458200964
+FEA-03055,Hentii lake,Хэнтий нуур,48.73799,109.02026,,SUM-216,,OpenStreetMap,way/460314592
+FEA-03056,Ded-Nur,Дэд-Нур,48.81262,87.85493,,SUM-110,,OpenStreetMap,way/472363049
+FEA-03057,Nogoon Nuur,,47.95007,106.90281,,SUM-116,,OpenStreetMap,way/485620597
+FEA-03058,Khayalaga,Хаялага,46.21626,108.48993,,SUM-253,,OpenStreetMap,way/488517151
+FEA-03059,Nertiin bulag,Нэртийн булаг,46.10319,108.64358,,SUM-253,,OpenStreetMap,way/488827148
+FEA-03060,Olgoi nuur,Олгой нуур,48.92703,94.92596,,SUM-221,,OpenStreetMap,way/495701747
+FEA-03062,Baga tsagaan nuur,Бага цагаан нуур,48.78195,97.03919,,SUM-204,,OpenStreetMap,way/499375393
+FEA-03063,Ikh tsagaan nuur,Их цагаан нуур,48.79917,97.05644,,SUM-204,,OpenStreetMap,way/499375394
+FEA-03064,Khar nuur,Хар нуур,48.36559,89.25522,,SUM-006,,OpenStreetMap,way/501334841
+FEA-03065,Sogos toloogiin nuur,Согос толоогийн нуур,48.34745,89.29376,,SUM-006,,OpenStreetMap,way/501334843
+FEA-03066,Kholagai amny nuur,Холагай амны нуур,48.33586,89.25314,,SUM-006,,OpenStreetMap,way/501334846
+FEA-03067,Khola gashin nuur,Хола гашин нуур,48.32484,89.14341,,SUM-233,,OpenStreetMap,way/501334856
+FEA-03068,Baldanbraiven hiid Lake,,48.19633,109.43677,,SUM-216,,OpenStreetMap,way/503445157
+FEA-03070,Olgoi nuur,Олгой нуур,47.40028,91.2342,,SUM-144,,OpenStreetMap,way/553340415
+FEA-03071,Baruun shorvogiin nuur,Баруун шорвогийн нуур,48.00442,114.68793,,SUM-063,,OpenStreetMap,way/560540236
+FEA-03072,Tugrug nuur,Төгрөг нуур,45.38557,96.78835,,SUM-120,,OpenStreetMap,way/564456126
+FEA-03073,Dalai nuur,Далай нуур,48.30527,92.67163,,SUM-142,,OpenStreetMap,way/570025052
+FEA-03074,Khurgag-Khol,Хургаг-Холь,50.6911,91.72034,,SUM-133,,OpenStreetMap,way/570574766
+FEA-03075,Khurkhree nuur,Хүрхрээ нуур,49.26855,111.19323,,SUM-123,,OpenStreetMap,way/586390712
+FEA-03076,Kherkhluur,,48.46916,108.16134,,SUM-147,,OpenStreetMap,way/605850287
+FEA-03077,Tuul gol,Туул гол,47.88961,106.90765,,SUM-299,,OpenStreetMap,way/671219338
+FEA-03078,Nariin nuur,Нарийн нуур,46.78178,109.49652,,SUM-058,,OpenStreetMap,way/738884156
+FEA-03081,Duruu nuur,Дөрөө нуур,47.28078,95.70656,,SUM-173,,OpenStreetMap,way/766417281
+FEA-03082,Khukh Lake,,47.50698,98.50982,,SUM-163,,OpenStreetMap,way/785600128
+FEA-03083,Khuriin nogoon toirom,Хүрийн ногоон тойром,46.3046,108.40529,,SUM-257,,OpenStreetMap,way/787412157
+FEA-03084,togtool us,,50.23724,106.17801,,SUM-336,,OpenStreetMap,way/796738494
+FEA-03085,togtool,,50.22007,106.15189,,SUM-336,,OpenStreetMap,way/798267775
+FEA-03086,Khudag,Худаг,47.47359,101.43806,,SUM-149,,OpenStreetMap,way/802878175
+FEA-03087,Ajig nuur,Ажиг нуур,47.30934,95.76225,,SUM-173,,OpenStreetMap,way/815000670
+FEA-03088,Borgyn khavtslyn nuur,Боргын хавцлын нуур,47.38616,91.27963,,SUM-144,,OpenStreetMap,way/816727157
+FEA-03089,Ikhkhotgor,Иххотгор,47.04729,91.45767,,SUM-194,,OpenStreetMap,way/816841360
+FEA-03090,Narhan River,,47.93296,107.16011,,SUM-069,,OpenStreetMap,way/858592043
+FEA-03091,Khudag,Худаг,47.92023,106.8301,,SUM-255,,OpenStreetMap,way/866905397
+FEA-03092,Khudag,Худаг,47.77857,107.37322,,SUM-200,,OpenStreetMap,way/869981205
+FEA-03093,Dund shorvogiin nuur,Дунд шорвогийн нуур,48.0404,114.81804,,SUM-063,,OpenStreetMap,way/943894010
+FEA-03094,Zuun shorvogiin nuur,Зүүн шорвогийн нуур,48.04191,114.90034,,SUM-063,,OpenStreetMap,way/943894011
+FEA-03095,Dund bortsoot nuur,Дунд борцоот нуур,48.04238,114.91615,,SUM-063,,OpenStreetMap,way/943894012
+FEA-03096,Baruun bortsoot nuur,Баруун борцоот нуур,48.02455,114.88694,,SUM-063,,OpenStreetMap,way/943894013
+FEA-03097,Kherstiin nuur,Хэрстийн нуур,47.86077,114.67224,,SUM-063,,OpenStreetMap,way/943894992
+FEA-03098,Duut lake,Дуут нуур,47.5294,91.54831,,SUM-144,,OpenStreetMap,way/970319305
+FEA-03099,Doitiin tsagaan nuur,Дойтын цагаан нуур,47.63522,102.53996,,SUM-209,,OpenStreetMap,way/1079765882
+FEA-03100,Buuruljuut nuur,Бөөрөлжүүт нуур,47.36651,108.06998,,SUM-015,,OpenStreetMap,way/1136338004
+FEA-03101,Devseg nur,Дэвсэг нур,48.31775,88.76805,,SUM-289,,OpenStreetMap,way/1184447164
+FEA-03102,Khelkhee nuur,Хэлхээ нуур,48.59725,88.07661,,SUM-110,,OpenStreetMap,way/1184447182
+FEA-03103,Tara Lake,,47.26492,103.84634,,SUM-078,,OpenStreetMap,way/1193566020
+FEA-03104,Bituutiin Olgoi nuuruud,Битүүтийн Олгой нуурууд,47.35024,91.46326,,SUM-144,,OpenStreetMap,way/1203418809
+FEA-03107,Budargana nuur,Бударгана нуур,47.29948,95.60967,,SUM-173,,OpenStreetMap,way/1235411398
+FEA-03112,Nuurmogoi,Нуурмогой,47.06126,95.13693,,SUM-040,,OpenStreetMap,way/1235543427
+FEA-03113,Tagiin nuur,Тагийн нуур,48.9745,97.26445,,SUM-204,,OpenStreetMap,way/1246253798
+FEA-03114,和特少尔包格,,47.70003,115.90134,,SUM-191,,OpenStreetMap,way/1417684876
+FEA-03115,Khurimt nuur,Хуримт нуур,48.05547,89.37175,,SUM-233,,OpenStreetMap,way/1475037181
+FEA-03116,Buurugiin nuur,Бөөрөгийн нуур,49.74174,100.945,,SUM-277,,OpenStreetMap,way/1481999433
+FEA-03117,Baga nuur,Бага нуур,49.50477,90.80546,,SUM-315,,OpenStreetMap,way/1491728976
+FEA-03118,Toroilog lake,Торойлог нуур,50.33161,99.51836,,SUM-286,,OpenStreetMap,way/1509470701
+FEA-03119,Nuden nuur,Нүдэн нуур,45.81288,94.01975,,SUM-275,,OpenStreetMap,way/1523301027
+FEA-03120,Ar nurr,Ар нурр,47.43721,101.97697,,SUM-273,,OpenStreetMap,way/1537522987
+FEA-03121,Baga nuur,Бага нуур,49.32664,92.73301,,SUM-202,,OpenStreetMap,way/1537527786
+FEA-03122,Shar burd nuur,Шар бурд нуур,49.62038,92.13785,,SUM-264,,OpenStreetMap,way/1537528663
+FEA-03123,Takhilt nuur,Тахилт нуур,48.91459,94.99722,,SUM-221,,OpenStreetMap,way/1537548373
+FEA-03124,Tsoorkhoi nuur,Цоорхой нуур,48.99131,95.95891,,SUM-254,,OpenStreetMap,way/1537548385
+FEA-03125,Dovongiin nuur,Довонгийн нуур,49.02577,96.14547,,SUM-254,,OpenStreetMap,way/1537548387
+FEA-03126,Shavryn nuur,Шаврын нуур,49.05255,96.55238,,SUM-278,,OpenStreetMap,way/1537635842
+FEA-03127,Khuduu nuur,Хөдөө нуур,49.07153,96.52789,,SUM-278,,OpenStreetMap,way/1537635843
+FEA-03128,Jinst nuur,Жинст нуур,49.05912,96.61198,,SUM-278,,OpenStreetMap,way/1537639356
+FEA-03129,Ulzii jalgyn nuur,Өлзий жалгын нуур,47.98989,99.87669,,SUM-265,,OpenStreetMap,way/1538409742
+FEA-03130,Sogoo nuur,Согоо нуур,46.71403,101.4704,,SUM-025,,OpenStreetMap,way/1573969393
+FEA-03131,Dalbayn Khar Nuur,Далбайн хар нуур,51.0394,100.91552,2008.0,SUM-303,,OpenStreetMap,way/1579507832
+FEA-03133,Ereen nuur,Эрээн нуур,47.33527,95.76015,,SUM-173,,OpenStreetMap,relation/5162280
+FEA-03135,Shireet nuur,Ширээт нуур,46.52713,101.81607,,SUM-293,,OpenStreetMap,relation/7455560
+FEA-03137,Khag Nuur,,48.06899,96.62522,2030.0,SUM-325,,OpenStreetMap,relation/19887492

@@ -1,0 +1,1077 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix etg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9mtlg2gx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "MedicalPoint_GID-20518.csv" ;
+	km-dev:modelPublicationTime "1797139382352"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_phone_GID-34494\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}],[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_openingHours_OSM-opening_hours\"}],[{\"columnName\":\"has_latitude_GID-46263\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_phone_GID-34494\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}],[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_openingHours_OSM-opening_hours\"}],[{\"columnName\":\"has_latitude_GID-46263\"}]]" ;
+	km-dev:hasModelLabel "MedicalPoint_GID-20518" ;
+	km-dev:hasBaseURI "https://w3id.org/kge-mn/tourism/resource/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"MedicalPoint_GID-20518\",
+                    \"hasBaseURI\": true,
+                    \"prefix\": \"tr\",
+                    \"baseURI\": \"https://w3id.org/kge-mn/tourism/resource/\",
+                    \"hasPrefix\": true,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@en\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"en\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@mn\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"mn\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_openingHours_OSM-opening_hours\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_openingHours_OSM-opening_hours\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_openingHours_OSM-opening_hours\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_openingHours_OSM-opening_hours\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_latitude_GID-46263\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_longitude_GID-46270\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_phone_GID-34494\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_phone_GID-34494\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_phone_GID-34494\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_phone_GID-34494\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_isLocatedIn_GID-113597_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:Entity_GID_11\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_source_GID-35781\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_source_GID-35781\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_sourceIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_wikidataIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:MedicalPoint_GID-205181\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"isProvenance\": false,
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 a rr:TriplesMap .
+
+_:node1k9mtlg2gx1 km-dev:hasTriplesMap km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx2 rr:tableName "MedicalPoint_GID-20518.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasLogicalTable _:node1k9mtlg2gx2 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:logicalTable _:node1k9mtlg2gx2 ;
+	rr:subjectMap _:node1k9mtlg2gx3 .
+
+_:node1k9mtlg2gx1 km-dev:hasSubjectMap _:node1k9mtlg2gx3 .
+
+_:node1k9mtlg2gx3 km-dev:isPartOfMapping _:node1k9mtlg2gx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-205181" ;
+	rr:class etg:MedicalPoint_GID-20518 ;
+	rr:template "{uri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_afed3dff-dd19-46f3-aa2b-bc89140f2cf5 rr:predicate etg:has_isLocatedIn_GID-113597 .
+
+km-dev:RefObjectMap_f19bd6b8-0938-4801-b4da-50324a73a402 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_432bf87b-c3da-4760-8ff3-0144126d4037 ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap km-dev:RefObjectMap_f19bd6b8-0938-4801-b4da-50324a73a402 .
+
+km-dev:PredicateObjectMap_afed3dff-dd19-46f3-aa2b-bc89140f2cf5 rr:objectMap km-dev:RefObjectMap_f19bd6b8-0938-4801-b4da-50324a73a402 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_afed3dff-dd19-46f3-aa2b-bc89140f2cf5 .
+
+km-dev:PredicateObjectMap_afed3dff-dd19-46f3-aa2b-bc89140f2cf5 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_afed3dff-dd19-46f3-aa2b-bc89140f2cf5 .
+
+km-dev:PredicateObjectMap_dfab6096-7724-4ea1-b5f5-f99e8b7ba185 rr:predicate etg:has_longitude_GID-46270 .
+
+_:node1k9mtlg2gx4 rr:column "has_longitude_GID-46270" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx4 .
+
+km-dev:PredicateObjectMap_dfab6096-7724-4ea1-b5f5-f99e8b7ba185 rr:objectMap _:node1k9mtlg2gx4 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_dfab6096-7724-4ea1-b5f5-f99e8b7ba185 .
+
+km-dev:PredicateObjectMap_dfab6096-7724-4ea1-b5f5-f99e8b7ba185 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_dfab6096-7724-4ea1-b5f5-f99e8b7ba185 .
+
+km-dev:PredicateObjectMap_3fbc7cd9-dd31-4583-a5f4-dcd06dd061df rr:predicate etg:has_phone_GID-34494 .
+
+_:node1k9mtlg2gx5 rr:column "has_phone_GID-34494" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx5 .
+
+km-dev:PredicateObjectMap_3fbc7cd9-dd31-4583-a5f4-dcd06dd061df rr:objectMap _:node1k9mtlg2gx5 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_3fbc7cd9-dd31-4583-a5f4-dcd06dd061df .
+
+km-dev:PredicateObjectMap_3fbc7cd9-dd31-4583-a5f4-dcd06dd061df a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_3fbc7cd9-dd31-4583-a5f4-dcd06dd061df .
+
+km-dev:PredicateObjectMap_4a6034cb-2476-442d-97cb-d4ede765ddb0 rr:predicate etg:has_source_GID-35781 .
+
+_:node1k9mtlg2gx6 rr:column "has_source_GID-35781" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx6 .
+
+km-dev:PredicateObjectMap_4a6034cb-2476-442d-97cb-d4ede765ddb0 rr:objectMap _:node1k9mtlg2gx6 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_4a6034cb-2476-442d-97cb-d4ede765ddb0 .
+
+km-dev:PredicateObjectMap_4a6034cb-2476-442d-97cb-d4ede765ddb0 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_4a6034cb-2476-442d-97cb-d4ede765ddb0 .
+
+km-dev:PredicateObjectMap_fb2888ef-6b3a-4ae7-bcde-dc3e966fa2b0 rr:predicate etg:has_sourceIdentifier_GID-39085 .
+
+_:node1k9mtlg2gx7 rr:column "has_sourceIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx7 .
+
+km-dev:PredicateObjectMap_fb2888ef-6b3a-4ae7-bcde-dc3e966fa2b0 rr:objectMap _:node1k9mtlg2gx7 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_fb2888ef-6b3a-4ae7-bcde-dc3e966fa2b0 .
+
+km-dev:PredicateObjectMap_fb2888ef-6b3a-4ae7-bcde-dc3e966fa2b0 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_fb2888ef-6b3a-4ae7-bcde-dc3e966fa2b0 .
+
+km-dev:PredicateObjectMap_aa421e6c-6aec-4623-b024-c9734da502cc rr:predicate etg:has_wikidataIdentifier_GID-39085 .
+
+_:node1k9mtlg2gx8 rr:column "has_wikidataIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx8 .
+
+km-dev:PredicateObjectMap_aa421e6c-6aec-4623-b024-c9734da502cc rr:objectMap _:node1k9mtlg2gx8 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_aa421e6c-6aec-4623-b024-c9734da502cc .
+
+km-dev:PredicateObjectMap_aa421e6c-6aec-4623-b024-c9734da502cc a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_aa421e6c-6aec-4623-b024-c9734da502cc .
+
+km-dev:PredicateObjectMap_9f3e52d6-9332-465f-9ab2-48c1dc1ff1dc rr:predicate etg:has_identifier_GID-39085 .
+
+_:node1k9mtlg2gx9 rr:column "has_identifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx9 .
+
+km-dev:PredicateObjectMap_9f3e52d6-9332-465f-9ab2-48c1dc1ff1dc rr:objectMap _:node1k9mtlg2gx9 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_9f3e52d6-9332-465f-9ab2-48c1dc1ff1dc .
+
+km-dev:PredicateObjectMap_9f3e52d6-9332-465f-9ab2-48c1dc1ff1dc a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_9f3e52d6-9332-465f-9ab2-48c1dc1ff1dc .
+
+km-dev:PredicateObjectMap_d556778f-e732-4b20-a0f9-89a77602aebc rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtlg2gx10 rr:column "has_name_GID-2@en" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "en" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx10 .
+
+km-dev:PredicateObjectMap_d556778f-e732-4b20-a0f9-89a77602aebc rr:objectMap _:node1k9mtlg2gx10 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_d556778f-e732-4b20-a0f9-89a77602aebc .
+
+km-dev:PredicateObjectMap_d556778f-e732-4b20-a0f9-89a77602aebc a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_d556778f-e732-4b20-a0f9-89a77602aebc .
+
+km-dev:PredicateObjectMap_4d279298-3e6b-4467-95f6-f0f6b0a7b8d2 rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtlg2gx11 rr:column "has_name_GID-2@mn" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "mn" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx11 .
+
+km-dev:PredicateObjectMap_4d279298-3e6b-4467-95f6-f0f6b0a7b8d2 rr:objectMap _:node1k9mtlg2gx11 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_4d279298-3e6b-4467-95f6-f0f6b0a7b8d2 .
+
+km-dev:PredicateObjectMap_4d279298-3e6b-4467-95f6-f0f6b0a7b8d2 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_4d279298-3e6b-4467-95f6-f0f6b0a7b8d2 .
+
+km-dev:PredicateObjectMap_830856d5-d14a-42f8-984d-3e2a251c3d99 rr:predicate etg:has_openingHours_OSM-opening_hours .
+
+_:node1k9mtlg2gx12 rr:column "has_openingHours_OSM-opening_hours" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx12 .
+
+km-dev:PredicateObjectMap_830856d5-d14a-42f8-984d-3e2a251c3d99 rr:objectMap _:node1k9mtlg2gx12 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_830856d5-d14a-42f8-984d-3e2a251c3d99 .
+
+km-dev:PredicateObjectMap_830856d5-d14a-42f8-984d-3e2a251c3d99 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_830856d5-d14a-42f8-984d-3e2a251c3d99 .
+
+km-dev:PredicateObjectMap_3a734faf-cf52-4abf-a70e-abb943c66021 rr:predicate etg:has_latitude_GID-46263 .
+
+_:node1k9mtlg2gx13 rr:column "has_latitude_GID-46263" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasObjectMap _:node1k9mtlg2gx13 .
+
+km-dev:PredicateObjectMap_3a734faf-cf52-4abf-a70e-abb943c66021 rr:objectMap _:node1k9mtlg2gx13 .
+
+km-dev:TriplesMap_3ce5f65c-462e-47b2-9875-7737c9283456 rr:predicateObjectMap km-dev:PredicateObjectMap_3a734faf-cf52-4abf-a70e-abb943c66021 .
+
+km-dev:PredicateObjectMap_3a734faf-cf52-4abf-a70e-abb943c66021 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_3a734faf-cf52-4abf-a70e-abb943c66021 .
+
+km-dev:TriplesMap_432bf87b-c3da-4760-8ff3-0144126d4037 a rr:TriplesMap .
+
+_:node1k9mtlg2gx1 km-dev:hasTriplesMap km-dev:TriplesMap_432bf87b-c3da-4760-8ff3-0144126d4037 .
+
+km-dev:TriplesMap_432bf87b-c3da-4760-8ff3-0144126d4037 km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx14 rr:tableName "MedicalPoint_GID-20518.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtlg2gx1 .
+
+_:node1k9mtlg2gx1 km-dev:hasLogicalTable _:node1k9mtlg2gx14 .
+
+km-dev:TriplesMap_432bf87b-c3da-4760-8ff3-0144126d4037 rr:logicalTable _:node1k9mtlg2gx14 ;
+	rr:subjectMap _:node1k9mtlg2gx15 .
+
+_:node1k9mtlg2gx1 km-dev:hasSubjectMap _:node1k9mtlg2gx15 .
+
+_:node1k9mtlg2gx15 km-dev:isPartOfMapping _:node1k9mtlg2gx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Entity_GID_11" ;
+	rr:class etg:Entity_GID_1 ;
+	rr:template "{has_isLocatedIn_GID-113597_uri}" .

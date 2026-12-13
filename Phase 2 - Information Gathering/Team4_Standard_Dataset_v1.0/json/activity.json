@@ -1,0 +1,92 @@
+[
+ {
+  "activity_id": "ACT-01",
+  "name": "Hiking",
+  "activity_category": "Outdoor"
+ },
+ {
+  "activity_id": "ACT-02",
+  "name": "Horse Riding",
+  "activity_category": "Outdoor"
+ },
+ {
+  "activity_id": "ACT-03",
+  "name": "Camel Riding",
+  "activity_category": "Outdoor"
+ },
+ {
+  "activity_id": "ACT-04",
+  "name": "Fishing",
+  "activity_category": "Outdoor"
+ },
+ {
+  "activity_id": "ACT-05",
+  "name": "Boating / Kayaking",
+  "activity_category": "Water"
+ },
+ {
+  "activity_id": "ACT-06",
+  "name": "Swimming",
+  "activity_category": "Water"
+ },
+ {
+  "activity_id": "ACT-07",
+  "name": "Rafting",
+  "activity_category": "Water"
+ },
+ {
+  "activity_id": "ACT-08",
+  "name": "Mountaineering",
+  "activity_category": "Outdoor"
+ },
+ {
+  "activity_id": "ACT-09",
+  "name": "Wildlife Watching",
+  "activity_category": "Nature"
+ },
+ {
+  "activity_id": "ACT-10",
+  "name": "Bird Watching",
+  "activity_category": "Nature"
+ },
+ {
+  "activity_id": "ACT-11",
+  "name": "Hot Spring Bathing",
+  "activity_category": "Wellness"
+ },
+ {
+  "activity_id": "ACT-12",
+  "name": "Sandboarding",
+  "activity_category": "Outdoor"
+ },
+ {
+  "activity_id": "ACT-13",
+  "name": "Cultural / Religious Visit",
+  "activity_category": "Culture"
+ },
+ {
+  "activity_id": "ACT-14",
+  "name": "Museum Visit",
+  "activity_category": "Culture"
+ },
+ {
+  "activity_id": "ACT-15",
+  "name": "Photography / Sightseeing",
+  "activity_category": "Leisure"
+ },
+ {
+  "activity_id": "ACT-16",
+  "name": "Camping",
+  "activity_category": "Outdoor"
+ },
+ {
+  "activity_id": "ACT-17",
+  "name": "Caving",
+  "activity_category": "Outdoor"
+ },
+ {
+  "activity_id": "ACT-18",
+  "name": "Fossil / Archaeology Tour",
+  "activity_category": "Culture"
+ }
+]

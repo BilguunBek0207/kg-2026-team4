@@ -1,0 +1,7 @@
+name,path,license,used_for
+geoBoundaries gbOpen MNG ADM1/ADM2,https://www.geoboundaries.org,CC BY 4.0,AdministrativeUnit
+Natural Earth 1:10m,https://www.naturalearthdata.com,Public domain,GeographicFeature
+Team 4 data production (placeandresort.csv),team-produced,CC BY 4.0 (team),"Accommodation, TouristAttraction"
+OpenStreetMap via Overpass API (script ready),https://www.openstreetmap.org,ODbL 1.0,"Accommodation, ServicePoint, TouristAttraction, GeographicFeature"
+GeoNames MN dump (script ready),https://www.geonames.org,CC BY 4.0,GeographicFeature
+Wikidata SPARQL (script ready),https://www.wikidata.org,CC0,"TouristAttraction, GeographicFeature"

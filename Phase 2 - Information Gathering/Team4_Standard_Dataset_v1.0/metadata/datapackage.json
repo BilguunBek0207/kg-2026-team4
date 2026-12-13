@@ -1,0 +1,800 @@
+{
+ "profile": "tabular-data-package",
+ "name": "mongolian-tourism-kg-standard-dataset",
+ "title": "Mongolian Tourism Knowledge Graph - Standard Dataset (Phase 2, Information Gathering)",
+ "version": "1.0",
+ "created": "2026-11-19",
+ "contributors": [
+  {
+   "title": "Baasansuren",
+   "role": "Project Manager, Data Scientist"
+  },
+  {
+   "title": "Bilguun",
+   "role": "Domain Expert, Knowledge Engineer"
+  }
+ ],
+ "licenses": [
+  {
+   "name": "ODC-ODbL-1.0",
+   "title": "Open Database License (inherits OSM/ODbL when OSM data are added)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "geoBoundaries gbOpen MNG ADM1/ADM2",
+   "path": "https://www.geoboundaries.org"
+  },
+  {
+   "title": "Natural Earth 1:10m",
+   "path": "https://www.naturalearthdata.com"
+  },
+  {
+   "title": "Team 4 data production (placeandresort.csv)",
+   "path": "team-produced"
+  },
+  {
+   "title": "OpenStreetMap via Overpass API (script ready)",
+   "path": "https://www.openstreetmap.org"
+  },
+  {
+   "title": "GeoNames MN dump (script ready)",
+   "path": "https://www.geonames.org"
+  },
+  {
+   "title": "Wikidata SPARQL (script ready)",
+   "path": "https://www.wikidata.org"
+  }
+ ],
+ "resources": [
+  {
+   "name": "administrative_unit",
+   "title": "AdministrativeUnit",
+   "description": "Aimags, the capital, soums and districts of Mongolia",
+   "path": "csv/administrative_unit.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "rows": 361,
+   "schema": {
+    "fields": [
+     {
+      "name": "unit_id",
+      "type": "string",
+      "description": "Identifier: ISO 3166-2 code for aimags/capital, SUM-nnn for soums/districts"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name (English / Latin script)"
+     },
+     {
+      "name": "level",
+      "type": "string",
+      "description": "aimag | capital | soum | district"
+     },
+     {
+      "name": "code",
+      "type": "string",
+      "description": "ISO 3166-2:MN code"
+     },
+     {
+      "name": "area_km2",
+      "type": "number",
+      "description": "Approximate area (km2)"
+     },
+     {
+      "name": "part_of_unit_id",
+      "type": "string",
+      "description": "is part of -> AdministrativeUnit"
+     },
+     {
+      "name": "name_mn",
+      "type": "string",
+      "description": "Name in Mongolian Cyrillic"
+     },
+     {
+      "name": "latitude",
+      "type": "number",
+      "description": "WGS84 latitude (decimal degrees)"
+     },
+     {
+      "name": "longitude",
+      "type": "number",
+      "description": "WGS84 longitude (decimal degrees)"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source dataset"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)"
+     }
+    ],
+    "primaryKey": [
+     "unit_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "part_of_unit_id",
+      "reference": {
+       "resource": "administrative_unit",
+       "fields": "unit_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tourist_attraction",
+   "title": "TouristAttraction",
+   "description": "Places visited by tourists",
+   "path": "csv/tourist_attraction.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "rows": 1651,
+   "schema": {
+    "fields": [
+     {
+      "name": "attraction_id",
+      "type": "string",
+      "description": "Identifier of the tourist attraction"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name (English / Latin script)"
+     },
+     {
+      "name": "attraction_type",
+      "type": "string",
+      "description": "National Park | Lake | Monastery | ..."
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "Short description (original label from the team sheet)"
+     },
+     {
+      "name": "latitude",
+      "type": "number",
+      "description": "WGS84 latitude (decimal degrees)"
+     },
+     {
+      "name": "longitude",
+      "type": "number",
+      "description": "WGS84 longitude (decimal degrees)"
+     },
+     {
+      "name": "entrance_fee",
+      "type": "number",
+      "description": "Entrance fee (MNT) - not yet collected"
+     },
+     {
+      "name": "located_in_unit_id",
+      "type": "string",
+      "description": "is located in -> AdministrativeUnit (soum if known, else aimag)"
+     },
+     {
+      "name": "situated_at_feature_id",
+      "type": "string",
+      "description": "is situated at -> GeographicFeature"
+     },
+     {
+      "name": "name_mn",
+      "type": "string",
+      "description": "Name in Mongolian Cyrillic"
+     },
+     {
+      "name": "elevation_m",
+      "type": "number",
+      "description": "Elevation in metres"
+     },
+     {
+      "name": "coordinate_quality",
+      "type": "string",
+      "description": "approximate = coordinates added manually during cleaning"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source dataset"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)"
+     },
+     {
+      "name": "wikidata_qid",
+      "type": "string",
+      "description": "Wikidata item"
+     },
+     {
+      "name": "website",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "heritage_status",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "primaryKey": [
+     "attraction_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "located_in_unit_id",
+      "reference": {
+       "resource": "administrative_unit",
+       "fields": "unit_id"
+      }
+     },
+     {
+      "fields": "situated_at_feature_id",
+      "reference": {
+       "resource": "geographic_feature",
+       "fields": "feature_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "geographic_feature",
+   "title": "GeographicFeature",
+   "description": "Natural features: lakes, rivers, ranges, deserts",
+   "path": "csv/geographic_feature.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "rows": 3137,
+   "schema": {
+    "fields": [
+     {
+      "name": "feature_id",
+      "type": "string",
+      "description": "takes place at -> GeographicFeature (for ActivityOffer) / identifier (GeographicFeature)"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name (English / Latin script)"
+     },
+     {
+      "name": "feature_type",
+      "type": "string",
+      "description": "Lake | River | Mountain Range | Desert | Plateau | ..."
+     },
+     {
+      "name": "latitude",
+      "type": "number",
+      "description": "WGS84 latitude (decimal degrees)"
+     },
+     {
+      "name": "longitude",
+      "type": "number",
+      "description": "WGS84 longitude (decimal degrees)"
+     },
+     {
+      "name": "elevation_m",
+      "type": "number",
+      "description": "Elevation in metres"
+     },
+     {
+      "name": "located_in_unit_id",
+      "type": "string",
+      "description": "is located in -> AdministrativeUnit (soum if known, else aimag)"
+     },
+     {
+      "name": "name_mn",
+      "type": "string",
+      "description": "Name in Mongolian Cyrillic"
+     },
+     {
+      "name": "wikidata_qid",
+      "type": "string",
+      "description": "Wikidata item"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Data-quality note"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source dataset"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)"
+     },
+     {
+      "name": "area_km2",
+      "type": "number",
+      "description": "Approximate area (km2)"
+     },
+     {
+      "name": "length_km",
+      "type": "number",
+      "description": ""
+     }
+    ],
+    "primaryKey": [
+     "feature_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "located_in_unit_id",
+      "reference": {
+       "resource": "administrative_unit",
+       "fields": "unit_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "accommodation",
+   "title": "Accommodation",
+   "description": "Ger camps, resorts, lodges, hotels",
+   "path": "csv/accommodation.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "rows": 1479,
+   "schema": {
+    "fields": [
+     {
+      "name": "accommodation_id",
+      "type": "string",
+      "description": "Identifier of the accommodation"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name (English / Latin script)"
+     },
+     {
+      "name": "accommodation_type",
+      "type": "string",
+      "description": "Tourist Camp | Resort | Lodge | Homestay | Hotel ..."
+     },
+     {
+      "name": "capacity",
+      "type": "integer",
+      "description": "Number of guests"
+     },
+     {
+      "name": "latitude",
+      "type": "number",
+      "description": "WGS84 latitude (decimal degrees)"
+     },
+     {
+      "name": "longitude",
+      "type": "number",
+      "description": "WGS84 longitude (decimal degrees)"
+     },
+     {
+      "name": "phone",
+      "type": "string",
+      "description": "Phone from a verifiable source"
+     },
+     {
+      "name": "open_season",
+      "type": "string",
+      "description": "Open months, MM-MM (01-12 = all year)"
+     },
+     {
+      "name": "located_in_unit_id",
+      "type": "string",
+      "description": "is located in -> AdministrativeUnit (soum if known, else aimag)"
+     },
+     {
+      "name": "accommodation_subtype",
+      "type": "string",
+      "description": "Original type label"
+     },
+     {
+      "name": "listed_near_attraction_id",
+      "type": "string",
+      "description": "Attraction under which the team listed the camp (provenance)"
+     },
+     {
+      "name": "phone_unverified",
+      "type": "string",
+      "description": "Phone from team sheet without recorded source"
+     },
+     {
+      "name": "verified",
+      "type": "boolean",
+      "description": "False = not yet checked against a public source"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source dataset"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)"
+     },
+     {
+      "name": "location_source",
+      "type": "string",
+      "description": "Public listing stating the soum"
+     },
+     {
+      "name": "name_mn",
+      "type": "string",
+      "description": "Name in Mongolian Cyrillic"
+     },
+     {
+      "name": "near_basis",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "primaryKey": [
+     "accommodation_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "located_in_unit_id",
+      "reference": {
+       "resource": "administrative_unit",
+       "fields": "unit_id"
+      }
+     },
+     {
+      "fields": "listed_near_attraction_id",
+      "reference": {
+       "resource": "tourist_attraction",
+       "fields": "attraction_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "service_point",
+   "title": "ServicePoint",
+   "description": "Restaurants, cafes, fuel stations, medical points, shops, transport hubs",
+   "path": "csv/service_point.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "rows": 7672,
+   "schema": {
+    "fields": [
+     {
+      "name": "service_id",
+      "type": "string",
+      "description": "Identifier of the service point"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name (English / Latin script)"
+     },
+     {
+      "name": "service_type",
+      "type": "string",
+      "description": "Restaurant | Cafe | Fuel Station | ..."
+     },
+     {
+      "name": "opening_hours",
+      "type": "string",
+      "description": "Opening hours (OSM syntax)"
+     },
+     {
+      "name": "latitude",
+      "type": "number",
+      "description": "WGS84 latitude (decimal degrees)"
+     },
+     {
+      "name": "longitude",
+      "type": "number",
+      "description": "WGS84 longitude (decimal degrees)"
+     },
+     {
+      "name": "phone",
+      "type": "string",
+      "description": "Phone from a verifiable source"
+     },
+     {
+      "name": "located_in_unit_id",
+      "type": "string",
+      "description": "is located in -> AdministrativeUnit (soum if known, else aimag)"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source dataset"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Identifier in the source (geoBoundaries shapeID, Natural Earth id, team row ...)"
+     },
+     {
+      "name": "name_mn",
+      "type": "string",
+      "description": "Name in Mongolian Cyrillic"
+     },
+     {
+      "name": "brand",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "cuisine",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "website",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "primaryKey": [
+     "service_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "located_in_unit_id",
+      "reference": {
+       "resource": "administrative_unit",
+       "fields": "unit_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "activity",
+   "title": "Activity",
+   "description": "Types of tourist activity",
+   "path": "csv/activity.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "rows": 18,
+   "schema": {
+    "fields": [
+     {
+      "name": "activity_id",
+      "type": "string",
+      "description": "Identifier of the activity"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name (English / Latin script)"
+     },
+     {
+      "name": "activity_category",
+      "type": "string",
+      "description": "Outdoor | Water | Nature | Culture | Wellness | Leisure"
+     }
+    ],
+    "primaryKey": [
+     "activity_id"
+    ]
+   }
+  },
+  {
+   "name": "activity_offer",
+   "title": "ActivityOffer",
+   "description": "Activity offered by an accommodation in a season (weak entity)",
+   "path": "csv/activity_offer.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "rows": 9,
+   "schema": {
+    "fields": [
+     {
+      "name": "accommodation_id",
+      "type": "string",
+      "description": "Identifier of the accommodation"
+     },
+     {
+      "name": "activity_id",
+      "type": "string",
+      "description": "Identifier of the activity"
+     },
+     {
+      "name": "season",
+      "type": "string",
+      "description": "summer | winter"
+     },
+     {
+      "name": "price",
+      "type": "number",
+      "description": "Price"
+     },
+     {
+      "name": "currency",
+      "type": "string",
+      "description": "ISO 4217 currency"
+     },
+     {
+      "name": "duration_hours",
+      "type": "number",
+      "description": "Duration (hours)"
+     },
+     {
+      "name": "feature_id",
+      "type": "string",
+      "description": "takes place at -> GeographicFeature (for ActivityOffer) / identifier (GeographicFeature)"
+     },
+     {
+      "name": "price_note",
+      "type": "string",
+      "description": "Price as published (range, unit)"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source dataset"
+     },
+     {
+      "name": "collection_date",
+      "type": "string",
+      "description": "Date the record was collected"
+     }
+    ],
+    "primaryKey": [
+     "accommodation_id",
+     "activity_id",
+     "season"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "accommodation_id",
+      "reference": {
+       "resource": "accommodation",
+       "fields": "accommodation_id"
+      }
+     },
+     {
+      "fields": "activity_id",
+      "reference": {
+       "resource": "activity",
+       "fields": "activity_id"
+      }
+     },
+     {
+      "fields": "feature_id",
+      "reference": {
+       "resource": "geographic_feature",
+       "fields": "feature_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tour_route",
+   "title": "TourRoute",
+   "description": "Predefined multi-day tour routes",
+   "path": "csv/tour_route.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "rows": 2,
+   "schema": {
+    "fields": [
+     {
+      "name": "route_id",
+      "type": "string",
+      "description": "Identifier of the tour route"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name (English / Latin script)"
+     },
+     {
+      "name": "duration_days",
+      "type": "integer",
+      "description": "Number of days"
+     },
+     {
+      "name": "start_unit_id",
+      "type": "string",
+      "description": "starts at -> AdministrativeUnit"
+     },
+     {
+      "name": "operator",
+      "type": "string",
+      "description": "Tour operator"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source dataset"
+     },
+     {
+      "name": "collection_date",
+      "type": "string",
+      "description": "Date the record was collected"
+     }
+    ],
+    "primaryKey": [
+     "route_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "start_unit_id",
+      "reference": {
+       "resource": "administrative_unit",
+       "fields": "unit_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "route_stop",
+   "title": "RouteStop",
+   "description": "Ordered stops of a tour route (weak entity)",
+   "path": "csv/route_stop.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "rows": 21,
+   "schema": {
+    "fields": [
+     {
+      "name": "route_id",
+      "type": "string",
+      "description": "Identifier of the tour route"
+     },
+     {
+      "name": "stop_order",
+      "type": "integer",
+      "description": "Order of the stop in the route"
+     },
+     {
+      "name": "day_number",
+      "type": "integer",
+      "description": "Day of the route"
+     },
+     {
+      "name": "attraction_id",
+      "type": "string",
+      "description": "Identifier of the tourist attraction"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source dataset"
+     }
+    ],
+    "primaryKey": [
+     "route_id",
+     "stop_order"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "route_id",
+      "reference": {
+       "resource": "tour_route",
+       "fields": "route_id"
+      }
+     },
+     {
+      "fields": "attraction_id",
+      "reference": {
+       "resource": "tourist_attraction",
+       "fields": "attraction_id"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

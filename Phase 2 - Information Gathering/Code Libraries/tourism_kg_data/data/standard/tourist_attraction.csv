@@ -1,0 +1,18 @@
+attraction_id,name,attraction_type,description,latitude,longitude,entrance_fee,located_in_unit_id,situated_at_feature_id,name_mn,elevation_m,coordinate_quality,source,source_id
+ATR-0001,Khuvsgul Lake,Lake,Freshwater Lake,51.1,100.48,,SUM-303,FEA-00001,Хөвсгөл нуур,1645.0,approximate,Team (manual),placeandresort.csv
+ATR-0002,Terelj Valley & Granite Rocks,National Park,Mountain Valley,47.99,107.46,,SUM-200,,Тэрэлж,1550.0,approximate,Team (manual),placeandresort.csv
+ATR-0003,Khongoryn Els,Sand Dune,Sand Dune System,43.78,102.25,,SUM-246,,Хонгорын элс,1420.0,approximate,Team (manual),placeandresort.csv
+ATR-0004,Ongi Monastery,Monastery,,45.34,104.0,,SUM-238,,Онгийн хийд,,approximate,Team (manual),placeandresort.csv
+ATR-0005,Orkhon Valley & Waterfall,Waterfall,Volcanic River Valley,46.785,101.95,,SUM-025,,Орхоны хүрхрээ,1750.0,approximate,Team (manual),placeandresort.csv
+ATR-0006,Tsenkher Hot Spring,Hot Spring,,47.32,101.66,,SUM-111,,Цэнхэрийн халуун рашаан,,approximate,Team (manual),placeandresort.csv
+ATR-0007,Khorgo-Terkhiin Tsagaan Nuur,National Park,Volcanic Crater & Lake,48.17,99.85,,SUM-265,,Хорго-Тэрхийн Цагаан нуур,2060.0,approximate,Team (manual),placeandresort.csv
+ATR-0008,Altai Tavan Bogd Massif,National Park,Mountain Massif & Glacier,49.15,87.82,,SUM-110,,Алтай Таван Богд,4374.0,approximate,Team (manual),placeandresort.csv
+ATR-0009,Bayanzag (Flaming Cliffs),Archaeological Site,Sedimentary Formation,44.14,103.73,,SUM-090,,Баянзаг,1150.0,approximate,Team (manual),placeandresort.csv
+ATR-0010,Hustai Mountains,National Park,Mountain Steppe,47.7,105.88,,SUM-008,,Хустай,1840.0,approximate,Team (manual),placeandresort.csv
+ATR-0011,Tsagaan Suvarga (White Stupa),Natural Landmark,Eroded Canyon Bed,44.58,105.8,,SUM-214,,Цагаан суварга,1080.0,approximate,Team (manual),placeandresort.csv
+ATR-0012,Yolyn Am (Vulture Gorge),Canyon,Glacial Canyon,43.49,104.07,,SUM-304,,Ёлын ам,2200.0,approximate,Team (manual),placeandresort.csv
+ATR-0013,Amarbayasgalant Monastery,Monastery,,49.4781,105.0853,,SUM-023,,Амарбаясгалант хийд,,approximate,Team (manual),route TR-01 (coordinates approximate)
+ATR-0014,Uran Togoo Volcano,Natural Landmark,,48.99,102.73,,SUM-323,,Уран тогоо,,approximate,Team (manual),route TR-01 (coordinates approximate)
+ATR-0015,Tovkhon Monastery,Monastery,,47.0136,102.2575,,SUM-025,,Төвхөн хийд,,approximate,Team (manual),routes TR-01 and TR-02 (coordinates approximate)
+ATR-0016,Baga Gazriin Chuluu,Natural Landmark,,46.215,106.035,,SUM-135,,Бага газрын чулуу,,approximate,Team (manual),route TR-01 (coordinates approximate)
+ATR-0017,Erdene Zuu Monastery,Monastery,,47.1992,102.842,,SUM-305,,Эрдэнэ Зуу хийд,,approximate,Team (manual),route TR-02 (coordinates approximate)

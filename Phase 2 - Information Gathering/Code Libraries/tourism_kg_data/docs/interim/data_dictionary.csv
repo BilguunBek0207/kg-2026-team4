@@ -1,0 +1,131 @@
+file,column,dtype,description,example
+provinces.csv,province_id,str,ISO 3166-2:MN code of the aimag (MN-1 = Ulaanbaatar),MN-035
+provinces.csv,name_en,str,English / Latin name (MNS 5217 transliteration if none),Orkhon
+provinces.csv,name_mn,str,Mongolian Cyrillic name,Орхон
+provinces.csv,source_name,str,Name as written in the source,Orkhon
+provinces.csv,type,str,Unit type,Aimag
+provinces.csv,lat,float64,"Latitude, WGS84 decimal degrees",49.01885
+provinces.csv,lon,float64,"Longitude, WGS84 decimal degrees",104.27207
+provinces.csv,area_km2,float64,Approximate area (km2),734.0
+provinces.csv,source,str,Source dataset,geoBoundaries
+provinces.csv,source_id,str,"Identifier in source dataset (OSM type/id, GeoNames id, Wikidata QID)",14279143B15424694570155
+provinces.csv,soum_count,int64,Number of soums in the province,2
+soums.csv,soum_id,str,Soum identifier (SUM-nnn),SUM-001
+soums.csv,name_en,str,English / Latin name (MNS 5217 transliteration if none),Adaatsag
+soums.csv,source_name,str,Name as written in the source,Adaacag
+soums.csv,province_id,str,ISO 3166-2:MN code of the aimag (MN-1 = Ulaanbaatar),MN-059
+soums.csv,lat,float64,"Latitude, WGS84 decimal degrees",46.31113
+soums.csv,lon,float64,"Longitude, WGS84 decimal degrees",105.69143
+soums.csv,area_km2,float64,Approximate area (km2),3323.0
+soums.csv,source,str,Source dataset,geoBoundaries
+soums.csv,source_id,str,"Identifier in source dataset (OSM type/id, GeoNames id, Wikidata QID)",93677404B36872598386240
+settlements.csv,settlement_id,str,Settlement identifier,SET-NE1159116749
+settlements.csv,name_en,str,English / Latin name (MNS 5217 transliteration if none),Suchboatar
+settlements.csv,name_mn,str,Mongolian Cyrillic name,
+settlements.csv,settlement_type,str,Capital / Aimag Centre / Soum Centre / Settlement,Aimag Centre
+settlements.csv,population,int64,Population (source),24235
+settlements.csv,lat,float64,"Latitude, WGS84 decimal degrees",50.249997
+settlements.csv,lon,float64,"Longitude, WGS84 decimal degrees",106.200001
+settlements.csv,elevation_m,float64,Elevation in metres,
+settlements.csv,wikidata_qid,str,Wikidata item identifier,
+settlements.csv,source,str,Source dataset,Natural Earth
+settlements.csv,source_id,str,"Identifier in source dataset (OSM type/id, GeoNames id, Wikidata QID)",1159116749
+settlements.csv,province_id,str,ISO 3166-2:MN code of the aimag (MN-1 = Ulaanbaatar),MN-049
+settlements.csv,soum_id,str,Soum identifier (SUM-nnn),SUM-259
+settlements.csv,distance_from_ub_km,float64,"Great-circle distance to Sükhbaatar Square, Ulaanbaatar (km)",264.5
+geographic_features.csv,feature_id,str,Geographic feature identifier,FEA-00001
+geographic_features.csv,name,str,Original name as in source,Khövsgöl Nuur
+geographic_features.csv,name_en,str,English / Latin name (MNS 5217 transliteration if none),Khövsgöl Nuur
+geographic_features.csv,name_mn,str,Mongolian Cyrillic name,
+geographic_features.csv,feature_type,str,Controlled type of natural feature,Lake
+geographic_features.csv,lat,float64,"Latitude, WGS84 decimal degrees",51.0302
+geographic_features.csv,lon,float64,"Longitude, WGS84 decimal degrees",100.48879
+geographic_features.csv,elevation_m,float64,Elevation in metres,
+geographic_features.csv,wikidata_qid,str,Wikidata item identifier,Q192215
+geographic_features.csv,source,str,Source dataset,Natural Earth
+geographic_features.csv,source_id,str,"Identifier in source dataset (OSM type/id, GeoNames id, Wikidata QID)",ne_10m_lakes:1159113373
+geographic_features.csv,note,str,Data-quality note,partly outside Mongolia
+geographic_features.csv,province_id,str,ISO 3166-2:MN code of the aimag (MN-1 = Ulaanbaatar),MN-041
+geographic_features.csv,soum_id,str,Soum identifier (SUM-nnn),SUM-303
+geographic_features.csv,distance_from_ub_km,float64,"Great-circle distance to Sükhbaatar Square, Ulaanbaatar (km)",578.9
+destinations.csv,destination_id,str,Destination identifier,DST-TKHUVSGULLA
+destinations.csv,name,str,Original name as in source,Khuvsgul Lake
+destinations.csv,name_en,str,English / Latin name (MNS 5217 transliteration if none),Khuvsgul Lake
+destinations.csv,name_mn,str,Mongolian Cyrillic name,Хөвсгөл нуур
+destinations.csv,destination_type,str,Controlled type of tourist destination,Lake
+destinations.csv,description,str,Short description / original feature label,Freshwater Lake
+destinations.csv,lat,float64,"Latitude, WGS84 decimal degrees",51.1
+destinations.csv,lon,float64,"Longitude, WGS84 decimal degrees",100.48
+destinations.csv,elevation_m,float64,Elevation in metres,1645.0
+destinations.csv,wikidata_qid,str,Wikidata item identifier,
+destinations.csv,heritage,str,Heritage designation,
+destinations.csv,source,str,Source dataset,Team (manual)
+destinations.csv,source_id,str,"Identifier in source dataset (OSM type/id, GeoNames id, Wikidata QID)",placeandresort.csv
+destinations.csv,province_id,str,ISO 3166-2:MN code of the aimag (MN-1 = Ulaanbaatar),MN-041
+destinations.csv,soum_id,str,Soum identifier (SUM-nnn),SUM-303
+destinations.csv,distance_from_ub_km,float64,"Great-circle distance to Sükhbaatar Square, Ulaanbaatar (km)",583.8
+accommodations.csv,accommodation_id,str,Accommodation identifier,ACC-00001
+accommodations.csv,name,str,Original name as in source,Toilogt Eco Ger Camp
+accommodations.csv,name_en,str,English / Latin name (MNS 5217 transliteration if none),Toilogt Eco Ger Camp
+accommodations.csv,name_mn,str,Mongolian Cyrillic name,
+accommodations.csv,accommodation_type,str,Controlled accommodation type,Tourist Camp
+accommodations.csv,accommodation_subtype,str,Original type label,Ger Camp
+accommodations.csv,capacity,int64,Beds/guests capacity,120
+accommodations.csv,stars,float64,Hotel stars,
+accommodations.csv,phone,str,Phone (from public source),
+accommodations.csv,phone_unverified,str,"Phone from team sheet, no recorded source",+976 99112233
+accommodations.csv,website,str,Website,
+accommodations.csv,open_month,int64,First open month (1-12),5
+accommodations.csv,close_month,int64,Last open month (1-12),10
+accommodations.csv,lat,float64,"Latitude, WGS84 decimal degrees",
+accommodations.csv,lon,float64,"Longitude, WGS84 decimal degrees",
+accommodations.csv,province_id,str,ISO 3166-2:MN code of the aimag (MN-1 = Ulaanbaatar),MN-041
+accommodations.csv,near_destination_id,str,Destination the team listed this accommodation under,DST-TKHUVSGULLA
+accommodations.csv,wikidata_qid,str,Wikidata item identifier,
+accommodations.csv,source,str,Source dataset,Team (manual)
+accommodations.csv,source_id,str,"Identifier in source dataset (OSM type/id, GeoNames id, Wikidata QID)",placeandresort.csv:row2
+accommodations.csv,verified,bool,"False = manually collected by team, not yet verified against a public source",False
+accommodations.csv,soum_id,str,Soum identifier (SUM-nnn),
+accommodations.csv,distance_from_ub_km,float64,"Great-circle distance to Sükhbaatar Square, Ulaanbaatar (km)",
+services.csv,service_id,str,Service identifier,SRV-00001
+services.csv,name,str,Original name as in source,Chinggis Khaan Int'l
+services.csv,name_en,str,English / Latin name (MNS 5217 transliteration if none),Chinggis Khaan International Airport
+services.csv,name_mn,str,Mongolian Cyrillic name,
+services.csv,service_type,str,Controlled service type,Airport
+services.csv,service_category,str,Food & Drink / Transport,Transport
+services.csv,brand,str,Brand/operator,
+services.csv,cuisine,str,Cuisine,
+services.csv,opening_hours,str,Opening hours,
+services.csv,phone,str,Phone (from public source),
+services.csv,iata,str,IATA airport code,ULN
+services.csv,lat,float64,"Latitude, WGS84 decimal degrees",47.852526
+services.csv,lon,float64,"Longitude, WGS84 decimal degrees",106.762874
+services.csv,source,str,Source dataset,Natural Earth
+services.csv,source_id,str,"Identifier in source dataset (OSM type/id, GeoNames id, Wikidata QID)",Q837745
+services.csv,province_id,str,ISO 3166-2:MN code of the aimag (MN-1 = Ulaanbaatar),MN-1
+services.csv,soum_id,str,Soum identifier (SUM-nnn),SUM-299
+services.csv,distance_from_ub_km,float64,"Great-circle distance to Sükhbaatar Square, Ulaanbaatar (km)",13.7
+roads.csv,road_id,str,Road segment identifier,ROAD-NE001
+roads.csv,ref,str,,
+roads.csv,name,str,Original name as in source,
+roads.csv,highway_class,str,OSM highway class,Unknown
+roads.csv,surface,str,Road surface,
+roads.csv,length_km,float64,Road segment length (km),21.9
+roads.csv,source,str,Source dataset,Natural Earth
+roads.csv,source_id,str,"Identifier in source dataset (OSM type/id, GeoNames id, Wikidata QID)",
+road_connections.csv,from_settlement_id,str,Settlement at one end,SET-NE1159116749
+road_connections.csv,from_name,str,Name of from-settlement,Suchboatar
+road_connections.csv,to_settlement_id,str,Settlement at other end,SET-NE1159116769
+road_connections.csv,to_name,str,Name of to-settlement,Dzuunmod
+road_connections.csv,road_distance_km,float64,Shortest distance along the road network (km),338.9
+road_connections.csv,basis,str,How the relation was derived,shortest path on Natural Earth road network
+activities.csv,activity_id,str,Activity identifier (ACT-nn),ACT-01
+activities.csv,name_en,str,English / Latin name (MNS 5217 transliteration if none),Hiking
+activities.csv,category,str,Activity category,Outdoor
+entity_activity.csv,entity_id,str,destination_id or feature_id,DST-TKHUVSGULLA
+entity_activity.csv,activity_id,str,Activity identifier (ACT-nn),ACT-04
+entity_activity.csv,basis,str,How the relation was derived,rule: Lake
+near_to.csv,from_id,str,Source entity id,DST-TKHUVSGULLA
+near_to.csv,to_id,str,Target entity id,FEA-00001
+near_to.csv,to_type,str,Target entity class,GeographicFeature
+near_to.csv,distance_km,float64,Great-circle distance between entities (km),7.79

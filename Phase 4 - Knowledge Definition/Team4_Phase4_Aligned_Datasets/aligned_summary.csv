@@ -1,0 +1,22 @@
+file,etype,focus,source_file,filter,rows,columns,note
+Aimag_GID-46567.csv,Aimag_GID-46567,Common,administrative_unit.csv,level = aimag,21,10,
+CapitalCity_GID-45942.csv,CapitalCity_GID-45942,Common,administrative_unit.csv,level = capital,1,10,
+Soum_KGE25-4-0003.csv,Soum_KGE25-4-0003,Common,administrative_unit.csv,level = soum,330,10,
+District_GID-46045.csv,District_GID-46045,Common,administrative_unit.csv,level = district,9,10,
+Lake_GID-49734.csv,Lake_GID-49734,Common,geographic_feature.csv,feature_type = Lake,13,10,
+River_GID-50163.csv,River_GID-50163,Common,geographic_feature.csv,feature_type = River,6,10,
+MountainRange_GID-50124.csv,MountainRange_GID-50124,Common,geographic_feature.csv,feature_type = Mountain Range,3,10,
+Desert_GID-45875.csv,Desert_GID-45875,Common,geographic_feature.csv,feature_type = Desert,1,10,
+Plateau_GID-50371.csv,Plateau_GID-50371,Common,geographic_feature.csv,feature_type = Plateau,1,10,
+TouristAttraction_OSM-tourism-attraction.csv,TouristAttraction_OSM-tourism-attraction,Core,tourist_attraction.csv,-,17,15,
+TouristCamp_GID-15862.csv,TouristCamp_GID-15862,Core,accommodation.csv,accommodation_type = Tourist Camp,33,14,
+Resort_GID-46480.csv,Resort_GID-46480,Core,accommodation.csv,accommodation_type = Resort,12,14,
+Lodge_GID-20193.csv,Lodge_GID-20193,Core,accommodation.csv,accommodation_type = Lodge,4,14,
+Homestay_KGE25-4-0004.csv,Homestay_KGE25-4-0004,Core,accommodation.csv,accommodation_type = Homestay,1,14,
+Hotel_GID-19355.csv,Hotel_GID-19355,Core,accommodation.csv,accommodation_type = Hotel,0,14,empty in v0.9; populated by the OSM records of v1.0
+Restaurant_GID-22500.csv,Restaurant_GID-22500,Contextual,service_point.csv,service_type = Restaurant,0,11,empty in v0.9; populated by the OSM records of v1.0
+FuelStation_GID-18641.csv,FuelStation_GID-18641,Contextual,service_point.csv,service_type = Fuel Station,0,11,empty in v0.9; populated by the OSM records of v1.0
+Activity_GID-2094.csv,Activity_GID-2094,Core,activity.csv,-,18,5,
+ActivityOffer_KGE25-4-0002.csv,ActivityOffer_KGE25-4-0002,Contextual,activity_offer.csv,-,9,11,
+TourRoute_GID-32138.csv,TourRoute_GID-32138,Contextual,tour_route.csv,-,2,7,
+RouteStop_GID-5446.csv,RouteStop_GID-5446,Contextual,route_stop.csv,-,21,6,

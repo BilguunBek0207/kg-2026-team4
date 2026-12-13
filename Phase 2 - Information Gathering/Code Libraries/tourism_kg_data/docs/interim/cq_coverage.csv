@@ -1,0 +1,9 @@
+cq_id,question,datasets,supporting_rows,how
+CQ1,Which tourist destinations are in a given aimag/soum?,"destinations, provinces, soums",17,LOCATED_IN via province_id / soum_id
+CQ2,Which resorts are near Lake Khövsgöl?,"geographic_features, accommodations, near_to",65,NEAR_TO with distance_km (<=25 km)
+CQ3,Which destinations can be reached on a 3-day trip from Ulaanbaatar?,"destinations, settlements, roads, road_connections, near_to",231,distance_from_ub_km + road distance UB->settlements (road_connections) + NEAR_TO settlement
+CQ4,"Which restaurants, hotels, fuel stations are near a destination?","services, accommodations, near_to",1,NEAR_TO (<=10 km services)
+CQ5,Which other resorts are near my resort?,"accommodations, near_to",50,spatial proximity between accommodations
+CQ6,"How many lakes, mountains, rivers per aimag?","geographic_features, provinces",24,"group by province_id, feature_type (lakes: 13)"
+CQ7,Which activities are possible at a place?,"activities, entity_activity",161,rule-based mapping from type (to be refined)
+CQ8,Which region has the most tourism services?,"services, accommodations, destinations, provinces",51,counts / density per province (area_km2)

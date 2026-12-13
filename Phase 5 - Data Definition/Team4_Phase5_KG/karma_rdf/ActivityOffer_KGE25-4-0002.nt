@@ -1,0 +1,126 @@
+<https://w3id.org/kge-mn/tourism/resource/ACC-00004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027> <https://w3id.org/kge-mn/tourism/resource/FEA-00001> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "AO-ACC-00004-ACT-02-summer"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_price_GID-70571> "8.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_currency_GID-71038> "Dollar_GID-72443"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872> <https://w3id.org/kge-mn/tourism/resource/ACC-00004> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_durationInHours_GID-80582> "1.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_date_GID-80737> "2026-11-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716> <https://w3id.org/kge-mn/tourism/resource/ACT-02> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_season_GID-81164> "Summer_GID-81167"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_note_GID-36247> "8 USD per hour or 25 USD per day"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACC-00004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_season_GID-81164> "Summer_GID-81167"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716> <https://w3id.org/kge-mn/tourism/resource/ACT-05> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_currency_GID-71038> "Dollar_GID-72443"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_date_GID-80737> "2026-11-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872> <https://w3id.org/kge-mn/tourism/resource/ACC-00004> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027> <https://w3id.org/kge-mn/tourism/resource/FEA-00001> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "AO-ACC-00004-ACT-05-summer"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_price_GID-70571> "12.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_note_GID-36247> "boat tour 12-25 USD per person depending on destination"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACC-00004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "AO-ACC-00004-ACT-04-summer"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_season_GID-81164> "Summer_GID-81167"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872> <https://w3id.org/kge-mn/tourism/resource/ACC-00004> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027> <https://w3id.org/kge-mn/tourism/resource/FEA-00001> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_date_GID-80737> "2026-11-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_currency_GID-71038> "Dollar_GID-72443"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716> <https://w3id.org/kge-mn/tourism/resource/ACT-04> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_price_GID-70571> "0.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-04-summer> <http://knowdive.disi.unitn.it/etype#has_note_GID-36247> "free activity"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACC-00004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_date_GID-80737> "2026-11-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027> <https://w3id.org/kge-mn/tourism/resource/FEA-00001> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716> <https://w3id.org/kge-mn/tourism/resource/ACT-01> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "AO-ACC-00004-ACT-01-summer"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_price_GID-70571> "0.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_season_GID-81164> "Summer_GID-81167"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_note_GID-36247> "free activity"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_currency_GID-71038> "Dollar_GID-72443"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00004-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872> <https://w3id.org/kge-mn/tourism/resource/ACC-00004> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872> <https://w3id.org/kge-mn/tourism/resource/ACC-00001> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_season_GID-81164> "Summer_GID-81167"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-05-summer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_note_GID-36247> "kayak and camp boat trip to Rock Island; price not published"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://www.audleytravel.com/mongolia/accommodation/toilogot-ger-camp"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "AO-ACC-00001-ACT-05-summer"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027> <https://w3id.org/kge-mn/tourism/resource/FEA-00001> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716> <https://w3id.org/kge-mn/tourism/resource/ACT-05> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_date_GID-80737> "2026-11-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_date_GID-80737> "2026-11-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-02-summer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://tour2mongolia.com/ger-camps/toilogt-ger-camp"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716> <https://w3id.org/kge-mn/tourism/resource/ACT-02> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872> <https://w3id.org/kge-mn/tourism/resource/ACC-00001> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "AO-ACC-00001-ACT-02-summer"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_season_GID-81164> "Summer_GID-81167"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_note_GID-36247> "horse riding listed as camp service; price not published"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00001-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027> <https://w3id.org/kge-mn/tourism/resource/FEA-00001> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027> <https://w3id.org/kge-mn/tourism/resource/FEA-00001> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_season_GID-81164> "Summer_GID-81167"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "AO-ACC-00002-ACT-02-summer"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-02-summer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872> <https://w3id.org/kge-mn/tourism/resource/ACC-00002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716> <https://w3id.org/kge-mn/tourism/resource/ACT-02> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_note_GID-36247> "horse riding listed as on-site activity; price not published"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://in.trip.com/hotels/khankh-hotel-detail-111960940/nature-door-resort-khuvsgul-province-mongolia"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-02-summer> <http://knowdive.disi.unitn.it/etype#has_date_GID-80737> "2026-11-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_season_GID-81164> "Summer_GID-81167"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-01-summer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872> <https://w3id.org/kge-mn/tourism/resource/ACC-00002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_date_GID-80737> "2026-11-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_note_GID-36247> "hiking listed as on-site activity"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027> <https://w3id.org/kge-mn/tourism/resource/FEA-00001> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://in.trip.com/hotels/khankh-hotel-detail-111960940/nature-door-resort-khuvsgul-province-mongolia"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716> <https://w3id.org/kge-mn/tourism/resource/ACT-01> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-01-summer> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "AO-ACC-00002-ACT-01-summer"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027> <https://w3id.org/kge-mn/tourism/resource/FEA-00001> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_note_GID-36247> "kayaking listed as on-site activity; price not published"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "AO-ACC-00002-ACT-05-summer"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/FEA-00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-05-summer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "https://in.trip.com/hotels/khankh-hotel-detail-111960940/nature-door-resort-khuvsgul-province-mongolia"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_season_GID-81164> "Summer_GID-81167"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716> <https://w3id.org/kge-mn/tourism/resource/ACT-05> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_date_GID-80737> "2026-11-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/kge-mn/tourism/resource/AO-ACC-00002-ACT-05-summer> <http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872> <https://w3id.org/kge-mn/tourism/resource/ACC-00002> .
+

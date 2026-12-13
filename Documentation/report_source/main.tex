@@ -1,0 +1,127 @@
+\documentclass{knowdive}
+
+% Packages
+\usepackage{subcaption}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{textcomp}
+\usepackage{lscape}
+\usepackage{rotating}        % needed for the ER model figure (sidewaysfigure)
+\usepackage{multirow}
+\usepackage{listings}
+\usepackage[table,xcdraw]{xcolor}  % needed for coloured table headers
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{enumerate}
+\usepackage{titlesec}
+\usepackage{array, makecell}
+\usepackage{comment}
+\usepackage{adjustbox}     % fits the teleontology figure to the page (Section 8)
+
+% ER model figure (TikZ) and Focus colours
+\usepackage{tikz}
+\usetikzlibrary{positioning,shapes.multipart,arrows.meta,calc}
+\definecolor{Common}{HTML}{DDEBF7}
+\definecolor{Core}{HTML}{C6E0B4}
+\definecolor{Contextual}{HTML}{FCE4D6}
+% Tighter table columns so that the wide tables fit the text width
+\setlength{\tabcolsep}{4pt}
+% Revision history on its own page (avoids a heading at the bottom of the index page)
+\makeatletter
+\def\revisionhistory#1{\gdef\@revisionhistory{\newpage\noindent{\normalfont\Large\bfseries
+      Revision History:}\\[.3cm]{\footnotesize\begin{revisionhistoryX} #1 \end{revisionhistoryX}}}}
+\makeatother
+
+% Hyperref should generally be loaded near the end (also provides \url)
+\usepackage{hyperref}
+
+% Graphics directory
+\graphicspath{{images/}}
+
+% Section formatting
+\titleformat{\section}
+    {\LARGE\bfseries}
+    {\thesection}
+    {1em}
+    {}
+
+\newcommand{\kgname}{Mongolian Tourism Knowledge Graph}
+
+% Document information
+\title{KGE-MN 2025 - Team 4 Project Report: \kgname}
+
+\author{Baasansuren D. (Project Manager, Data Scientist) \and Bilguun (Domain Expert, Knowledge Engineer)}
+\docdata{Phase 5 -- Data Definition\newline Version 1.3, 13 December 2026\newline Repository: \url{https://github.com/BilguunBek0207/kg-2026-team4}}
+
+\revisionhistory{
+    \revision{0.1}{04.11.2026}{Bilguun, Baasansuren}{Document created; Introduction and Domain of Interest (Sections 1--2)}
+    \revision{0.2}{04.11.2026}{Bilguun, Baasansuren}{Project Development and Data Production (Section 3)}
+    \revision{0.3}{04.11.2026}{Bilguun, Baasansuren}{Initial Resources (Section 4)}
+    \revision{0.4}{04.11.2026}{Bilguun, Baasansuren}{Scenarios, personas and competency questions (Sections 5.1--5.4)}
+    \revision{0.5}{04.11.2026}{Bilguun, Baasansuren}{Concepts, Focus and PF sheet (Section 5.5)}
+    \revision{0.6}{04.11.2026}{Bilguun, Baasansuren}{ER model, check against the CQs, design choices (Sections 5.6--5.8)}
+    \revision{0.7}{04.11.2026}{Bilguun, Baasansuren}{Phase 1 sections written together in shared sessions; equal work}
+    \revision{0.8}{05.11.2026}{Bilguun}{Phase 2 -- team data: 50 ger camps and resorts at 10 destinations (\texttt{placeandresort.csv})}
+    \revision{0.8}{19.11.2026}{Baasansuren}{Phase 2 -- Information Gathering (Section 6): sources, collection scripts, cleaning, standard dataset}
+    \revision{0.9}{19.11.2026}{Baasansuren}{ER model revised for CQ3 and CQ7; tour routes and activity offers collected; CQ evaluation (Section 6.8)}
+    \revision{1.0}{19.11.2026}{Baasansuren}{Wikidata (3\,545 items) and OpenStreetMap (16\,197 objects) integrated; dataset v1.0 with 14\,350 records; OWL and Neo4j export}
+    \revision{1.1}{26.11.2026}{Baasansuren}{Phase 3 -- Language Definition (Section 7), equal work: concept selection, UKC look-up, language resource and SKOS file, filtering script}
+    \revision{1.1}{26.11.2026}{Bilguun}{Phase 3 -- Language Definition (Section 7), equal work: UKC sense choice and review, Mongolian words and glosses, 15 new concepts, review of filtering}
+    \revision{1.2}{08.12.2026}{Baasansuren}{Phase 4 -- Knowledge Definition (Section 8): ER model in OWL, teleontology, teleology, alignment script and aligned datasets, evaluation, merge of the two team versions}
+    \revision{1.2}{08.12.2026}{Bilguun}{Phase 4 -- Knowledge Definition (Section 8): second teleontology version (30 sub-ETypes, file naming and .owl/.ttl check were taken from it); matches to schema.org, GeoNames, OSM, Wikidata; Mongolian labels; review}
+    \revision{1.2}{09.12.2026}{Baasansuren}{After the Phase 1 feedback: CQ9--CQ14 on time, price and service points, scenarios S8--S9, PF sheet aligned with Section 5; simpler language in all sections}
+    \revision{1.3}{13.12.2026}{Baasansuren}{Phase 5 -- Data Definition (Section 9), equal work: teleology v2 and aligned data v1.0, entity matching script, entity identification (URIs), Karma mapping of 38 ETypes, KG (127\,205 triples), evaluation of the mapping}
+    \revision{1.3}{13.12.2026}{Bilguun}{Phase 5 -- Data Definition (Section 9), equal work: review of the entity matching decisions and of the Karma mapping, check of the KG}
+    \revision{1.3}{13.12.2026}{Baasansuren, Bilguun}{Metadata Definition (Section 10): people, project and dataset metadata (sheet and RDF); project repository on GitHub with all outputs}
+}
+
+% Page style
+\fancypagestyle{plain}{
+    \fancyhf{}
+
+    % Footer
+    \fancyfoot[L]{
+        \includegraphics[
+            width=1.0\linewidth,
+            height=45pt
+        ]{Knowdive_color_bar}
+    }
+
+    \fancyfoot[C]{
+        Page \thepage\ / \pageref{LastPage}
+    }
+}
+
+\pagestyle{plain}
+
+% Document begins
+\begin{document}
+
+\maketitle
+
+\begin{sloppypar}
+
+\large
+
+\input{section/0-introduction}
+
+\input{section/1-purpose-doi}
+
+\input{section/2-development}
+
+\input{section/3-resources}
+
+\input{section/4-purposeFormaliation}
+
+% Later phases -- uncomment when the sections are written
+\input{section/5-informationGathering}
+\input{section/6-languageDefinition}
+\input{section/7-knowledgeDefinition}
+\input{section/8-dataDefinition}
+% \input{section/9-evaluation}
+\input{section/10-metadataDefinition}
+% \input{section/11-openIssues}
+
+\end{sloppypar}
+
+\end{document}

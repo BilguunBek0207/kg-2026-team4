@@ -1,0 +1,188 @@
+{
+ "knowledge teleontology": {
+  "classes": 62,
+  "object properties": 14,
+  "data properties": 30,
+  "elements in namespace etype#": 106,
+  "classes under Entity_GID_1": 62,
+  "classes with isEtype=true^^xsd:boolean": 62,
+  "properties named has_*": 44,
+  "data property ranges in allowed set": 30,
+  "elements with conceptId": 106,
+  "elements with UKC GID": 98,
+  "elements with label en+mn": 106,
+  "elements with gloss en+mn": 106,
+  "elements with a reference match": 91,
+  "total elements": 106
+ },
+ "teleology": {
+  "classes": 22,
+  "object properties": 14,
+  "data properties": 30,
+  "elements in namespace etype#": 66,
+  "classes under Entity_GID_1": 22,
+  "classes with isEtype=true^^xsd:boolean": 22,
+  "properties named has_*": 44,
+  "data property ranges in allowed set": 30,
+  "elements with conceptId": 66,
+  "elements with UKC GID": 61,
+  "elements with label en+mn": 66,
+  "elements with gloss en+mn": 66,
+  "elements with a reference match": 51,
+  "total elements": 66
+ },
+ "owl == ttl (graph isomorphism)": {
+  "Team4_Knowledge_Teleontology": true,
+  "Team4_Teleology": true
+ },
+ "language resource EType concepts in the teleontology": {
+  "covered": "62/63",
+  "not covered": [
+   "Place"
+  ]
+ },
+ "class satisfiability (OWL 2 RL)": {
+  "knowledge teleontology": {
+   "classes tested": 62,
+   "disjointness axioms": 10,
+   "unsatisfiable classes": []
+  },
+  "teleology": {
+   "classes tested": 22,
+   "disjointness axioms": 1,
+   "unsatisfiable classes": []
+  }
+ },
+ "hierarchy": {
+  "max depth below Entity_GID_1": 5,
+  "general ETypes": 11,
+  "leaf ETypes in the teleology": 21,
+  "specific sub-ETypes (teleontology only)": 30
+ },
+ "coverage": {
+  "Teleontology vs CQs - ETypes": "9/9 = 1.00",
+  "Teleontology vs CQs - properties": "25/25 = 1.00",
+  "Teleontology vs reference ontologies - ETypes": "10/12 = 0.83",
+  "Teleontology vs reference ontologies - properties": "7/9 = 0.78",
+  "ETypes with an exact/close reference match": "54/62 = 0.87",
+  "Properties with an exact/close reference match": "30/44 = 0.68"
+ },
+ "RO ETypes not covered": [
+  "https://schema.org/ItemList",
+  "https://schema.org/TouristDestination"
+ ],
+ "RO properties not covered": [
+  "https://www.geonames.org/ontology#parentADM1",
+  "https://www.geonames.org/ontology#parentADM2"
+ ],
+ "reasoning": {
+  "asserted instance triples": 5021,
+  "reasoner": "owlrl 7.6.2 (OWL 2 RL)",
+  "inferred triples": 145259,
+  "individuals in two disjoint leaf ETypes": 0,
+  "owl:sameAs between distinct individuals (functional-property clash)": 0,
+  "instances of owl:Nothing": 0,
+  "object-property values outside the declared range": 0,
+  "consistent": true
+ },
+ "cq": [
+  {
+   "cq": "CQ1",
+   "question": "Which tourist attractions are located in Khuvsgul aimag, and in which soums?",
+   "rows": 1,
+   "phase2_rows": 1,
+   "status": "same as Phase 2"
+  },
+  {
+   "cq": "CQ2",
+   "question": "Which ger camps and resorts are located near Khuvsgul Lake?",
+   "rows": 5,
+   "phase2_rows": 5,
+   "status": "same as Phase 2"
+  },
+  {
+   "cq": "CQ3",
+   "question": "Which tour routes start in Ulaanbaatar, how many days do they take and which attractions do they visit, in order?",
+   "rows": 21,
+   "phase2_rows": 21,
+   "status": "same as Phase 2"
+  },
+  {
+   "cq": "CQ4",
+   "question": "Which restaurants, accommodations and fuel stations are near Terkhiin Tsagaan Lake, and what are their opening hours?",
+   "rows": 5,
+   "phase2_rows": 5,
+   "status": "same as Phase 2"
+  },
+  {
+   "cq": "CQ5",
+   "question": "Which other accommodations in the same soum as my camp (Toilogt) offer horse riding, and what is their capacity?",
+   "rows": 2,
+   "phase2_rows": 2,
+   "status": "same as Phase 2"
+  },
+  {
+   "cq": "CQ6",
+   "question": "How many lakes, mountains and rivers are recorded in each aimag?",
+   "rows": 15,
+   "phase2_rows": 15,
+   "status": "same as Phase 2"
+  },
+  {
+   "cq": "CQ7",
+   "question": "Which activities can be done at Khuvsgul Lake in summer, who offers them and at what price?",
+   "rows": 9,
+   "phase2_rows": 9,
+   "status": "same as Phase 2"
+  },
+  {
+   "cq": "CQ8",
+   "question": "Which aimag has the largest number of accommodations and service points per tourist attraction?",
+   "rows": 7,
+   "phase2_rows": 7,
+   "status": "same as Phase 2"
+  },
+  {
+   "cq": "CQ9",
+   "question": "Which ger camps and resorts near Khuvsgul Lake are still open in September, and how many guests can they host?",
+   "rows": 5,
+   "phase2_rows": null,
+   "status": "new CQ (added after Phase 1 feedback)"
+  },
+  {
+   "cq": "CQ10",
+   "question": "Which accommodations are open in winter, and which activities do they offer?",
+   "rows": 5,
+   "phase2_rows": null,
+   "status": "new CQ (added after Phase 1 feedback)"
+  },
+  {
+   "cq": "CQ11",
+   "question": "For each activity offered at Khuvsgul Lake, what are the lowest and the highest prices, and in which currency?",
+   "rows": 4,
+   "phase2_rows": null,
+   "status": "new CQ (added after Phase 1 feedback)"
+  },
+  {
+   "cq": "CQ12",
+   "question": "Which activity offers in summer cost less than 10 USD, how long do they take and who offers them?",
+   "rows": 3,
+   "phase2_rows": null,
+   "status": "new CQ (added after Phase 1 feedback)"
+  },
+  {
+   "cq": "CQ13",
+   "question": "Which restaurants and fuel stations in the soum of Terkhiin Tsagaan Lake are open after 20:00?",
+   "rows": 0,
+   "phase2_rows": null,
+   "status": "new CQ (added after Phase 1 feedback)"
+  },
+  {
+   "cq": "CQ14",
+   "question": "Which soums with a tourist attraction have no fuel station and no medical point?",
+   "rows": 15,
+   "phase2_rows": null,
+   "status": "new CQ (added after Phase 1 feedback)"
+  }
+ ]
+}

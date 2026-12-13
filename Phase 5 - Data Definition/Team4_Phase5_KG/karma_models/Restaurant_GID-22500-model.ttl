@@ -1,0 +1,1077 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix etg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9mtm9frx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "Restaurant_GID-22500.csv" ;
+	km-dev:modelPublicationTime "1797139408379"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_latitude_GID-46263\"}],[{\"columnName\":\"has_openingHours_OSM-opening_hours\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_phone_GID-34494\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_latitude_GID-46263\"}],[{\"columnName\":\"has_openingHours_OSM-opening_hours\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_phone_GID-34494\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}]]" ;
+	km-dev:hasModelLabel "Restaurant_GID-22500" ;
+	km-dev:hasBaseURI "https://w3id.org/kge-mn/tourism/resource/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"Restaurant_GID-22500\",
+                    \"hasBaseURI\": true,
+                    \"prefix\": \"tr\",
+                    \"baseURI\": \"https://w3id.org/kge-mn/tourism/resource/\",
+                    \"hasPrefix\": true,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@en\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"en\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@mn\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"mn\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_openingHours_OSM-opening_hours\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_openingHours_OSM-opening_hours\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_openingHours_OSM-opening_hours\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_openingHours_OSM-opening_hours\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_latitude_GID-46263\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_longitude_GID-46270\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_phone_GID-34494\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_phone_GID-34494\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_phone_GID-34494\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_phone_GID-34494\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_isLocatedIn_GID-113597_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:Entity_GID_11\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_source_GID-35781\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_source_GID-35781\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_sourceIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_wikidataIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:Restaurant_GID-225001\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"isProvenance\": false,
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e a rr:TriplesMap .
+
+_:node1k9mtm9frx1 km-dev:hasTriplesMap km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx2 rr:tableName "Restaurant_GID-22500.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasLogicalTable _:node1k9mtm9frx2 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:logicalTable _:node1k9mtm9frx2 ;
+	rr:subjectMap _:node1k9mtm9frx3 .
+
+_:node1k9mtm9frx1 km-dev:hasSubjectMap _:node1k9mtm9frx3 .
+
+_:node1k9mtm9frx3 km-dev:isPartOfMapping _:node1k9mtm9frx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Restaurant_GID-225001" ;
+	rr:class etg:Restaurant_GID-22500 ;
+	rr:template "{uri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_30e02e5d-5220-4dbb-8a52-0866dd38e10e rr:predicate etg:has_isLocatedIn_GID-113597 .
+
+km-dev:RefObjectMap_1afe3dfa-d11f-428a-89d6-3c6e5a2deaf3 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_995fa4bc-b751-4d2c-95f8-eee383982394 ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap km-dev:RefObjectMap_1afe3dfa-d11f-428a-89d6-3c6e5a2deaf3 .
+
+km-dev:PredicateObjectMap_30e02e5d-5220-4dbb-8a52-0866dd38e10e rr:objectMap km-dev:RefObjectMap_1afe3dfa-d11f-428a-89d6-3c6e5a2deaf3 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_30e02e5d-5220-4dbb-8a52-0866dd38e10e .
+
+km-dev:PredicateObjectMap_30e02e5d-5220-4dbb-8a52-0866dd38e10e a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_30e02e5d-5220-4dbb-8a52-0866dd38e10e .
+
+km-dev:PredicateObjectMap_eafb54fa-3d63-49d9-a357-ff6bb865a7d9 rr:predicate etg:has_longitude_GID-46270 .
+
+_:node1k9mtm9frx4 rr:column "has_longitude_GID-46270" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx4 .
+
+km-dev:PredicateObjectMap_eafb54fa-3d63-49d9-a357-ff6bb865a7d9 rr:objectMap _:node1k9mtm9frx4 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_eafb54fa-3d63-49d9-a357-ff6bb865a7d9 .
+
+km-dev:PredicateObjectMap_eafb54fa-3d63-49d9-a357-ff6bb865a7d9 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_eafb54fa-3d63-49d9-a357-ff6bb865a7d9 .
+
+km-dev:PredicateObjectMap_0b60507e-55a2-4ebf-89ca-840ea7ac731c rr:predicate etg:has_latitude_GID-46263 .
+
+_:node1k9mtm9frx5 rr:column "has_latitude_GID-46263" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx5 .
+
+km-dev:PredicateObjectMap_0b60507e-55a2-4ebf-89ca-840ea7ac731c rr:objectMap _:node1k9mtm9frx5 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_0b60507e-55a2-4ebf-89ca-840ea7ac731c .
+
+km-dev:PredicateObjectMap_0b60507e-55a2-4ebf-89ca-840ea7ac731c a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_0b60507e-55a2-4ebf-89ca-840ea7ac731c .
+
+km-dev:PredicateObjectMap_375a0645-3490-427c-9f17-d334c23a990f rr:predicate etg:has_openingHours_OSM-opening_hours .
+
+_:node1k9mtm9frx6 rr:column "has_openingHours_OSM-opening_hours" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx6 .
+
+km-dev:PredicateObjectMap_375a0645-3490-427c-9f17-d334c23a990f rr:objectMap _:node1k9mtm9frx6 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_375a0645-3490-427c-9f17-d334c23a990f .
+
+km-dev:PredicateObjectMap_375a0645-3490-427c-9f17-d334c23a990f a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_375a0645-3490-427c-9f17-d334c23a990f .
+
+km-dev:PredicateObjectMap_62dc4df6-7c46-4478-befd-dd0a1178f2d7 rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtm9frx7 rr:column "has_name_GID-2@mn" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "mn" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx7 .
+
+km-dev:PredicateObjectMap_62dc4df6-7c46-4478-befd-dd0a1178f2d7 rr:objectMap _:node1k9mtm9frx7 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_62dc4df6-7c46-4478-befd-dd0a1178f2d7 .
+
+km-dev:PredicateObjectMap_62dc4df6-7c46-4478-befd-dd0a1178f2d7 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_62dc4df6-7c46-4478-befd-dd0a1178f2d7 .
+
+km-dev:PredicateObjectMap_df88ba4a-90a6-47cc-a01b-fdf17bd2febe rr:predicate etg:has_phone_GID-34494 .
+
+_:node1k9mtm9frx8 rr:column "has_phone_GID-34494" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx8 .
+
+km-dev:PredicateObjectMap_df88ba4a-90a6-47cc-a01b-fdf17bd2febe rr:objectMap _:node1k9mtm9frx8 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_df88ba4a-90a6-47cc-a01b-fdf17bd2febe .
+
+km-dev:PredicateObjectMap_df88ba4a-90a6-47cc-a01b-fdf17bd2febe a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_df88ba4a-90a6-47cc-a01b-fdf17bd2febe .
+
+km-dev:PredicateObjectMap_8e241de3-f15b-43cc-a35d-52da23f417ec rr:predicate etg:has_source_GID-35781 .
+
+_:node1k9mtm9frx9 rr:column "has_source_GID-35781" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx9 .
+
+km-dev:PredicateObjectMap_8e241de3-f15b-43cc-a35d-52da23f417ec rr:objectMap _:node1k9mtm9frx9 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_8e241de3-f15b-43cc-a35d-52da23f417ec .
+
+km-dev:PredicateObjectMap_8e241de3-f15b-43cc-a35d-52da23f417ec a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_8e241de3-f15b-43cc-a35d-52da23f417ec .
+
+km-dev:PredicateObjectMap_bc9c6bee-4e42-424d-89d2-f1c7993529cb rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtm9frx10 rr:column "has_name_GID-2@en" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "en" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx10 .
+
+km-dev:PredicateObjectMap_bc9c6bee-4e42-424d-89d2-f1c7993529cb rr:objectMap _:node1k9mtm9frx10 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_bc9c6bee-4e42-424d-89d2-f1c7993529cb .
+
+km-dev:PredicateObjectMap_bc9c6bee-4e42-424d-89d2-f1c7993529cb a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_bc9c6bee-4e42-424d-89d2-f1c7993529cb .
+
+km-dev:PredicateObjectMap_f3ec625e-42c4-490c-a4df-6ad54e60822b rr:predicate etg:has_identifier_GID-39085 .
+
+_:node1k9mtm9frx11 rr:column "has_identifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx11 .
+
+km-dev:PredicateObjectMap_f3ec625e-42c4-490c-a4df-6ad54e60822b rr:objectMap _:node1k9mtm9frx11 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_f3ec625e-42c4-490c-a4df-6ad54e60822b .
+
+km-dev:PredicateObjectMap_f3ec625e-42c4-490c-a4df-6ad54e60822b a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_f3ec625e-42c4-490c-a4df-6ad54e60822b .
+
+km-dev:PredicateObjectMap_871d7243-4caa-4cae-a2b6-78b81a8d2dc8 rr:predicate etg:has_wikidataIdentifier_GID-39085 .
+
+_:node1k9mtm9frx12 rr:column "has_wikidataIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx12 .
+
+km-dev:PredicateObjectMap_871d7243-4caa-4cae-a2b6-78b81a8d2dc8 rr:objectMap _:node1k9mtm9frx12 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_871d7243-4caa-4cae-a2b6-78b81a8d2dc8 .
+
+km-dev:PredicateObjectMap_871d7243-4caa-4cae-a2b6-78b81a8d2dc8 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_871d7243-4caa-4cae-a2b6-78b81a8d2dc8 .
+
+km-dev:PredicateObjectMap_65d66b40-6ba6-4c11-8571-e7ffbd514970 rr:predicate etg:has_sourceIdentifier_GID-39085 .
+
+_:node1k9mtm9frx13 rr:column "has_sourceIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasObjectMap _:node1k9mtm9frx13 .
+
+km-dev:PredicateObjectMap_65d66b40-6ba6-4c11-8571-e7ffbd514970 rr:objectMap _:node1k9mtm9frx13 .
+
+km-dev:TriplesMap_dc48a91d-7310-4f69-9b33-5224310e4b6e rr:predicateObjectMap km-dev:PredicateObjectMap_65d66b40-6ba6-4c11-8571-e7ffbd514970 .
+
+km-dev:PredicateObjectMap_65d66b40-6ba6-4c11-8571-e7ffbd514970 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_65d66b40-6ba6-4c11-8571-e7ffbd514970 .
+
+km-dev:TriplesMap_995fa4bc-b751-4d2c-95f8-eee383982394 a rr:TriplesMap .
+
+_:node1k9mtm9frx1 km-dev:hasTriplesMap km-dev:TriplesMap_995fa4bc-b751-4d2c-95f8-eee383982394 .
+
+km-dev:TriplesMap_995fa4bc-b751-4d2c-95f8-eee383982394 km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx14 rr:tableName "Restaurant_GID-22500.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtm9frx1 .
+
+_:node1k9mtm9frx1 km-dev:hasLogicalTable _:node1k9mtm9frx14 .
+
+km-dev:TriplesMap_995fa4bc-b751-4d2c-95f8-eee383982394 rr:logicalTable _:node1k9mtm9frx14 ;
+	rr:subjectMap _:node1k9mtm9frx15 .
+
+_:node1k9mtm9frx1 km-dev:hasSubjectMap _:node1k9mtm9frx15 .
+
+_:node1k9mtm9frx15 km-dev:isPartOfMapping _:node1k9mtm9frx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Entity_GID_11" ;
+	rr:class etg:Entity_GID_1 ;
+	rr:template "{has_isLocatedIn_GID-113597_uri}" .

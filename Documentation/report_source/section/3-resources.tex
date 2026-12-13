@@ -1,0 +1,53 @@
+\section{Initial Resources}
+\label{sec:resources}
+This section lists the existing knowledge resources and data sources that we selected for reuse. They give the schemas, vocabularies and datasets we need to represent the concepts of the project and to fill the Entity Graph. As iTelos suggests, this section covers only the resources that we reuse directly as a data consumer. The data that the team has to collect or create is described in Section~\ref{sec:dataproduction}.
+
+\subsection{Knowledge resources}
+We reuse well-known ontologies, vocabularies and classification schemes to define the Entity Types (ETypes) and their properties. They give standard ways to describe geographic entities, tourism concepts and spatial attributes. We tried hardest to reuse existing definitions for the Common ETypes, because this makes it easier to connect our KG with other knowledge graphs (Table~\ref{tab:knowledge-resources}).
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{2.2cm}|>{\raggedright\arraybackslash}p{1.8cm}|>{\raggedright\arraybackslash}p{4.8cm}|>{\raggedright\arraybackslash}p{3.8cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Resource} & \color{white}\textbf{Provider} & \color{white}\textbf{License} & \color{white}\textbf{Elements of interest} & \color{white}\textbf{Reused for} \\ \hline
+schema.org & Schema.org community & CC BY-SA 3.0 & TouristAttraction, TouristDestination, LodgingBusiness, Campground, Restaurant, GasStation, TouristTrip, ItemList & TouristAttraction, Accommodation, ServicePoint, TourRoute, RouteStop \\ \hline
+GeoNames Ontology & GeoNames & CC BY 4.0 & Feature classes and codes (LK lake, MT mountain, STM stream), parentADM1 / parentADM2 & GeographicFeature, AdministrativeUnit \\ \hline
+W3C WGS84 Basic Geo Vocabulary & W3C & W3C Document License & geo:lat, geo:long, geo:SpatialThing & latitude, longitude of all located ETypes \\ \hline
+OpenStreetMap tag schema & OSM Wiki & CC BY-SA 2.0 & tourism=*, amenity=*, natural=*, boundary=administrative & Classification of Accommodation, ServicePoint, GeographicFeature \\ \hline
+Wikidata ontology & Wikimedia Foundation & CC0 & Classes for aimag, soum, protected area and lake; properties P31 (instance of), P131 (located in), P625 (coordinates) & AdministrativeUnit, TouristAttraction, GeographicFeature \\ \hline
+\end{tabular}
+\caption{Initial knowledge resources and their use in the project}
+\label{tab:knowledge-resources}
+\end{table}
+
+\subsection{Data sources}
+Besides ontologies and schemas, we need existing datasets to fill the ETypes with real data. The selected datasets complement each other: they cover geographic features, tourism facilities, administrative boundaries and statistics. Table~\ref{tab:data-sources} shows their providers, formats, licences, coverage and the ETypes they support.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{|>{\raggedright\arraybackslash}p{3.0cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{1.6cm}|>{\raggedright\arraybackslash}p{1.6cm}|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{3.6cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Dataset} & \color{white}\textbf{Provider} & \color{white}\textbf{Format} & \color{white}\textbf{License} & \color{white}\textbf{Coverage} & \color{white}\textbf{ETypes covered} \\ \hline
+OpenStreetMap Mongolia extract & Geofabrik / OSM contributors & PBF / Shapefile & ODbL 1.0 & Whole country, daily updates & Accommodation, ServicePoint, TouristAttraction, admin boundaries \\ \hline
+GeoNames Mongolia dump (MN.zip) & GeoNames & TSV & CC BY 4.0 & Whole country & GeographicFeature, AdministrativeUnit \\ \hline
+Wikidata (SPARQL endpoint) & Wikimedia Foundation & JSON / RDF & CC0 & Whole country & TouristAttraction, AdministrativeUnit \\ \hline
+Administrative unit codes and tourism statistics & National Statistics Office (1212.mn) & XLSX / CSV & NSO terms of use & Aimag and soum level, yearly & AdministrativeUnit (codes, area) \\ \hline
+\end{tabular}
+\caption{Initial data sources and their metadata}
+\label{tab:data-sources}
+\end{table}
+
+\subsection{Resource access points}
+The access points of the selected resources are listed here, so that others can repeat and reuse our work:
+\begin{itemize}
+\item schema.org: \url{https://schema.org}
+\item GeoNames Ontology: \url{https://www.geonames.org/ontology}
+\item W3C WGS84 Basic Geo Vocabulary: \url{http://www.w3.org/2003/01/geo/}
+\item OpenStreetMap tag schema: \url{https://wiki.openstreetmap.org/wiki/Map_features}
+\item Wikidata ontology: \url{https://www.wikidata.org}
+\item OpenStreetMap Mongolia extract: \url{https://download.geofabrik.de/asia/mongolia.html}
+\item GeoNames Mongolia dump (MN.zip): \url{https://download.geonames.org/export/dump/}
+\item Wikidata (SPARQL endpoint): \url{https://query.wikidata.org}
+\item Administrative unit codes and tourism statistics: \url{https://www.1212.mn}
+\end{itemize}
+These resources are the starting point of our data integration. In Information Gathering (Phase~2) and the next phases we check how suitable and complete they are, their licences, and how well they fit our ETypes.

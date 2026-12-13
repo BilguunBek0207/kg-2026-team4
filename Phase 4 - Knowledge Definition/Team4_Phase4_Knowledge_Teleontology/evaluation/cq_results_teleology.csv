@@ -1,0 +1,15 @@
+cq,question,rows,phase2_rows,status
+CQ1,"Which tourist attractions are located in Khuvsgul aimag, and in which soums?",1,1,same as Phase 2
+CQ2,Which ger camps and resorts are located near Khuvsgul Lake?,5,5,same as Phase 2
+CQ3,"Which tour routes start in Ulaanbaatar, how many days do they take and which attractions do they visit, in order?",21,21,same as Phase 2
+CQ4,"Which restaurants, accommodations and fuel stations are near Terkhiin Tsagaan Lake, and what are their opening hours?",5,5,same as Phase 2
+CQ5,"Which other accommodations in the same soum as my camp (Toilogt) offer horse riding, and what is their capacity?",2,2,same as Phase 2
+CQ6,"How many lakes, mountains and rivers are recorded in each aimag?",15,15,same as Phase 2
+CQ7,"Which activities can be done at Khuvsgul Lake in summer, who offers them and at what price?",9,9,same as Phase 2
+CQ8,Which aimag has the largest number of accommodations and service points per tourist attraction?,7,7,same as Phase 2
+CQ9,"Which ger camps and resorts near Khuvsgul Lake are still open in September, and how many guests can they host?",5,,new CQ (added after Phase 1 feedback)
+CQ10,"Which accommodations are open in winter, and which activities do they offer?",5,,new CQ (added after Phase 1 feedback)
+CQ11,"For each activity offered at Khuvsgul Lake, what are the lowest and the highest prices, and in which currency?",4,,new CQ (added after Phase 1 feedback)
+CQ12,"Which activity offers in summer cost less than 10 USD, how long do they take and who offers them?",3,,new CQ (added after Phase 1 feedback)
+CQ13,Which restaurants and fuel stations in the soum of Terkhiin Tsagaan Lake are open after 20:00?,0,,new CQ (added after Phase 1 feedback)
+CQ14,Which soums with a tourist attraction have no fuel station and no medical point?,15,,new CQ (added after Phase 1 feedback)

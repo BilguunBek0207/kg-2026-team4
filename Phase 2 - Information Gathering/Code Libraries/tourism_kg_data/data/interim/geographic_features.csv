@@ -1,0 +1,25 @@
+feature_id,name,name_en,name_mn,feature_type,lat,lon,elevation_m,wikidata_qid,source,source_id,note,province_id,soum_id,distance_from_ub_km
+FEA-00001,Khövsgöl Nuur,Khövsgöl Nuur,,Lake,51.0302,100.48879,,Q192215,Natural Earth,ne_10m_lakes:1159113373,,MN-041,SUM-303,578.9
+FEA-00002,Har Us Nuur,Khar-Us,,Lake,48.06477,92.34929,,Q1323267,Natural Earth,ne_10m_lakes:1159114107,,MN-043,SUM-093,1082.6
+FEA-00003,Buyr Nuur,Buir,,Lake,47.82177,117.71951,,Q715788,Natural Earth,ne_10m_lakes:1159114715,partly outside Mongolia,MN-061,SUM-297,805.1
+FEA-00004,Reg Nuur,Üüreg,,Lake,50.15225,91.0165,,Q978800,Natural Earth,ne_10m_lakes:1159115657,,MN-046,SUM-232,1183.0
+FEA-00005,Dood-Tsagaan Nuur,Dood Tsagaan,,Lake,51.39153,99.35948,,Q2721959,Natural Earth,ne_10m_lakes:1159115863,,MN-041,SUM-231,666.7
+FEA-00006,Achit Nuur,Achit,,Lake,49.47772,90.52866,,Q968728,Natural Earth,ne_10m_lakes:1159118491,,MN-071,SUM-205,1212.8
+FEA-00007,Telmen Nuur,Telmen,,Lake,48.8388,97.32329,,Q2570858,Natural Earth,ne_10m_lakes:1159119433,,MN-057,SUM-204,715.5
+FEA-00008,Sangiyn Dalay Nuur,Sangiin Dalai,,Lake,49.22722,99.10544,,Q2721984,Natural Earth,ne_10m_lakes:1159119451,,MN-041,SUM-081,592.6
+FEA-00009,Hh Nuur,Khukh Lake,,Lake,49.51658,115.58877,,,Natural Earth,ne_10m_lakes:1159119481,,MN-061,SUM-117,660.1
+FEA-00010,Uvs Nuur,Uvs,,Lake,50.33962,92.76862,,Q81150,Natural Earth,ne_10m_lakes:1159126709,,MN-046,SUM-133,1062.3
+FEA-00011,Khyargas Nuur,Khyargas Nuur,,Lake,49.14553,93.37361,,Q1125601,Natural Earth,ne_10m_lakes:1159126887,,MN-046,SUM-332,1005.2
+FEA-00012,Har Nuur,Khar,,Lake,47.8989,93.27041,,Q1445991,Natural Earth,ne_10m_lakes:1159126941,,MN-043,SUM-114,1015.9
+FEA-00013,Airag Lake,Airag,,Lake,48.90665,93.44313,,Q2426550,Natural Earth,ne_10m_lakes:1159127061,,MN-046,SUM-332,999.2
+FEA-00014,Herlen,Kerulen,,River,47.55004,111.33073,,,Natural Earth,ne_10m_rivers_lake_centerlines:Herlen,,MN-039,SUM-067,332.5
+FEA-00015,Shishhid Gol,Shishhid Gol,,River,51.38247,99.36994,,,Natural Earth,ne_10m_rivers_lake_centerlines:Shishhid Gol,,MN-041,SUM-231,665.5
+FEA-00016,Ideriyn,Ideriyn,,River,48.72652,98.66879,,,Natural Earth,ne_10m_rivers_lake_centerlines:Ideriyn,,MN-057,SUM-171,616.2
+FEA-00017,Selenga,Selenga,,River,49.36031,103.52874,,,Natural Earth,ne_10m_rivers_lake_centerlines:Selenga,,MN-067,SUM-323,296.1
+FEA-00018,Onon,Onon,,River,48.68666,111.2,,,Natural Earth,ne_10m_rivers_lake_centerlines:Onon,,MN-039,SUM-032,328.0
+FEA-00019,Orhon,Orhon,,River,48.50557,102.62182,,,Natural Earth,ne_10m_rivers_lake_centerlines:Orhon,,MN-067,SUM-237,324.9
+FEA-00020,Hentiyn Mts.,Khentii Mountains,,Mountain Range,48.59156,108.93291,,Q748435,Natural Earth,ne_10m_geography_regions_polys:1159103037,partly outside Mongolia,MN-047,SUM-192,166.9
+FEA-00021,Hangayn Mts.,Khangai Mountains,,Mountain Range,47.13615,99.81148,,Q747843,Natural Earth,ne_10m_geography_regions_polys:1159103543,,MN-069,SUM-177,540.4
+FEA-00022,ALTAY MOUNTAINS,Altai Mountains,,Mountain Range,46.46891,93.71611,,Q5955,Natural Earth,ne_10m_geography_regions_polys:1159104169,partly outside Mongolia,MN-065,SUM-275,1009.1
+FEA-00023,MONGOLIAN PLATEAU,Mongolian Plateau,,Plateau,46.11155,108.6628,,Q560198,Natural Earth,ne_10m_geography_regions_polys:1159104229,partly outside Mongolia,MN-064,SUM-253,240.6
+FEA-00024,GOBI DESERT,Gobi Desert,,Desert,44.68872,106.87461,,Q42070,Natural Earth,ne_10m_geography_regions_polys:1159104335,partly outside Mongolia,MN-059,SUM-214,359.2

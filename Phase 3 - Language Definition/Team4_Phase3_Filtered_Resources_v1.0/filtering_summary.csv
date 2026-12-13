@@ -1,0 +1,10 @@
+file,etype,concept_id,rows_before,rows_after,rows_removed,columns_before,columns_after
+administrative_unit.csv,AdministrativeUnit,UKC-45009,361,361,0,11,11
+tourist_attraction.csv,TouristAttraction,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dattraction,1651,1274,377,17,15
+geographic_feature.csv,GeographicFeature,UKC-46140,3137,3022,115,14,11
+accommodation.csv,Accommodation,UKC-13946,1479,1268,211,18,14
+service_point.csv,ServicePoint,KGE25-4-0001,7672,7672,0,14,11
+activity.csv,Activity,UKC-2006,18,18,0,3,3
+activity_offer.csv,ActivityOffer,KGE25-4-0002,9,9,0,10,10
+tour_route.csv,TourRoute,UKC-31663,2,2,0,7,7
+route_stop.csv,RouteStop,UKC-5348,21,21,0,5,5

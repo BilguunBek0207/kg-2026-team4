@@ -1,0 +1,126 @@
+<https://w3id.org/kge-mn/tourism/resource/ACT-01> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-01"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-01> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Outdoor_KGE25-4-0014"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-01> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "явган аялал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-01> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Hiking_GID-1458"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-01> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Hiking"@en .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-02> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-02"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-02> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Outdoor_KGE25-4-0014"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-02> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "HorseRiding_GID-2319"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-02> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Horse Riding"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-02> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "морь унах"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-03> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "тэмээ унах"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-03> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Camel Riding"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-03> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-03"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-03> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Outdoor_KGE25-4-0014"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-03> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "CamelRiding_KGE25-4-0005"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-04> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Fishing_GID-2341"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-04> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-04"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-04> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Outdoor_KGE25-4-0014"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-04> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Fishing"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-04> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "загас барих"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-05> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Boating / Kayaking"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-05> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Boating_GID-1613"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-05> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Water_GID-2263"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-05> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "завиар аялах"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-05> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-05"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-06> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "усанд сэлэх"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-06> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Swimming"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-06> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-06"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-06> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Water_GID-2263"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-06> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Swimming_GID-2264"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-07> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Rafting_KGE25-4-0006"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-07> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Rafting"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-07> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "рафтинг"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-07> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-07"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-07> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Water_GID-2263"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-08> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Mountaineering"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-08> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Outdoor_KGE25-4-0014"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-08> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-08> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Mountaineering_GID-1671"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-08> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "ууланд авирах"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-08> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-08"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-09> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-09> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-09"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-09> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Nature_KGE25-4-0015"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-09> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "зэрлэг амьтан ажиглах"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-09> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Wildlife Watching"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-09> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "WildlifeWatching_KGE25-4-0007"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-10> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bird Watching"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-10> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-10"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-10> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "BirdWatching_KGE25-4-0008"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-10> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "шувуу ажиглах"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-10> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Nature_KGE25-4-0015"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-11> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Hot Spring Bathing"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-11> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "HotSpringBathing_KGE25-4-0009"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-11> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Wellness_GID-76822"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-11> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-11"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-11> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "рашаан сувилал"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-12> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "элсэн гулгалт"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-12> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-12"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-12> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Sandboarding_KGE25-4-0010"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-12> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Sandboarding"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-12> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Outdoor_KGE25-4-0014"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-13> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-13"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-13> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "соёл"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-13> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Cultural / Religious Visit"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-13> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "CulturalVisit_KGE25-4-0011"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-13> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Culture_GID-32532"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-14> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-14"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-14> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "MuseumVisit_KGE25-4-0012"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-14> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "музей үзэх"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-14> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Museum Visit"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-14> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Culture_GID-32532"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-15> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Photography / Sightseeing"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-15> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-15"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-15> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Leisure_GID-5495"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-15> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Sightseeing_GID-4529"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-15> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "үзэсгэлэнт газар үзэх"@mn .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-16> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Outdoor_KGE25-4-0014"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-16> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Camping"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-16> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "майхан аялал"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-16> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Camping_GID-5440"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-16> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-16"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-17> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "Caving_GID-4112"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-17> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "агуй судлах"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-17> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-17"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-17> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Caving"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-17> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Outdoor_KGE25-4-0014"^^<http://www.w3.org/2001/XMLSchema#string> .
+
+<https://w3id.org/kge-mn/tourism/resource/ACT-18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Activity_GID-2094> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-18> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Fossil / Archaeology Tour"@en .
+<https://w3id.org/kge-mn/tourism/resource/ACT-18> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACT-18"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-18> <http://knowdive.disi.unitn.it/etype#has_type_GID-31834> "ArchaeologyTour_KGE25-4-0013"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACT-18> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "олдвор"@mn .
+<https://w3id.org/kge-mn/tourism/resource/ACT-18> <http://knowdive.disi.unitn.it/etype#has_category_GID-31828> "Culture_GID-32532"^^<http://www.w3.org/2001/XMLSchema#string> .
+

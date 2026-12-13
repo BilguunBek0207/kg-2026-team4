@@ -1,0 +1,10 @@
+accommodation_id,activity_id,season,price,currency,duration_hours,feature_id,price_note,source,collection_date
+ACC-00004,ACT-02,summer,8,USD,1,FEA-00001,8 USD per hour or 25 USD per day,https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay,2026-11-19
+ACC-00004,ACT-05,summer,12,USD,,FEA-00001,boat tour 12-25 USD per person depending on destination,https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay,2026-11-19
+ACC-00004,ACT-04,summer,0,USD,,FEA-00001,free activity,https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay,2026-11-19
+ACC-00004,ACT-01,summer,0,USD,,FEA-00001,free activity,https://mongolia-guide.com/host/blue-pearl-khuvsgul-lake-stay,2026-11-19
+ACC-00001,ACT-05,summer,,,,FEA-00001,kayak and camp boat trip to Rock Island; price not published,https://www.audleytravel.com/mongolia/accommodation/toilogot-ger-camp,2026-11-19
+ACC-00001,ACT-02,summer,,,,FEA-00001,horse riding listed as camp service; price not published,https://tour2mongolia.com/ger-camps/toilogt-ger-camp,2026-11-19
+ACC-00002,ACT-02,summer,,,,FEA-00001,horse riding listed as on-site activity; price not published,https://in.trip.com/hotels/khankh-hotel-detail-111960940/nature-door-resort-khuvsgul-province-mongolia,2026-11-19
+ACC-00002,ACT-01,summer,,,,FEA-00001,hiking listed as on-site activity,https://in.trip.com/hotels/khankh-hotel-detail-111960940/nature-door-resort-khuvsgul-province-mongolia,2026-11-19
+ACC-00002,ACT-05,summer,,,,FEA-00001,kayaking listed as on-site activity; price not published,https://in.trip.com/hotels/khankh-hotel-detail-111960940/nature-door-resort-khuvsgul-province-mongolia,2026-11-19

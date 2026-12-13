@@ -1,0 +1,11 @@
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "14279143B69842940795179"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#CapitalCity_GID-45942> .
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Улаанбаатар"@mn .
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "MN-1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://knowdive.disi.unitn.it/etype#has_area_GID-28256> "4752.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270> "106.96672"^^<http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "geoBoundaries"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://knowdive.disi.unitn.it/etype#has_code_GID-34489> "MN-1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ulaanbaatar"@en .
+<https://w3id.org/kge-mn/tourism/resource/MN-1> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263> "47.94981"^^<http://www.w3.org/2001/XMLSchema#float> .
+

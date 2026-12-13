@@ -1,0 +1,123 @@
+\section{Data Definition}
+\label{sec:entity}
+In this phase we joined the knowledge layer and the data layer into the final KG. The inputs were the teleology (Section~\ref{sec:kd-teleology}) and the data of the standard dataset v1.0, filtered as in Phase~3 and aligned as in Phase~4 (Section~\ref{sec:kd-alignment}). The remaining problem was the heterogeneity of the \emph{data values}: one real-world entity can appear several times, with different identifiers, names or coordinates. We solved it in three steps: entity matching, entity identification and entity mapping. We produced two outputs:
+\begin{itemize}
+  \item the \emph{mapping model}: the Karma models (R2RML, Turtle) of all 38 ETypes, one file per EType and one file with all of them;
+  \item the \emph{KG}: one Turtle file with 13\,627 entities and 127\,205 triples.
+\end{itemize}
+All steps are done by scripts, so the KG can be built again when the data change: \texttt{build\_phase5\_data.py}, \texttt{entity\_matching.py}, \texttt{apply\_matching.py}, \texttt{karma\_mapping.py} and \texttt{package\_phase5.py}.
+
+\subsection{Teleology v2 and aligned datasets v1.0}\label{sec:ed-input}
+In Phase~4 we used the standard dataset v0.9 (502 entities, 21 leaf ETypes). Now we used v1.0, which also contains the Wikidata and OpenStreetMap records. Many of the 30 sub-ETypes without data in Phase~4 now have rows, for example Mountain, Volcano, Hostel or Airport. Following the rule of Phase~4 (``a sub-EType enters the teleology as soon as a dataset populates it''), we added them as leaves. Rows are assigned to a leaf by the concept of their type, not by the raw label, so for example \emph{cafe}, \emph{fast food} and \emph{restaurant} all become \texttt{Restaurant\_GID-22500}. The IRIs did not change. The new teleology (\texttt{Team4\_Teleology\_v2.owl}) has 38 leaf ETypes, 14 object properties and 30 data properties. The aligned datasets v1.0 have 38 files and 13\,647 entities, with 0 broken references.
+
+\subsection{Entity matching}\label{sec:ed-matching}
+Because we followed the middle-out approach, the schema-level differences were already solved in Phase~4: all datasets of one EType have the same columns. So entity matching was only needed at the data level. A script (\texttt{entity\_matching.py}) made four checks over all 13\,647 entities:
+\begin{enumerate}
+  \item \emph{Identifier.} The identifier \texttt{has\_identifier} is unique over all ETypes (0 duplicates).
+  \item \emph{Identifying set.} For located ETypes we used $IS = \{\text{EType}, \text{normalised name}, \text{soum}, \text{position}\}$. The name is normalised (Latin letters, no generic words such as \emph{nuur}, \emph{uul}, \emph{camp}), and two records must be closer than a radius that depends on the EType: 150~m for shops, fuel stations and lodging (chains share names), 5~km for attractions and 15~km for natural features. For ActivityOffer and RouteStop we used their ER keys: $\{\text{offeredBy}, \text{ofActivity}, \text{season}\}$ and $\{\text{isStopOf}, \text{stopOrder}\}$.
+  \item \emph{External identifier.} Two entities with the same Wikidata QID describe the same real-world thing.
+  \item \emph{Two roles of one place.} A TouristAttraction and a geographic feature with the same name in the same soum (e.g.\ Khuvsgul Lake as an attraction and as a lake).
+\end{enumerate}
+To decide which record to keep we used the metadata of the sources, as proposed in the course: the record of the more reliable source is kept (team data $>$ Wikidata $>$ Natural Earth / geoBoundaries $>$ OpenStreetMap), and the identifier of the other record is kept as \texttt{has\_sourceIdentifier}. Generic names such as \emph{khiliin ovoo} (border cairn), \emph{tseg} or \emph{Cave} do not identify an entity, because many different objects have them. For these we merged only records that are at almost the same position (OSM often has one object twice, as a point and as an area). Table~\ref{tab:ed-matching} shows the decisions; all of them, with names, sources and distances, are in \texttt{entity\_matching.csv}.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{|>{\raggedright\arraybackslash}p{5.0cm}|c|>{\raggedright\arraybackslash}p{7.6cm}|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Check} & \color{white}\textbf{Pairs} & \color{white}\textbf{Decision} \\ \hline
+Identifying set, same entity & 19 & merged: Mountain (9), TouristAttraction (7), FuelStation (2), Restaurant (1) \\ \hline
+Identifying set, generic name & 6 & kept both: same generic name, 0.6--11.6~km apart \\ \hline
+Same Wikidata QID, same EType & 1 & merged: \emph{Uran Togoo Volcano} (attraction, two records) \\ \hline
+Same Wikidata QID, two ETypes & 1 & not merged: \emph{Tsetsee Gun} is an attraction and a mountain \\ \hline
+Attraction = feature (name, soum) & 14 & not merged, linked by \texttt{has\_isSituatedAt}: 11 links existed, 3 added \\ \hline
+\textbf{Total} & \textbf{41} & \textbf{20 entities removed, 13\,627 entities left} \\ \hline
+\end{tabular}
+\caption{Entity matching decisions}
+\label{tab:ed-matching}
+\end{table}
+
+The decisions were applied by \texttt{apply\_matching.py}: each removed entity is deleted, every link to it is redirected to the kept entity, and the pair is written to \texttt{matched\_ids.csv}. In this way each real-world entity has exactly one URI in the KG.
+
+\subsection{Entity identification}\label{sec:ed-identification}
+Every entity gets a URI built from its identifier:
+\begin{center}\texttt{https://w3id.org/kge-mn/tourism/resource/<identifier>}\end{center}
+for example \texttt{.../resource/ACC-00051} (Hotel Mongolia) or \texttt{.../resource/SUM-069} (a soum). The identifiers come from Phase~2 and have a prefix per general EType: \texttt{MN} (aimags and the capital), \texttt{SUM} (soums and districts), \texttt{FEA} (geographic features), \texttt{ATR} (attractions), \texttt{ACC} (accommodation), \texttt{SVC} (service points), \texttt{ACT} (activities) and \texttt{TR} (tour routes). The weak entities have no identifier in the sources, so their identifier is built from their identifying set (Phase~4): \texttt{AO-<accommodation>-<activity>-<season>} for ActivityOffer and \texttt{TR-<route>-S<order>} for RouteStop. The URIs use a \texttt{w3id.org} namespace, so they can later be redirected to the project page without changing the KG. Identifiers of the sources are kept as data: \texttt{has\_sourceIdentifier} (e.g.\ the OSM id) and \texttt{has\_wikidataIdentifier} (1\,849 entities).
+
+Before the mapping, a script (\texttt{build\_phase5\_data.py}) added a column \texttt{uri} with the URI of each row, and wrote the URI (not only the identifier) into every object-property column, e.g.\ \texttt{has\_isLocatedIn\_GID-113597\_uri}. These \emph{Karma input} files are the input of the mapping.
+
+\subsection{Entity mapping with Karma}\label{sec:ed-mapping}
+We used Web-Karma v2.5.8 (desktop version). The teleology v2 is preloaded, so all ETypes and properties can be selected in Karma. For each of the 38 Karma input files the mapping operations are:
+\begin{enumerate}
+  \item \emph{URI definition.} The column \texttt{uri} is set as the URI of the EType of the file (Karma: \emph{uri of class}), e.g.\ \texttt{uri} $\rightarrow$ \texttt{Hotel\_GID-19355}.
+  \item \emph{Data properties.} Every other column is set as the data property with the same name, with the XSD type of its range in the teleology: 251 columns \texttt{xsd:string}, 91 \texttt{xsd:float}, 10 \texttt{xsd:int}, 7 \texttt{xsd:boolean} and 2 \texttt{xsd:dateTime}. The columns \texttt{has\_name\_GID-2@en} and \texttt{@mn} are both mapped to \texttt{has\_name\_GID-2}, with the language tags \texttt{en} and \texttt{mn}.
+  \item \emph{Object properties.} Each \texttt{\ldots\_uri} column is set as the URI of a second class node, and a link with the object property is added from the EType node to it, e.g.\ \texttt{Hotel} $\xrightarrow{\texttt{has\_isLocatedIn}}$ node of the soum.
+  \item \emph{Publish.} The model is published as R2RML (\texttt{<EType>-model.ttl}) and the RDF is generated by Karma.
+\end{enumerate}
+In total there are 447 mapping operations on columns: 38 URI definitions, 361 data properties and 48 object-property links. Figures~\ref{fig:ed-karma-hotel} and~\ref{fig:ed-karma-route} show two of the models in Karma. All column decisions are listed in \texttt{karma\_semantic\_types.csv}.
+
+\noindent\textbf{Target of the links.} A link target in Karma must be a class node, and Karma writes an \texttt{rdf:type} triple for it. But one column can point to entities of different ETypes: \texttt{has\_isLocatedIn} points to soums, districts and aimags, and \texttt{has\_takesPlaceAt} to several kinds of features. If we used one leaf EType as target, some entities would get a wrong type (e.g.\ an aimag typed as Soum). So all link targets are the root EType \texttt{Entity\_GID\_1}, which is correct for every entity. Each entity gets its own leaf EType from its own file, so in the KG every entity has its leaf type and also \texttt{Entity\_GID\_1}, which is its superclass.
+
+\noindent\textbf{Automation.} 38 files with 447 column operations would take many hours by hand, and it is easy to choose a wrong type or language. So the script \texttt{karma\_mapping.py} sends to the Karma server exactly the commands that the Karma web interface sends when the user clicks (\texttt{SetMetaPropertyCommand}, \texttt{SetSemanticTypeCommand}, \texttt{ChangeInternalNodeLinksCommand}, \texttt{GenerateR2RMLModelCommand}, \texttt{PublishRDFCommand}). The result is the same as a manual mapping: the models are normal Karma models, with the full command history (\texttt{km-dev:hasWorksheetHistory}), and they are also stored in the Karma model repository. When a Karma input file is imported in Karma, the model can be chosen with \emph{Apply Selected Model}, and the mapping appears as in the figures.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{karma_Hotel.png}
+\caption{Karma model of \texttt{Hotel\_GID-19355}. The column \texttt{uri} defines the URI of the hotel; 12 columns are data properties; \texttt{has\_isLocatedIn} and \texttt{has\_listedNear} link the hotel to its soum and to a nearby attraction (\texttt{Entity\_GID\_11}, \texttt{Entity\_GID\_12}).}
+\label{fig:ed-karma-hotel}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{karma_ActivityOffer.png}
+\caption{Karma model of the weak EType \texttt{ActivityOffer\_KGE25-4-0002}: its URI is built from the identifying set, and three links point to the accommodation, the activity and the place.}
+\label{fig:ed-karma-route}
+\end{figure}
+
+\subsection{The Knowledge Graph}\label{sec:ed-kg}
+The RDF of the 38 ETypes was merged into one file, \texttt{Team4\_Tourism\_KG.ttl} (also as N-Triples). Table~\ref{tab:ed-kg} gives its size.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{|l|r|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Element} & \color{white}\textbf{Number} \\ \hline
+Entities (with a leaf EType) & 13\,627 \\ \hline
+Leaf ETypes with entities & 38 \\ \hline
+Triples & 127\,205 \\ \hline
+\quad \texttt{rdf:type} triples & 14\,132 \\ \hline
+\quad data-property triples & 98\,549 \\ \hline
+\quad object-property triples (links) & 14\,524 \\ \hline
+Names in English / Mongolian & 13\,597 / 8\,652 \\ \hline
+Entities with at least one link & 13\,613 \\ \hline
+\end{tabular}
+\hspace{0.6cm}
+\begin{tabular}{|l|r|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Object property} & \color{white}\textbf{Links} \\ \hline
+has\_isLocatedIn\_GID-113597 & 13\,216 \\ \hline
+has\_listedNear\_GID-84218 & 876 \\ \hline
+has\_isPartOf\_GID-22 & 339 \\ \hline
+has\_isSituatedAt\_GID-113820 & 22 \\ \hline
+has\_visits\_GID-109455 & 21 \\ \hline
+has\_isStopOf\_GID-113329 & 21 \\ \hline
+has\_offeredBy, ofActivity, takesPlaceAt & 9 each \\ \hline
+has\_startsAt\_GID-113211 & 2 \\ \hline
+\end{tabular}
+\caption{Size of the KG (left) and links per object property (right)}
+\label{tab:ed-kg}
+\end{table}
+
+The inverse properties (\texttt{has\_contains}, \texttt{has\_provides}, \texttt{has\_isOfferedAs}, \texttt{has\_consistsOf}) have no triples, because the data contain only one direction; they can be added by a reasoner, since they are declared as inverses in the teleology.
+
+\subsection{Evaluation}\label{sec:ed-eval}
+\noindent\textbf{Completeness of the mapping.} A script compared the KG with the Karma input files. All 13\,627 rows are in the KG with the right leaf EType, and all 113\,073 non-empty cells became a triple: 0 rows and 0 values are missing. Empty cells give no triple. Karma reported 0 errors for the 38 files.
+
+\noindent\textbf{Links.} The 14\,524 links point to 505 different entities, and every one of them is defined in the KG with its own leaf EType: there are 0 dangling links. Only 14 of the 13\,627 entities have no link: they are 14 of the 18 activities, for which no camp in our data has an activity offer yet.
+
+\noindent\textbf{Data types and languages.} All literals have the datatype of the property range in the teleology, and all names have a language tag. The KG can be loaded with the teleology into a triple store such as GraphDB for the evaluation of the CQs.
+
+\noindent\textbf{Strong and weak points.} The good side is that each real-world entity has one stable URI, all matching decisions are explained and written in a file, and the whole KG can be built again with the same scripts. The weak side is that the link targets in the Karma models are the general \texttt{Entity\_GID\_1}, so the model itself does not show the leaf EType of the target, and the matching uses names written in Latin letters, so two records with very different transliterations are not found.
+
+\noindent\textbf{Open issues.} (i) Load the KG in GraphDB and run the 14 CQs in SPARQL; (ii) compute the coverage and connectivity measures of the course; (iii) run HermiT on the teleology and the KG (open issue of Phase~4). The metadata of the KG and of the other resources are described in Section~\ref{sec:metadata}.
+
+\noindent\textbf{Where to find the outputs.} The mapping models, the KG and all the scripts of this phase are in the folder \texttt{Phase 5 - Data Definition} of the project repository, \url{https://github.com/BilguunBek0207/kg-2026-team4}.

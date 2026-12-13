@@ -1,0 +1,13 @@
+file,rows,columns,column_names
+data/interim/provinces.csv,22,11,province_id; name_en; name_mn; source_name; type; lat; lon; area_km2; source; source_id; soum_count
+data/interim/soums.csv,339,9,soum_id; name_en; source_name; province_id; lat; lon; area_km2; source; source_id
+data/interim/settlements.csv,24,14,settlement_id; name_en; name_mn; settlement_type; population; lat; lon; elevation_m; wikidata_qid; source; source_id; province_id; soum_id; distance_from_ub_km
+data/interim/geographic_features.csv,24,15,feature_id; name; name_en; name_mn; feature_type; lat; lon; elevation_m; wikidata_qid; source; source_id; note; province_id; soum_id; distance_from_ub_km
+data/interim/destinations.csv,17,16,destination_id; name; name_en; name_mn; destination_type; description; lat; lon; elevation_m; wikidata_qid; heritage; source; source_id; province_id; soum_id; distance_from_ub_km
+data/interim/accommodations.csv,50,23,accommodation_id; name; name_en; name_mn; accommodation_type; accommodation_subtype; capacity; stars; phone; phone_unverified; website; open_month; close_month; lat; lon; province_id; near_destination_id; wikidata_qid; source; source_id; verified; soum_id; distance_from_ub_km
+data/interim/services.csv,1,18,service_id; name; name_en; name_mn; service_type; service_category; brand; cuisine; opening_hours; phone; iata; lat; lon; source; source_id; province_id; soum_id; distance_from_ub_km
+data/interim/roads.csv,242,8,road_id; ref; name; highway_class; surface; length_km; source; source_id
+data/interim/road_connections.csv,231,6,from_settlement_id; from_name; to_settlement_id; to_name; road_distance_km; basis
+data/interim/activities.csv,18,3,activity_id; name_en; category
+data/interim/entity_activity.csv,161,3,entity_id; activity_id; basis
+data/interim/near_to.csv,65,4,from_id; to_id; to_type; distance_km

@@ -1,0 +1,198 @@
+{
+ "files": 38,
+ "triples_by_file": 141224,
+ "triples_merged": 127205,
+ "karma_errors": 0,
+ "per_etype": [
+  {
+   "etype": "Activity_GID-2094",
+   "triples": 108,
+   "karma_errors": 0
+  },
+  {
+   "etype": "ActivityOffer_KGE25-4-0002",
+   "triples": 117,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Aimag_GID-46567",
+   "triples": 210,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Airport_GID-14365",
+   "triples": 415,
+   "karma_errors": 0
+  },
+  {
+   "etype": "BusStation_GID-15745",
+   "triples": 652,
+   "karma_errors": 0
+  },
+  {
+   "etype": "CapitalCity_GID-45942",
+   "triples": 10,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Cave_GID-49272",
+   "triples": 92,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Desert_GID-45875",
+   "triples": 196,
+   "karma_errors": 0
+  },
+  {
+   "etype": "District_GID-46045",
+   "triples": 90,
+   "karma_errors": 0
+  },
+  {
+   "etype": "FuelStation_GID-18641",
+   "triples": 10617,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Glacier_GID-49535",
+   "triples": 33,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Guesthouse_OSM-tourism-guest_house",
+   "triples": 1910,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Homestay_KGE25-4-0004",
+   "triples": 12,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Hostel_GID-19350",
+   "triples": 663,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Hotel_GID-19355",
+   "triples": 5343,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Lake_GID-49734",
+   "triples": 3413,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Lodge_GID-20193",
+   "triples": 223,
+   "karma_errors": 0
+  },
+  {
+   "etype": "MedicalPoint_GID-20518",
+   "triples": 13361,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Mountain_GID-49901",
+   "triples": 18684,
+   "karma_errors": 0
+  },
+  {
+   "etype": "MountainPass_GID-50034",
+   "triples": 2137,
+   "karma_errors": 0
+  },
+  {
+   "etype": "MountainRange_GID-50124",
+   "triples": 1520,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Plateau_GID-50371",
+   "triples": 95,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Resort_GID-46480",
+   "triples": 501,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Restaurant_GID-22500",
+   "triples": 12761,
+   "karma_errors": 0
+  },
+  {
+   "etype": "River_GID-50163",
+   "triples": 2600,
+   "karma_errors": 0
+  },
+  {
+   "etype": "RouteStop_GID-5446",
+   "triples": 189,
+   "karma_errors": 0
+  },
+  {
+   "etype": "SandDunes_GID-49441",
+   "triples": 323,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Shop_GID-23209",
+   "triples": 37098,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Soum_KGE25-4-0003",
+   "triples": 3300,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Spring_GID-50318",
+   "triples": 876,
+   "karma_errors": 0
+  },
+  {
+   "etype": "TouristAttraction_OSM-tourism-attraction",
+   "triples": 14987,
+   "karma_errors": 0
+  },
+  {
+   "etype": "TouristCamp_GID-15862",
+   "triples": 6447,
+   "karma_errors": 0
+  },
+  {
+   "etype": "TourRoute_GID-32138",
+   "triples": 18,
+   "karma_errors": 0
+  },
+  {
+   "etype": "TransportHub_GID-24490",
+   "triples": 1067,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Valley_GID-50461",
+   "triples": 580,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Volcano_GID-50481",
+   "triples": 114,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Waterfall_GID-50495",
+   "triples": 107,
+   "karma_errors": 0
+  },
+  {
+   "etype": "Wetland_GID-50509",
+   "triples": 355,
+   "karma_errors": 0
+  }
+ ]
+}

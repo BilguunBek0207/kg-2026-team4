@@ -1,0 +1,478 @@
+aligned_file,aligned_column,teleology_property,datatype,source_file,source_column,decision,reason
+Aimag_GID-46567.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,administrative_unit.csv,unit_id,aligned,renamed
+Aimag_GID-46567.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,administrative_unit.csv,name,aligned,"renamed, language tag en"
+Aimag_GID-46567.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,administrative_unit.csv,name_mn,aligned,"renamed, language tag mn"
+Aimag_GID-46567.csv,-,-,-,administrative_unit.csv,level,removed,"absorbed by the EType: the value selects the leaf EType (Aimag, CapitalCity, Soum, District)"
+Aimag_GID-46567.csv,-,-,-,administrative_unit.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Aimag_GID-46567.csv,has_code_GID-34489,has_code_GID-34489,xsd:string,administrative_unit.csv,code,aligned,renamed
+Aimag_GID-46567.csv,has_area_GID-28256,has_area_GID-28256,xsd:float,administrative_unit.csv,area_km2,aligned,renamed
+Aimag_GID-46567.csv,has_isPartOf_GID-22,has_isPartOf_GID-22,IRI of AdministrativeUnit_GID-45808,administrative_unit.csv,part_of_unit_id,aligned,foreign key kept; header = object property
+Aimag_GID-46567.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,administrative_unit.csv,latitude,aligned,renamed
+Aimag_GID-46567.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,administrative_unit.csv,longitude,aligned,renamed
+Aimag_GID-46567.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,administrative_unit.csv,source,aligned,renamed
+Aimag_GID-46567.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,administrative_unit.csv,source_id,aligned,renamed
+CapitalCity_GID-45942.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,administrative_unit.csv,unit_id,aligned,renamed
+CapitalCity_GID-45942.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,administrative_unit.csv,name,aligned,"renamed, language tag en"
+CapitalCity_GID-45942.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,administrative_unit.csv,name_mn,aligned,"renamed, language tag mn"
+CapitalCity_GID-45942.csv,-,-,-,administrative_unit.csv,level,removed,"absorbed by the EType: the value selects the leaf EType (Aimag, CapitalCity, Soum, District)"
+CapitalCity_GID-45942.csv,-,-,-,administrative_unit.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+CapitalCity_GID-45942.csv,has_code_GID-34489,has_code_GID-34489,xsd:string,administrative_unit.csv,code,aligned,renamed
+CapitalCity_GID-45942.csv,has_area_GID-28256,has_area_GID-28256,xsd:float,administrative_unit.csv,area_km2,aligned,renamed
+CapitalCity_GID-45942.csv,has_isPartOf_GID-22,has_isPartOf_GID-22,IRI of AdministrativeUnit_GID-45808,administrative_unit.csv,part_of_unit_id,aligned,foreign key kept; header = object property
+CapitalCity_GID-45942.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,administrative_unit.csv,latitude,aligned,renamed
+CapitalCity_GID-45942.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,administrative_unit.csv,longitude,aligned,renamed
+CapitalCity_GID-45942.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,administrative_unit.csv,source,aligned,renamed
+CapitalCity_GID-45942.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,administrative_unit.csv,source_id,aligned,renamed
+Soum_KGE25-4-0003.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,administrative_unit.csv,unit_id,aligned,renamed
+Soum_KGE25-4-0003.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,administrative_unit.csv,name,aligned,"renamed, language tag en"
+Soum_KGE25-4-0003.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,administrative_unit.csv,name_mn,aligned,"renamed, language tag mn"
+Soum_KGE25-4-0003.csv,-,-,-,administrative_unit.csv,level,removed,"absorbed by the EType: the value selects the leaf EType (Aimag, CapitalCity, Soum, District)"
+Soum_KGE25-4-0003.csv,-,-,-,administrative_unit.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Soum_KGE25-4-0003.csv,has_code_GID-34489,has_code_GID-34489,xsd:string,administrative_unit.csv,code,aligned,renamed
+Soum_KGE25-4-0003.csv,has_area_GID-28256,has_area_GID-28256,xsd:float,administrative_unit.csv,area_km2,aligned,renamed
+Soum_KGE25-4-0003.csv,has_isPartOf_GID-22,has_isPartOf_GID-22,IRI of AdministrativeUnit_GID-45808,administrative_unit.csv,part_of_unit_id,aligned,foreign key kept; header = object property
+Soum_KGE25-4-0003.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,administrative_unit.csv,latitude,aligned,renamed
+Soum_KGE25-4-0003.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,administrative_unit.csv,longitude,aligned,renamed
+Soum_KGE25-4-0003.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,administrative_unit.csv,source,aligned,renamed
+Soum_KGE25-4-0003.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,administrative_unit.csv,source_id,aligned,renamed
+District_GID-46045.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,administrative_unit.csv,unit_id,aligned,renamed
+District_GID-46045.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,administrative_unit.csv,name,aligned,"renamed, language tag en"
+District_GID-46045.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,administrative_unit.csv,name_mn,aligned,"renamed, language tag mn"
+District_GID-46045.csv,-,-,-,administrative_unit.csv,level,removed,"absorbed by the EType: the value selects the leaf EType (Aimag, CapitalCity, Soum, District)"
+District_GID-46045.csv,-,-,-,administrative_unit.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+District_GID-46045.csv,has_code_GID-34489,has_code_GID-34489,xsd:string,administrative_unit.csv,code,aligned,renamed
+District_GID-46045.csv,has_area_GID-28256,has_area_GID-28256,xsd:float,administrative_unit.csv,area_km2,aligned,renamed
+District_GID-46045.csv,has_isPartOf_GID-22,has_isPartOf_GID-22,IRI of AdministrativeUnit_GID-45808,administrative_unit.csv,part_of_unit_id,aligned,foreign key kept; header = object property
+District_GID-46045.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,administrative_unit.csv,latitude,aligned,renamed
+District_GID-46045.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,administrative_unit.csv,longitude,aligned,renamed
+District_GID-46045.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,administrative_unit.csv,source,aligned,renamed
+District_GID-46045.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,administrative_unit.csv,source_id,aligned,renamed
+Lake_GID-49734.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Lake_GID-49734.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Lake_GID-49734.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Lake_GID-49734.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Lake_GID-49734.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Lake_GID-49734.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Lake_GID-49734.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Lake_GID-49734.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Lake_GID-49734.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Lake_GID-49734.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Lake_GID-49734.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Lake_GID-49734.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+River_GID-50163.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+River_GID-50163.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+River_GID-50163.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+River_GID-50163.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+River_GID-50163.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+River_GID-50163.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+River_GID-50163.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+River_GID-50163.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+River_GID-50163.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+River_GID-50163.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+River_GID-50163.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+River_GID-50163.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+MountainRange_GID-50124.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+MountainRange_GID-50124.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+MountainRange_GID-50124.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+MountainRange_GID-50124.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+MountainRange_GID-50124.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+MountainRange_GID-50124.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+MountainRange_GID-50124.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+MountainRange_GID-50124.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+MountainRange_GID-50124.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+MountainRange_GID-50124.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+MountainRange_GID-50124.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+MountainRange_GID-50124.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Desert_GID-45875.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Desert_GID-45875.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Desert_GID-45875.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Desert_GID-45875.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Desert_GID-45875.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Desert_GID-45875.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Desert_GID-45875.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Desert_GID-45875.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Desert_GID-45875.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Desert_GID-45875.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Desert_GID-45875.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Desert_GID-45875.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Plateau_GID-50371.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Plateau_GID-50371.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Plateau_GID-50371.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Plateau_GID-50371.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Plateau_GID-50371.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Plateau_GID-50371.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Plateau_GID-50371.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Plateau_GID-50371.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Plateau_GID-50371.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Plateau_GID-50371.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Plateau_GID-50371.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Plateau_GID-50371.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,tourist_attraction.csv,attraction_id,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,tourist_attraction.csv,name,aligned,"renamed, language tag en"
+TouristAttraction_OSM-tourism-attraction.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,tourist_attraction.csv,name_mn,aligned,"renamed, language tag mn"
+TouristAttraction_OSM-tourism-attraction.csv,has_type_GID-31834,has_type_GID-31834,xsd:string,tourist_attraction.csv,attraction_type,aligned,value -> concept reference
+TouristAttraction_OSM-tourism-attraction.csv,-,-,-,tourist_attraction.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+TouristAttraction_OSM-tourism-attraction.csv,has_description_GID-3,has_description_GID-3,xsd:string,tourist_attraction.csv,description,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,tourist_attraction.csv,latitude,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,tourist_attraction.csv,longitude,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_entranceFee_GID-70681,has_entranceFee_GID-70681,xsd:float,tourist_attraction.csv,entrance_fee,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,tourist_attraction.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+TouristAttraction_OSM-tourism-attraction.csv,has_isSituatedAt_GID-113820,has_isSituatedAt_GID-113820,IRI of GeographicFeature_GID-49530,tourist_attraction.csv,situated_at_feature_id,aligned,foreign key kept; header = object property
+TouristAttraction_OSM-tourism-attraction.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,tourist_attraction.csv,elevation_m,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_coordinateQuality_GID-26585,has_coordinateQuality_GID-26585,xsd:string,tourist_attraction.csv,coordinate_quality,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,tourist_attraction.csv,wikidata_qid,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,tourist_attraction.csv,source,aligned,renamed
+TouristAttraction_OSM-tourism-attraction.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,tourist_attraction.csv,source_id,aligned,renamed
+TouristCamp_GID-15862.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,accommodation.csv,accommodation_id,aligned,renamed
+TouristCamp_GID-15862.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,accommodation.csv,name,aligned,"renamed, language tag en"
+TouristCamp_GID-15862.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,accommodation.csv,name_mn,aligned,"renamed, language tag mn"
+TouristCamp_GID-15862.csv,-,-,-,accommodation.csv,accommodation_type,removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)"
+TouristCamp_GID-15862.csv,-,-,-,accommodation.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+TouristCamp_GID-15862.csv,has_capacity_GID-73259,has_capacity_GID-73259,xsd:int,accommodation.csv,capacity,aligned,renamed
+TouristCamp_GID-15862.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,accommodation.csv,latitude,aligned,renamed
+TouristCamp_GID-15862.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,accommodation.csv,longitude,aligned,renamed
+TouristCamp_GID-15862.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,accommodation.csv,phone,aligned,renamed
+TouristCamp_GID-15862.csv,has_openSeason_GID-81181,has_openSeason_GID-81181,xsd:string,accommodation.csv,open_season,aligned,renamed
+TouristCamp_GID-15862.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,accommodation.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+TouristCamp_GID-15862.csv,has_listedNear_GID-84218,has_listedNear_GID-84218,IRI of TouristAttraction_OSM-tourism-attraction,accommodation.csv,listed_near_attraction_id,aligned,foreign key kept; header = object property
+TouristCamp_GID-15862.csv,has_verified_GID-31761,has_verified_GID-31761,xsd:boolean,accommodation.csv,verified,aligned,renamed
+TouristCamp_GID-15862.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,accommodation.csv,source,aligned,renamed
+TouristCamp_GID-15862.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,accommodation.csv,source_id,aligned,renamed
+TouristCamp_GID-15862.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,accommodation.csv,wikidata_qid,aligned,renamed
+Resort_GID-46480.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,accommodation.csv,accommodation_id,aligned,renamed
+Resort_GID-46480.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,accommodation.csv,name,aligned,"renamed, language tag en"
+Resort_GID-46480.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,accommodation.csv,name_mn,aligned,"renamed, language tag mn"
+Resort_GID-46480.csv,-,-,-,accommodation.csv,accommodation_type,removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)"
+Resort_GID-46480.csv,-,-,-,accommodation.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Resort_GID-46480.csv,has_capacity_GID-73259,has_capacity_GID-73259,xsd:int,accommodation.csv,capacity,aligned,renamed
+Resort_GID-46480.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,accommodation.csv,latitude,aligned,renamed
+Resort_GID-46480.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,accommodation.csv,longitude,aligned,renamed
+Resort_GID-46480.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,accommodation.csv,phone,aligned,renamed
+Resort_GID-46480.csv,has_openSeason_GID-81181,has_openSeason_GID-81181,xsd:string,accommodation.csv,open_season,aligned,renamed
+Resort_GID-46480.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,accommodation.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Resort_GID-46480.csv,has_listedNear_GID-84218,has_listedNear_GID-84218,IRI of TouristAttraction_OSM-tourism-attraction,accommodation.csv,listed_near_attraction_id,aligned,foreign key kept; header = object property
+Resort_GID-46480.csv,has_verified_GID-31761,has_verified_GID-31761,xsd:boolean,accommodation.csv,verified,aligned,renamed
+Resort_GID-46480.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,accommodation.csv,source,aligned,renamed
+Resort_GID-46480.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,accommodation.csv,source_id,aligned,renamed
+Resort_GID-46480.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,accommodation.csv,wikidata_qid,aligned,renamed
+Lodge_GID-20193.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,accommodation.csv,accommodation_id,aligned,renamed
+Lodge_GID-20193.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,accommodation.csv,name,aligned,"renamed, language tag en"
+Lodge_GID-20193.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,accommodation.csv,name_mn,aligned,"renamed, language tag mn"
+Lodge_GID-20193.csv,-,-,-,accommodation.csv,accommodation_type,removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)"
+Lodge_GID-20193.csv,-,-,-,accommodation.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Lodge_GID-20193.csv,has_capacity_GID-73259,has_capacity_GID-73259,xsd:int,accommodation.csv,capacity,aligned,renamed
+Lodge_GID-20193.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,accommodation.csv,latitude,aligned,renamed
+Lodge_GID-20193.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,accommodation.csv,longitude,aligned,renamed
+Lodge_GID-20193.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,accommodation.csv,phone,aligned,renamed
+Lodge_GID-20193.csv,has_openSeason_GID-81181,has_openSeason_GID-81181,xsd:string,accommodation.csv,open_season,aligned,renamed
+Lodge_GID-20193.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,accommodation.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Lodge_GID-20193.csv,has_listedNear_GID-84218,has_listedNear_GID-84218,IRI of TouristAttraction_OSM-tourism-attraction,accommodation.csv,listed_near_attraction_id,aligned,foreign key kept; header = object property
+Lodge_GID-20193.csv,has_verified_GID-31761,has_verified_GID-31761,xsd:boolean,accommodation.csv,verified,aligned,renamed
+Lodge_GID-20193.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,accommodation.csv,source,aligned,renamed
+Lodge_GID-20193.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,accommodation.csv,source_id,aligned,renamed
+Lodge_GID-20193.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,accommodation.csv,wikidata_qid,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,accommodation.csv,accommodation_id,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,accommodation.csv,name,aligned,"renamed, language tag en"
+Homestay_KGE25-4-0004.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,accommodation.csv,name_mn,aligned,"renamed, language tag mn"
+Homestay_KGE25-4-0004.csv,-,-,-,accommodation.csv,accommodation_type,removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)"
+Homestay_KGE25-4-0004.csv,-,-,-,accommodation.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Homestay_KGE25-4-0004.csv,has_capacity_GID-73259,has_capacity_GID-73259,xsd:int,accommodation.csv,capacity,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,accommodation.csv,latitude,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,accommodation.csv,longitude,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,accommodation.csv,phone,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_openSeason_GID-81181,has_openSeason_GID-81181,xsd:string,accommodation.csv,open_season,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,accommodation.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Homestay_KGE25-4-0004.csv,has_listedNear_GID-84218,has_listedNear_GID-84218,IRI of TouristAttraction_OSM-tourism-attraction,accommodation.csv,listed_near_attraction_id,aligned,foreign key kept; header = object property
+Homestay_KGE25-4-0004.csv,has_verified_GID-31761,has_verified_GID-31761,xsd:boolean,accommodation.csv,verified,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,accommodation.csv,source,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,accommodation.csv,source_id,aligned,renamed
+Homestay_KGE25-4-0004.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,accommodation.csv,wikidata_qid,aligned,renamed
+Hotel_GID-19355.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,accommodation.csv,accommodation_id,aligned,renamed
+Hotel_GID-19355.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,accommodation.csv,name,aligned,"renamed, language tag en"
+Hotel_GID-19355.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,accommodation.csv,name_mn,aligned,"renamed, language tag mn"
+Hotel_GID-19355.csv,-,-,-,accommodation.csv,accommodation_type,removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)"
+Hotel_GID-19355.csv,-,-,-,accommodation.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Hotel_GID-19355.csv,has_capacity_GID-73259,has_capacity_GID-73259,xsd:int,accommodation.csv,capacity,aligned,renamed
+Hotel_GID-19355.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,accommodation.csv,latitude,aligned,renamed
+Hotel_GID-19355.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,accommodation.csv,longitude,aligned,renamed
+Hotel_GID-19355.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,accommodation.csv,phone,aligned,renamed
+Hotel_GID-19355.csv,has_openSeason_GID-81181,has_openSeason_GID-81181,xsd:string,accommodation.csv,open_season,aligned,renamed
+Hotel_GID-19355.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,accommodation.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Hotel_GID-19355.csv,has_listedNear_GID-84218,has_listedNear_GID-84218,IRI of TouristAttraction_OSM-tourism-attraction,accommodation.csv,listed_near_attraction_id,aligned,foreign key kept; header = object property
+Hotel_GID-19355.csv,has_verified_GID-31761,has_verified_GID-31761,xsd:boolean,accommodation.csv,verified,aligned,renamed
+Hotel_GID-19355.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,accommodation.csv,source,aligned,renamed
+Hotel_GID-19355.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,accommodation.csv,source_id,aligned,renamed
+Hotel_GID-19355.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,accommodation.csv,wikidata_qid,aligned,renamed
+Restaurant_GID-22500.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,service_point.csv,service_id,aligned,renamed
+Restaurant_GID-22500.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,service_point.csv,name,aligned,"renamed, language tag en"
+Restaurant_GID-22500.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,service_point.csv,name_mn,aligned,"renamed, language tag mn"
+Restaurant_GID-22500.csv,-,-,-,service_point.csv,service_type,removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)"
+Restaurant_GID-22500.csv,-,-,-,service_point.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Restaurant_GID-22500.csv,has_openingHours_OSM-opening_hours,has_openingHours_OSM-opening_hours,xsd:string,service_point.csv,opening_hours,aligned,renamed
+Restaurant_GID-22500.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,service_point.csv,latitude,aligned,renamed
+Restaurant_GID-22500.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,service_point.csv,longitude,aligned,renamed
+Restaurant_GID-22500.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,service_point.csv,phone,aligned,renamed
+Restaurant_GID-22500.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,service_point.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Restaurant_GID-22500.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,service_point.csv,source,aligned,renamed
+Restaurant_GID-22500.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,service_point.csv,source_id,aligned,renamed
+Restaurant_GID-22500.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,service_point.csv,wikidata_qid,aligned,renamed
+FuelStation_GID-18641.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,service_point.csv,service_id,aligned,renamed
+FuelStation_GID-18641.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,service_point.csv,name,aligned,"renamed, language tag en"
+FuelStation_GID-18641.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,service_point.csv,name_mn,aligned,"renamed, language tag mn"
+FuelStation_GID-18641.csv,-,-,-,service_point.csv,service_type,removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)"
+FuelStation_GID-18641.csv,-,-,-,service_point.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+FuelStation_GID-18641.csv,has_openingHours_OSM-opening_hours,has_openingHours_OSM-opening_hours,xsd:string,service_point.csv,opening_hours,aligned,renamed
+FuelStation_GID-18641.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,service_point.csv,latitude,aligned,renamed
+FuelStation_GID-18641.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,service_point.csv,longitude,aligned,renamed
+FuelStation_GID-18641.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,service_point.csv,phone,aligned,renamed
+FuelStation_GID-18641.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,service_point.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+FuelStation_GID-18641.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,service_point.csv,source,aligned,renamed
+FuelStation_GID-18641.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,service_point.csv,source_id,aligned,renamed
+FuelStation_GID-18641.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,service_point.csv,wikidata_qid,aligned,renamed
+Activity_GID-2094.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,activity.csv,activity_id,aligned,renamed
+Activity_GID-2094.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,activity.csv,name,aligned,"renamed, language tag en"
+Activity_GID-2094.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,activity.csv,name_mn,aligned,"renamed, language tag mn"
+Activity_GID-2094.csv,-,-,-,activity.csv,activity_concept_id,removed,Phase 3 helper column; the concept is now the value of has_type
+Activity_GID-2094.csv,has_category_GID-31828,has_category_GID-31828,xsd:string,activity.csv,activity_category,aligned,value -> concept reference
+Activity_GID-2094.csv,has_type_GID-31834,has_type_GID-31834,xsd:string,activity.csv,name,aligned,activity concept of the name (Phase 3 value mapping)
+ActivityOffer_KGE25-4-0002.csv,has_offeredBy_GID-111872,has_offeredBy_GID-111872,IRI of Accommodation_GID-14254,activity_offer.csv,accommodation_id,aligned,foreign key kept; header = object property
+ActivityOffer_KGE25-4-0002.csv,has_ofActivity_GID-111716,has_ofActivity_GID-111716,IRI of Activity_GID-2094,activity_offer.csv,activity_id,aligned,foreign key kept; header = object property
+ActivityOffer_KGE25-4-0002.csv,has_season_GID-81164,has_season_GID-81164,xsd:string,activity_offer.csv,season,aligned,value -> concept reference
+ActivityOffer_KGE25-4-0002.csv,has_price_GID-70571,has_price_GID-70571,xsd:float,activity_offer.csv,price,aligned,renamed
+ActivityOffer_KGE25-4-0002.csv,has_currency_GID-71038,has_currency_GID-71038,xsd:string,activity_offer.csv,currency,aligned,value -> concept reference
+ActivityOffer_KGE25-4-0002.csv,has_durationInHours_GID-80582,has_durationInHours_GID-80582,xsd:float,activity_offer.csv,duration_hours,aligned,renamed
+ActivityOffer_KGE25-4-0002.csv,has_takesPlaceAt_GID-102027,has_takesPlaceAt_GID-102027,IRI of GeographicFeature_GID-49530,activity_offer.csv,feature_id,aligned,foreign key kept; header = object property
+ActivityOffer_KGE25-4-0002.csv,has_note_GID-36247,has_note_GID-36247,xsd:string,activity_offer.csv,price_note,aligned,renamed
+ActivityOffer_KGE25-4-0002.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,activity_offer.csv,source,aligned,renamed
+ActivityOffer_KGE25-4-0002.csv,has_date_GID-80737,has_date_GID-80737,xsd:dateTime,activity_offer.csv,collection_date,aligned,renamed
+ActivityOffer_KGE25-4-0002.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,activity_offer.csv,(primary key columns),generated,weak entity: identifier composed from its ER primary key
+TourRoute_GID-32138.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,tour_route.csv,route_id,aligned,renamed
+TourRoute_GID-32138.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,tour_route.csv,name,aligned,"renamed, language tag en"
+TourRoute_GID-32138.csv,has_durationInDays_GID-80582,has_durationInDays_GID-80582,xsd:int,tour_route.csv,duration_days,aligned,renamed
+TourRoute_GID-32138.csv,has_startsAt_GID-113211,has_startsAt_GID-113211,IRI of AdministrativeUnit_GID-45808,tour_route.csv,start_unit_id,aligned,foreign key kept; header = object property
+TourRoute_GID-32138.csv,has_operator_GID-55783,has_operator_GID-55783,xsd:string,tour_route.csv,operator,aligned,renamed
+TourRoute_GID-32138.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,tour_route.csv,source,aligned,renamed
+TourRoute_GID-32138.csv,has_date_GID-80737,has_date_GID-80737,xsd:dateTime,tour_route.csv,collection_date,aligned,renamed
+RouteStop_GID-5446.csv,has_isStopOf_GID-113329,has_isStopOf_GID-113329,IRI of TourRoute_GID-32138,route_stop.csv,route_id,aligned,foreign key kept; header = object property
+RouteStop_GID-5446.csv,has_stopOrder_GID-45645,has_stopOrder_GID-45645,xsd:int,route_stop.csv,stop_order,aligned,renamed
+RouteStop_GID-5446.csv,has_day_GID-80716,has_day_GID-80716,xsd:int,route_stop.csv,day_number,aligned,renamed
+RouteStop_GID-5446.csv,has_visits_GID-109455,has_visits_GID-109455,IRI of TouristAttraction_OSM-tourism-attraction,route_stop.csv,attraction_id,aligned,foreign key kept; header = object property
+RouteStop_GID-5446.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,route_stop.csv,source,aligned,renamed
+RouteStop_GID-5446.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,route_stop.csv,(primary key columns),generated,weak entity: identifier composed from its ER primary key
+Mountain_GID-49901.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Mountain_GID-49901.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Mountain_GID-49901.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Mountain_GID-49901.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Mountain_GID-49901.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Mountain_GID-49901.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Mountain_GID-49901.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Mountain_GID-49901.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Mountain_GID-49901.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Mountain_GID-49901.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Mountain_GID-49901.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Mountain_GID-49901.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Volcano_GID-50481.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Volcano_GID-50481.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Volcano_GID-50481.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Volcano_GID-50481.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Volcano_GID-50481.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Volcano_GID-50481.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Volcano_GID-50481.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Volcano_GID-50481.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Volcano_GID-50481.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Volcano_GID-50481.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Volcano_GID-50481.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Volcano_GID-50481.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+MountainPass_GID-50034.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+MountainPass_GID-50034.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+MountainPass_GID-50034.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+MountainPass_GID-50034.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+MountainPass_GID-50034.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+MountainPass_GID-50034.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+MountainPass_GID-50034.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+MountainPass_GID-50034.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+MountainPass_GID-50034.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+MountainPass_GID-50034.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+MountainPass_GID-50034.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+MountainPass_GID-50034.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Cave_GID-49272.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Cave_GID-49272.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Cave_GID-49272.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Cave_GID-49272.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Cave_GID-49272.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Cave_GID-49272.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Cave_GID-49272.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Cave_GID-49272.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Cave_GID-49272.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Cave_GID-49272.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Cave_GID-49272.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Cave_GID-49272.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Glacier_GID-49535.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Glacier_GID-49535.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Glacier_GID-49535.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Glacier_GID-49535.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Glacier_GID-49535.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Glacier_GID-49535.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Glacier_GID-49535.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Glacier_GID-49535.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Glacier_GID-49535.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Glacier_GID-49535.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Glacier_GID-49535.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Glacier_GID-49535.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+SandDunes_GID-49441.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+SandDunes_GID-49441.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+SandDunes_GID-49441.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+SandDunes_GID-49441.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+SandDunes_GID-49441.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+SandDunes_GID-49441.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+SandDunes_GID-49441.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+SandDunes_GID-49441.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+SandDunes_GID-49441.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+SandDunes_GID-49441.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+SandDunes_GID-49441.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+SandDunes_GID-49441.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Valley_GID-50461.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Valley_GID-50461.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Valley_GID-50461.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Valley_GID-50461.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Valley_GID-50461.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Valley_GID-50461.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Valley_GID-50461.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Valley_GID-50461.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Valley_GID-50461.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Valley_GID-50461.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Valley_GID-50461.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Valley_GID-50461.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Spring_GID-50318.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Spring_GID-50318.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Spring_GID-50318.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Spring_GID-50318.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Spring_GID-50318.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Spring_GID-50318.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Spring_GID-50318.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Spring_GID-50318.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Spring_GID-50318.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Spring_GID-50318.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Spring_GID-50318.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Spring_GID-50318.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Waterfall_GID-50495.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Waterfall_GID-50495.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Waterfall_GID-50495.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Waterfall_GID-50495.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Waterfall_GID-50495.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Waterfall_GID-50495.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Waterfall_GID-50495.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Waterfall_GID-50495.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Waterfall_GID-50495.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Waterfall_GID-50495.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Waterfall_GID-50495.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Waterfall_GID-50495.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Wetland_GID-50509.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,geographic_feature.csv,feature_id,aligned,renamed
+Wetland_GID-50509.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,geographic_feature.csv,name,aligned,"renamed, language tag en"
+Wetland_GID-50509.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,geographic_feature.csv,name_mn,aligned,"renamed, language tag mn"
+Wetland_GID-50509.csv,-,-,-,geographic_feature.csv,feature_type,removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)"
+Wetland_GID-50509.csv,-,-,-,geographic_feature.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Wetland_GID-50509.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,geographic_feature.csv,latitude,aligned,renamed
+Wetland_GID-50509.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,geographic_feature.csv,longitude,aligned,renamed
+Wetland_GID-50509.csv,has_elevation_GID-28270,has_elevation_GID-28270,xsd:float,geographic_feature.csv,elevation_m,aligned,renamed
+Wetland_GID-50509.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,geographic_feature.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Wetland_GID-50509.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,geographic_feature.csv,wikidata_qid,aligned,renamed
+Wetland_GID-50509.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,geographic_feature.csv,source,aligned,renamed
+Wetland_GID-50509.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,geographic_feature.csv,source_id,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,accommodation.csv,accommodation_id,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,accommodation.csv,name,aligned,"renamed, language tag en"
+Guesthouse_OSM-tourism-guest_house.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,accommodation.csv,name_mn,aligned,"renamed, language tag mn"
+Guesthouse_OSM-tourism-guest_house.csv,-,-,-,accommodation.csv,accommodation_type,removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)"
+Guesthouse_OSM-tourism-guest_house.csv,-,-,-,accommodation.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Guesthouse_OSM-tourism-guest_house.csv,has_capacity_GID-73259,has_capacity_GID-73259,xsd:int,accommodation.csv,capacity,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,accommodation.csv,latitude,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,accommodation.csv,longitude,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,accommodation.csv,phone,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_openSeason_GID-81181,has_openSeason_GID-81181,xsd:string,accommodation.csv,open_season,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,accommodation.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Guesthouse_OSM-tourism-guest_house.csv,has_listedNear_GID-84218,has_listedNear_GID-84218,IRI of TouristAttraction_OSM-tourism-attraction,accommodation.csv,listed_near_attraction_id,aligned,foreign key kept; header = object property
+Guesthouse_OSM-tourism-guest_house.csv,has_verified_GID-31761,has_verified_GID-31761,xsd:boolean,accommodation.csv,verified,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,accommodation.csv,source,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,accommodation.csv,source_id,aligned,renamed
+Guesthouse_OSM-tourism-guest_house.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,accommodation.csv,wikidata_qid,aligned,renamed
+Hostel_GID-19350.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,accommodation.csv,accommodation_id,aligned,renamed
+Hostel_GID-19350.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,accommodation.csv,name,aligned,"renamed, language tag en"
+Hostel_GID-19350.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,accommodation.csv,name_mn,aligned,"renamed, language tag mn"
+Hostel_GID-19350.csv,-,-,-,accommodation.csv,accommodation_type,removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)"
+Hostel_GID-19350.csv,-,-,-,accommodation.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Hostel_GID-19350.csv,has_capacity_GID-73259,has_capacity_GID-73259,xsd:int,accommodation.csv,capacity,aligned,renamed
+Hostel_GID-19350.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,accommodation.csv,latitude,aligned,renamed
+Hostel_GID-19350.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,accommodation.csv,longitude,aligned,renamed
+Hostel_GID-19350.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,accommodation.csv,phone,aligned,renamed
+Hostel_GID-19350.csv,has_openSeason_GID-81181,has_openSeason_GID-81181,xsd:string,accommodation.csv,open_season,aligned,renamed
+Hostel_GID-19350.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,accommodation.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Hostel_GID-19350.csv,has_listedNear_GID-84218,has_listedNear_GID-84218,IRI of TouristAttraction_OSM-tourism-attraction,accommodation.csv,listed_near_attraction_id,aligned,foreign key kept; header = object property
+Hostel_GID-19350.csv,has_verified_GID-31761,has_verified_GID-31761,xsd:boolean,accommodation.csv,verified,aligned,renamed
+Hostel_GID-19350.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,accommodation.csv,source,aligned,renamed
+Hostel_GID-19350.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,accommodation.csv,source_id,aligned,renamed
+Hostel_GID-19350.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,accommodation.csv,wikidata_qid,aligned,renamed
+MedicalPoint_GID-20518.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,service_point.csv,service_id,aligned,renamed
+MedicalPoint_GID-20518.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,service_point.csv,name,aligned,"renamed, language tag en"
+MedicalPoint_GID-20518.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,service_point.csv,name_mn,aligned,"renamed, language tag mn"
+MedicalPoint_GID-20518.csv,-,-,-,service_point.csv,service_type,removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)"
+MedicalPoint_GID-20518.csv,-,-,-,service_point.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+MedicalPoint_GID-20518.csv,has_openingHours_OSM-opening_hours,has_openingHours_OSM-opening_hours,xsd:string,service_point.csv,opening_hours,aligned,renamed
+MedicalPoint_GID-20518.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,service_point.csv,latitude,aligned,renamed
+MedicalPoint_GID-20518.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,service_point.csv,longitude,aligned,renamed
+MedicalPoint_GID-20518.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,service_point.csv,phone,aligned,renamed
+MedicalPoint_GID-20518.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,service_point.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+MedicalPoint_GID-20518.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,service_point.csv,source,aligned,renamed
+MedicalPoint_GID-20518.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,service_point.csv,source_id,aligned,renamed
+MedicalPoint_GID-20518.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,service_point.csv,wikidata_qid,aligned,renamed
+Shop_GID-23209.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,service_point.csv,service_id,aligned,renamed
+Shop_GID-23209.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,service_point.csv,name,aligned,"renamed, language tag en"
+Shop_GID-23209.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,service_point.csv,name_mn,aligned,"renamed, language tag mn"
+Shop_GID-23209.csv,-,-,-,service_point.csv,service_type,removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)"
+Shop_GID-23209.csv,-,-,-,service_point.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Shop_GID-23209.csv,has_openingHours_OSM-opening_hours,has_openingHours_OSM-opening_hours,xsd:string,service_point.csv,opening_hours,aligned,renamed
+Shop_GID-23209.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,service_point.csv,latitude,aligned,renamed
+Shop_GID-23209.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,service_point.csv,longitude,aligned,renamed
+Shop_GID-23209.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,service_point.csv,phone,aligned,renamed
+Shop_GID-23209.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,service_point.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Shop_GID-23209.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,service_point.csv,source,aligned,renamed
+Shop_GID-23209.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,service_point.csv,source_id,aligned,renamed
+Shop_GID-23209.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,service_point.csv,wikidata_qid,aligned,renamed
+TransportHub_GID-24490.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,service_point.csv,service_id,aligned,renamed
+TransportHub_GID-24490.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,service_point.csv,name,aligned,"renamed, language tag en"
+TransportHub_GID-24490.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,service_point.csv,name_mn,aligned,"renamed, language tag mn"
+TransportHub_GID-24490.csv,-,-,-,service_point.csv,service_type,removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)"
+TransportHub_GID-24490.csv,-,-,-,service_point.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+TransportHub_GID-24490.csv,has_openingHours_OSM-opening_hours,has_openingHours_OSM-opening_hours,xsd:string,service_point.csv,opening_hours,aligned,renamed
+TransportHub_GID-24490.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,service_point.csv,latitude,aligned,renamed
+TransportHub_GID-24490.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,service_point.csv,longitude,aligned,renamed
+TransportHub_GID-24490.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,service_point.csv,phone,aligned,renamed
+TransportHub_GID-24490.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,service_point.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+TransportHub_GID-24490.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,service_point.csv,source,aligned,renamed
+TransportHub_GID-24490.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,service_point.csv,source_id,aligned,renamed
+TransportHub_GID-24490.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,service_point.csv,wikidata_qid,aligned,renamed
+Airport_GID-14365.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,service_point.csv,service_id,aligned,renamed
+Airport_GID-14365.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,service_point.csv,name,aligned,"renamed, language tag en"
+Airport_GID-14365.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,service_point.csv,name_mn,aligned,"renamed, language tag mn"
+Airport_GID-14365.csv,-,-,-,service_point.csv,service_type,removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)"
+Airport_GID-14365.csv,-,-,-,service_point.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+Airport_GID-14365.csv,has_openingHours_OSM-opening_hours,has_openingHours_OSM-opening_hours,xsd:string,service_point.csv,opening_hours,aligned,renamed
+Airport_GID-14365.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,service_point.csv,latitude,aligned,renamed
+Airport_GID-14365.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,service_point.csv,longitude,aligned,renamed
+Airport_GID-14365.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,service_point.csv,phone,aligned,renamed
+Airport_GID-14365.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,service_point.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+Airport_GID-14365.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,service_point.csv,source,aligned,renamed
+Airport_GID-14365.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,service_point.csv,source_id,aligned,renamed
+Airport_GID-14365.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,service_point.csv,wikidata_qid,aligned,renamed
+BusStation_GID-15745.csv,has_identifier_GID-39085,has_identifier_GID-39085,xsd:string,service_point.csv,service_id,aligned,renamed
+BusStation_GID-15745.csv,has_name_GID-2@en,has_name_GID-2,xsd:string,service_point.csv,name,aligned,"renamed, language tag en"
+BusStation_GID-15745.csv,has_name_GID-2@mn,has_name_GID-2,xsd:string,service_point.csv,name_mn,aligned,"renamed, language tag mn"
+BusStation_GID-15745.csv,-,-,-,service_point.csv,service_type,removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)"
+BusStation_GID-15745.csv,-,-,-,service_point.csv,type_concept_id,removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID)
+BusStation_GID-15745.csv,has_openingHours_OSM-opening_hours,has_openingHours_OSM-opening_hours,xsd:string,service_point.csv,opening_hours,aligned,renamed
+BusStation_GID-15745.csv,has_latitude_GID-46263,has_latitude_GID-46263,xsd:float,service_point.csv,latitude,aligned,renamed
+BusStation_GID-15745.csv,has_longitude_GID-46270,has_longitude_GID-46270,xsd:float,service_point.csv,longitude,aligned,renamed
+BusStation_GID-15745.csv,has_phone_GID-34494,has_phone_GID-34494,xsd:string,service_point.csv,phone,aligned,renamed
+BusStation_GID-15745.csv,has_isLocatedIn_GID-113597,has_isLocatedIn_GID-113597,IRI of AdministrativeUnit_GID-45808,service_point.csv,located_in_unit_id,aligned,foreign key kept; header = object property
+BusStation_GID-15745.csv,has_source_GID-35781,has_source_GID-35781,xsd:string,service_point.csv,source,aligned,renamed
+BusStation_GID-15745.csv,has_sourceIdentifier_GID-39085,has_sourceIdentifier_GID-39085,xsd:string,service_point.csv,source_id,aligned,renamed
+BusStation_GID-15745.csv,has_wikidataIdentifier_GID-39085,has_wikidataIdentifier_GID-39085,xsd:string,service_point.csv,wikidata_qid,aligned,renamed

@@ -1,0 +1,1000 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix etg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9mtnu15x1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "Wetland_GID-50509.csv" ;
+	km-dev:modelPublicationTime "1797139462181"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_latitude_GID-46263\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_elevation_GID-28270\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_latitude_GID-46263\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_elevation_GID-28270\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}]]" ;
+	km-dev:hasModelLabel "Wetland_GID-50509" ;
+	km-dev:hasBaseURI "https://w3id.org/kge-mn/tourism/resource/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"Wetland_GID-50509\",
+                    \"hasBaseURI\": true,
+                    \"prefix\": \"tr\",
+                    \"baseURI\": \"https://w3id.org/kge-mn/tourism/resource/\",
+                    \"hasPrefix\": true,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@en\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"en\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@mn\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"mn\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_latitude_GID-46263\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_longitude_GID-46270\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_elevation_GID-28270\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_elevation_GID-28270\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_elevation_GID-28270\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_elevation_GID-28270\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_isLocatedIn_GID-113597_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:Entity_GID_11\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_wikidataIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_source_GID-35781\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_source_GID-35781\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_sourceIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:Wetland_GID-505091\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"isProvenance\": false,
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-505091\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#Wetland_GID-50509\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d a rr:TriplesMap .
+
+_:node1k9mtnu15x1 km-dev:hasTriplesMap km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x2 rr:tableName "Wetland_GID-50509.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasLogicalTable _:node1k9mtnu15x2 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:logicalTable _:node1k9mtnu15x2 ;
+	rr:subjectMap _:node1k9mtnu15x3 .
+
+_:node1k9mtnu15x1 km-dev:hasSubjectMap _:node1k9mtnu15x3 .
+
+_:node1k9mtnu15x3 km-dev:isPartOfMapping _:node1k9mtnu15x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Wetland_GID-505091" ;
+	rr:class etg:Wetland_GID-50509 ;
+	rr:template "{uri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_905a0eb0-5113-4ca4-8578-1ababc396d61 rr:predicate etg:has_isLocatedIn_GID-113597 .
+
+km-dev:RefObjectMap_a804cd04-55c1-40a1-b2f4-7723004a8c1a a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_5ca33d15-3c46-499b-ada7-c9aa73f8baf4 ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap km-dev:RefObjectMap_a804cd04-55c1-40a1-b2f4-7723004a8c1a .
+
+km-dev:PredicateObjectMap_905a0eb0-5113-4ca4-8578-1ababc396d61 rr:objectMap km-dev:RefObjectMap_a804cd04-55c1-40a1-b2f4-7723004a8c1a .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_905a0eb0-5113-4ca4-8578-1ababc396d61 .
+
+km-dev:PredicateObjectMap_905a0eb0-5113-4ca4-8578-1ababc396d61 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_905a0eb0-5113-4ca4-8578-1ababc396d61 .
+
+km-dev:PredicateObjectMap_69827ad0-48ea-4d4e-8313-62d22317f99e rr:predicate etg:has_longitude_GID-46270 .
+
+_:node1k9mtnu15x4 rr:column "has_longitude_GID-46270" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap _:node1k9mtnu15x4 .
+
+km-dev:PredicateObjectMap_69827ad0-48ea-4d4e-8313-62d22317f99e rr:objectMap _:node1k9mtnu15x4 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_69827ad0-48ea-4d4e-8313-62d22317f99e .
+
+km-dev:PredicateObjectMap_69827ad0-48ea-4d4e-8313-62d22317f99e a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_69827ad0-48ea-4d4e-8313-62d22317f99e .
+
+km-dev:PredicateObjectMap_46aa5bf6-51f7-40d8-9ae1-3ebd4063719a rr:predicate etg:has_latitude_GID-46263 .
+
+_:node1k9mtnu15x5 rr:column "has_latitude_GID-46263" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap _:node1k9mtnu15x5 .
+
+km-dev:PredicateObjectMap_46aa5bf6-51f7-40d8-9ae1-3ebd4063719a rr:objectMap _:node1k9mtnu15x5 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_46aa5bf6-51f7-40d8-9ae1-3ebd4063719a .
+
+km-dev:PredicateObjectMap_46aa5bf6-51f7-40d8-9ae1-3ebd4063719a a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_46aa5bf6-51f7-40d8-9ae1-3ebd4063719a .
+
+km-dev:PredicateObjectMap_4ad2fbc2-36ff-42c5-9a82-17670a35cda4 rr:predicate etg:has_elevation_GID-28270 .
+
+_:node1k9mtnu15x6 rr:column "has_elevation_GID-28270" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap _:node1k9mtnu15x6 .
+
+km-dev:PredicateObjectMap_4ad2fbc2-36ff-42c5-9a82-17670a35cda4 rr:objectMap _:node1k9mtnu15x6 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_4ad2fbc2-36ff-42c5-9a82-17670a35cda4 .
+
+km-dev:PredicateObjectMap_4ad2fbc2-36ff-42c5-9a82-17670a35cda4 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_4ad2fbc2-36ff-42c5-9a82-17670a35cda4 .
+
+km-dev:PredicateObjectMap_4f5bdbab-d4a0-4a51-857e-054627f7d3b9 rr:predicate etg:has_identifier_GID-39085 .
+
+_:node1k9mtnu15x7 rr:column "has_identifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap _:node1k9mtnu15x7 .
+
+km-dev:PredicateObjectMap_4f5bdbab-d4a0-4a51-857e-054627f7d3b9 rr:objectMap _:node1k9mtnu15x7 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_4f5bdbab-d4a0-4a51-857e-054627f7d3b9 .
+
+km-dev:PredicateObjectMap_4f5bdbab-d4a0-4a51-857e-054627f7d3b9 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_4f5bdbab-d4a0-4a51-857e-054627f7d3b9 .
+
+km-dev:PredicateObjectMap_0cc99f9f-1c33-4cc4-8552-80b65540a5cb rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtnu15x8 rr:column "has_name_GID-2@mn" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "mn" ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap _:node1k9mtnu15x8 .
+
+km-dev:PredicateObjectMap_0cc99f9f-1c33-4cc4-8552-80b65540a5cb rr:objectMap _:node1k9mtnu15x8 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_0cc99f9f-1c33-4cc4-8552-80b65540a5cb .
+
+km-dev:PredicateObjectMap_0cc99f9f-1c33-4cc4-8552-80b65540a5cb a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_0cc99f9f-1c33-4cc4-8552-80b65540a5cb .
+
+km-dev:PredicateObjectMap_7a7ac91a-6059-4ca9-8c74-f5ccd08b7058 rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtnu15x9 rr:column "has_name_GID-2@en" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "en" ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap _:node1k9mtnu15x9 .
+
+km-dev:PredicateObjectMap_7a7ac91a-6059-4ca9-8c74-f5ccd08b7058 rr:objectMap _:node1k9mtnu15x9 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_7a7ac91a-6059-4ca9-8c74-f5ccd08b7058 .
+
+km-dev:PredicateObjectMap_7a7ac91a-6059-4ca9-8c74-f5ccd08b7058 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_7a7ac91a-6059-4ca9-8c74-f5ccd08b7058 .
+
+km-dev:PredicateObjectMap_d12b3011-5907-4dda-8ebc-5ec4243d278e rr:predicate etg:has_sourceIdentifier_GID-39085 .
+
+_:node1k9mtnu15x10 rr:column "has_sourceIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap _:node1k9mtnu15x10 .
+
+km-dev:PredicateObjectMap_d12b3011-5907-4dda-8ebc-5ec4243d278e rr:objectMap _:node1k9mtnu15x10 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_d12b3011-5907-4dda-8ebc-5ec4243d278e .
+
+km-dev:PredicateObjectMap_d12b3011-5907-4dda-8ebc-5ec4243d278e a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_d12b3011-5907-4dda-8ebc-5ec4243d278e .
+
+km-dev:PredicateObjectMap_a75e46df-b2f4-479b-a8e0-3cc7ea36bc64 rr:predicate etg:has_source_GID-35781 .
+
+_:node1k9mtnu15x11 rr:column "has_source_GID-35781" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap _:node1k9mtnu15x11 .
+
+km-dev:PredicateObjectMap_a75e46df-b2f4-479b-a8e0-3cc7ea36bc64 rr:objectMap _:node1k9mtnu15x11 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_a75e46df-b2f4-479b-a8e0-3cc7ea36bc64 .
+
+km-dev:PredicateObjectMap_a75e46df-b2f4-479b-a8e0-3cc7ea36bc64 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_a75e46df-b2f4-479b-a8e0-3cc7ea36bc64 .
+
+km-dev:PredicateObjectMap_ce0917c8-dbd9-4816-87ff-7815cd6549ac rr:predicate etg:has_wikidataIdentifier_GID-39085 .
+
+_:node1k9mtnu15x12 rr:column "has_wikidataIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasObjectMap _:node1k9mtnu15x12 .
+
+km-dev:PredicateObjectMap_ce0917c8-dbd9-4816-87ff-7815cd6549ac rr:objectMap _:node1k9mtnu15x12 .
+
+km-dev:TriplesMap_fdae8271-e7a8-47f7-aaae-3aa80501df0d rr:predicateObjectMap km-dev:PredicateObjectMap_ce0917c8-dbd9-4816-87ff-7815cd6549ac .
+
+km-dev:PredicateObjectMap_ce0917c8-dbd9-4816-87ff-7815cd6549ac a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_ce0917c8-dbd9-4816-87ff-7815cd6549ac .
+
+km-dev:TriplesMap_5ca33d15-3c46-499b-ada7-c9aa73f8baf4 a rr:TriplesMap .
+
+_:node1k9mtnu15x1 km-dev:hasTriplesMap km-dev:TriplesMap_5ca33d15-3c46-499b-ada7-c9aa73f8baf4 .
+
+km-dev:TriplesMap_5ca33d15-3c46-499b-ada7-c9aa73f8baf4 km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x13 rr:tableName "Wetland_GID-50509.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtnu15x1 .
+
+_:node1k9mtnu15x1 km-dev:hasLogicalTable _:node1k9mtnu15x13 .
+
+km-dev:TriplesMap_5ca33d15-3c46-499b-ada7-c9aa73f8baf4 rr:logicalTable _:node1k9mtnu15x13 ;
+	rr:subjectMap _:node1k9mtnu15x14 .
+
+_:node1k9mtnu15x1 km-dev:hasSubjectMap _:node1k9mtnu15x14 .
+
+_:node1k9mtnu15x14 km-dev:isPartOfMapping _:node1k9mtnu15x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Entity_GID_11" ;
+	rr:class etg:Entity_GID_1 ;
+	rr:template "{has_isLocatedIn_GID-113597_uri}" .

@@ -1,0 +1,19 @@
+uri,has_identifier_GID-39085,has_name_GID-2@en,has_name_GID-2@mn,has_type_GID-31834,has_category_GID-31828
+https://w3id.org/kge-mn/tourism/resource/ACT-01,ACT-01,Hiking,явган аялал,Hiking_GID-1458,Outdoor_KGE25-4-0014
+https://w3id.org/kge-mn/tourism/resource/ACT-02,ACT-02,Horse Riding,морь унах,HorseRiding_GID-2319,Outdoor_KGE25-4-0014
+https://w3id.org/kge-mn/tourism/resource/ACT-03,ACT-03,Camel Riding,тэмээ унах,CamelRiding_KGE25-4-0005,Outdoor_KGE25-4-0014
+https://w3id.org/kge-mn/tourism/resource/ACT-04,ACT-04,Fishing,загас барих,Fishing_GID-2341,Outdoor_KGE25-4-0014
+https://w3id.org/kge-mn/tourism/resource/ACT-05,ACT-05,Boating / Kayaking,завиар аялах,Boating_GID-1613,Water_GID-2263
+https://w3id.org/kge-mn/tourism/resource/ACT-06,ACT-06,Swimming,усанд сэлэх,Swimming_GID-2264,Water_GID-2263
+https://w3id.org/kge-mn/tourism/resource/ACT-07,ACT-07,Rafting,рафтинг,Rafting_KGE25-4-0006,Water_GID-2263
+https://w3id.org/kge-mn/tourism/resource/ACT-08,ACT-08,Mountaineering,ууланд авирах,Mountaineering_GID-1671,Outdoor_KGE25-4-0014
+https://w3id.org/kge-mn/tourism/resource/ACT-09,ACT-09,Wildlife Watching,зэрлэг амьтан ажиглах,WildlifeWatching_KGE25-4-0007,Nature_KGE25-4-0015
+https://w3id.org/kge-mn/tourism/resource/ACT-10,ACT-10,Bird Watching,шувуу ажиглах,BirdWatching_KGE25-4-0008,Nature_KGE25-4-0015
+https://w3id.org/kge-mn/tourism/resource/ACT-11,ACT-11,Hot Spring Bathing,рашаан сувилал,HotSpringBathing_KGE25-4-0009,Wellness_GID-76822
+https://w3id.org/kge-mn/tourism/resource/ACT-12,ACT-12,Sandboarding,элсэн гулгалт,Sandboarding_KGE25-4-0010,Outdoor_KGE25-4-0014
+https://w3id.org/kge-mn/tourism/resource/ACT-13,ACT-13,Cultural / Religious Visit,соёл,CulturalVisit_KGE25-4-0011,Culture_GID-32532
+https://w3id.org/kge-mn/tourism/resource/ACT-14,ACT-14,Museum Visit,музей үзэх,MuseumVisit_KGE25-4-0012,Culture_GID-32532
+https://w3id.org/kge-mn/tourism/resource/ACT-15,ACT-15,Photography / Sightseeing,үзэсгэлэнт газар үзэх,Sightseeing_GID-4529,Leisure_GID-5495
+https://w3id.org/kge-mn/tourism/resource/ACT-16,ACT-16,Camping,майхан аялал,Camping_GID-5440,Outdoor_KGE25-4-0014
+https://w3id.org/kge-mn/tourism/resource/ACT-17,ACT-17,Caving,агуй судлах,Caving_GID-4112,Outdoor_KGE25-4-0014
+https://w3id.org/kge-mn/tourism/resource/ACT-18,ACT-18,Fossil / Archaeology Tour,олдвор,ArchaeologyTour_KGE25-4-0013,Culture_GID-32532

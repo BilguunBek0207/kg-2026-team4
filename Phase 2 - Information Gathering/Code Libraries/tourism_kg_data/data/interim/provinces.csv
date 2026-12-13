@@ -1,0 +1,23 @@
+province_id,name_en,name_mn,source_name,type,lat,lon,area_km2,source,source_id,soum_count
+MN-035,Orkhon,Орхон,Orkhon,Aimag,49.01885,104.27207,734.0,geoBoundaries,14279143B15424694570155,2
+MN-037,Darkhan-Uul,Дархан-Уул,Darkhan-Uul,Aimag,49.50698,106.33599,3784.0,geoBoundaries,14279143B32551742065768,4
+MN-039,Khentii,Хэнтий,Khentii,Aimag,47.72296,110.38441,81529.0,geoBoundaries,14279143B70362797710090,18
+MN-041,Khuvsgul,Хөвсгөл,Hovsgel,Aimag,50.19609,100.26781,102062.0,geoBoundaries,14279143B20985490361275,23
+MN-043,Khovd,Ховд,Khovd,Aimag,46.98103,92.82922,75890.0,geoBoundaries,14279143B22317554045022,17
+MN-046,Uvs,Увс,Uvs,Aimag,49.6571,92.90637,69678.0,geoBoundaries,14279143B81467460095364,19
+MN-047,Tuv,Төв,Töv,Aimag,47.76059,105.61435,72767.0,geoBoundaries,14279143B76228648820573,27
+MN-049,Selenge,Сэлэнгэ,Selenge,Aimag,49.4939,107.56037,41874.0,geoBoundaries,14279143B84215380438566,17
+MN-051,Sukhbaatar,Сүхбаатар,Sükhbaatar,Aimag,46.26215,113.85519,81859.0,geoBoundaries,14279143B54746499726346,13
+MN-053,Umnugovi,Өмнөговь,Ömnögovi,Aimag,43.40543,103.70062,163892.0,geoBoundaries,14279143B52126529381065,15
+MN-055,Uvurkhangai,Өвөрхангай,Övörkhangai,Aimag,45.73284,102.53274,63105.0,geoBoundaries,14279143B32793669032275,19
+MN-057,Zavkhan,Завхан,Zavkhan,Aimag,48.31334,96.28505,82167.0,geoBoundaries,14279143B63368554420497,24
+MN-059,Dundgovi,Дундговь,Dundgovi,Aimag,45.48832,106.06558,73425.0,geoBoundaries,14279143B59026071325992,15
+MN-061,Dornod,Дорнод,Dornod,Aimag,48.28923,114.16286,124433.0,geoBoundaries,14279143B35762276870520,14
+MN-063,Dornogovi,Дорноговь,Dornogovi,Aimag,44.50502,109.58924,109919.0,geoBoundaries,14279143B47638406449643,14
+MN-064,Govisumber,Говьсүмбэр,Govisumber,Aimag,46.44873,108.55111,5319.0,geoBoundaries,14279143B31648094269757,3
+MN-065,Govi-Altai,Говь-Алтай,Govi-Altai,Aimag,45.26758,95.78703,140686.0,geoBoundaries,14279143B39885639062119,18
+MN-067,Bulgan,Булган,Bulgan,Aimag,48.82355,103.21425,48523.0,geoBoundaries,14279143B49613281560709,16
+MN-069,Bayankhongor,Баянхонгор,Bayankhongor,Aimag,45.13033,99.74292,117099.0,geoBoundaries,14279143B7576416025221,20
+MN-071,Bayan-Ulgii,Баян-Өлгий,Bayan-Ölgii,Aimag,48.27009,89.69639,46320.0,geoBoundaries,14279143B7284431230829,13
+MN-073,Arkhangai,Архангай,Arkhangai,Aimag,48.01612,100.51948,54757.0,geoBoundaries,14279143B49702315868913,19
+MN-1,Ulaanbaatar,Улаанбаатар,Ulaanbaatar,Capital City,47.94981,106.96672,4752.0,geoBoundaries,14279143B69842940795179,9

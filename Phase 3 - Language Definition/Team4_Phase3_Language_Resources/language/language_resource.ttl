@@ -1,0 +1,964 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix lc: <https://w3id.org/kge-mn/tourism/concept/> .
+
+lc:scheme a skos:ConceptScheme ;
+  dcterms:title "Mongolian Tourism KG – purpose-specific language (Team 4)"@en ;
+  dcterms:created "2026-11-23" .
+
+lc:Place a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45708" ;
+  skos:prefLabel "place"@en, "газар"@mn ;
+  skos:altLabel "байршил"@mn ;
+  skos:definition "a point located with respect to surface features of some region"@en, "тодорхой нутаг дэвсгэрийн гадаргуугийн онцлогтой холбоотойгоор тодорхойлогдох цэг"@mn ;
+  dcterms:type "EType" .
+
+lc:AdministrativeUnit a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45009" ;
+  skos:prefLabel "administrative unit"@en, "засаг захиргааны нэгж"@mn ;
+  skos:altLabel "administrative district"@en ;
+  skos:definition "a district defined for administrative purposes"@en, "захиргааны зорилгоор тогтоосон нутаг дэвсгэрийн нэгж (аймаг, нийслэл, сум, дүүрэг)"@mn ;
+  dcterms:type "EType" .
+
+lc:TouristAttraction a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dattraction" ;
+  skos:prefLabel "tourist attraction"@en, "аялал жуулчлалын үзвэр газар"@mn ;
+  skos:definition "a place that tourists visit because of its natural, cultural or historical interest"@en, "жуулчид сонирхож очдог байгалийн, түүх соёлын болон бусад үзвэр газар"@mn ;
+  skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dattraction> ;
+  dcterms:type "EType" .
+
+lc:GeographicFeature a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46140" ;
+  skos:prefLabel "geographic feature"@en, "газарзүйн объект"@mn ;
+  skos:altLabel "geological formation"@en ;
+  skos:definition "(geology) the geological features of the earth"@en, "дэлхийн гадаргын байгалийн тогтоц (нуур, гол, уул, цөл гэх мэт)"@mn ;
+  dcterms:type "EType" .
+
+lc:Accommodation a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-13946" ;
+  skos:prefLabel "accommodation"@en, "байрлах газар"@mn ;
+  skos:definition "living quarters provided for public convenience"@en, "аялагчдад түр хугацаагаар хонох байр олгодог газар"@mn ;
+  dcterms:type "EType" .
+
+lc:ServicePoint a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0001" ;
+  skos:prefLabel "service point"@en, "үйлчилгээний цэг"@mn ;
+  skos:definition "a point where travellers can obtain a service such as food, fuel, medical care, goods or transport"@en, "аялагчдад хоол, шатахуун, эмнэлэг, худалдаа, тээврийн үйлчилгээ үзүүлдэг цэг"@mn ;
+  dcterms:type "EType" .
+
+lc:Activity a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-2006" ;
+  skos:prefLabel "activity"@en, "үйл ажиллагаа"@mn ;
+  skos:definition "any specific behavior"@en, "аялагчийн хийж болох тодорхой үйл ажиллагаа"@mn ;
+  dcterms:type "EType" .
+
+lc:ActivityOffer a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0002" ;
+  skos:prefLabel "activity offer"@en, "үйл ажиллагааны санал"@mn ;
+  skos:definition "an activity offered by an accommodation in a given season, possibly with a price and a duration"@en, "байрлах газраас тодорхой улиралд, үнэ болон хугацаатайгаар санал болгож буй үйл ажиллагаа"@mn ;
+  dcterms:type "EType" .
+
+lc:TourRoute a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-31663" ;
+  skos:prefLabel "tour route"@en, "аяллын маршрут"@mn ;
+  skos:altLabel "itinerary"@en ;
+  skos:definition "a proposed route of travel"@en, "аялагчдад санал болгож буй аяллын төлөвлөсөн зам"@mn ;
+  dcterms:type "EType" .
+
+lc:RouteStop a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-5348" ;
+  skos:prefLabel "route stop"@en, "маршрутын зогсоол"@mn ;
+  skos:altLabel "stop"@en ;
+  skos:definition "a brief stay in the course of a journey"@en, "аяллын явцад түр саатаж үзэх газар"@mn ;
+  dcterms:type "EType" .
+
+lc:Aimag a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45669" ;
+  skos:prefLabel "aimag"@en, "аймаг"@mn ;
+  skos:altLabel "province"@en ;
+  skos:definition "the territory occupied by one of the constituent administrative districts of a nation"@en, "Монгол Улсын засаг захиргааны нэгдүгээр шатны нэгж"@mn ;
+  dcterms:type "SubType" .
+
+lc:CapitalCity a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45123" ;
+  skos:prefLabel "capital"@en, "нийслэл"@mn ;
+  skos:definition "a seat of government"@en, "засгийн газрын суудалтай хот (Улаанбаатар)"@mn ;
+  dcterms:type "SubType" .
+
+lc:Soum a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0003" ;
+  skos:prefLabel "soum"@en, "сум"@mn ;
+  skos:definition "an administrative unit of the second level in Mongolia; a subdivision of an aimag"@en, "аймгийн засаг захиргааны хоёрдугаар шатны нэгж"@mn ;
+  dcterms:type "SubType" .
+
+lc:District a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45222" ;
+  skos:prefLabel "district"@en, "дүүрэг"@mn ;
+  skos:definition "a region marked off for administrative or other purposes"@en, "нийслэлийн засаг захиргааны нэгж"@mn ;
+  dcterms:type "SubType" .
+
+lc:Lake a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46230" ;
+  skos:prefLabel "lake"@en, "нуур"@mn ;
+  skos:definition "a body of (usually fresh) water surrounded by land"@en, "хуурай газраар хүрээлэгдсэн (ихэвчлэн цэнгэг) усан сан"@mn ;
+  dcterms:type "SubType" .
+
+lc:River a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46449" ;
+  skos:prefLabel "river"@en, "гол"@mn ;
+  skos:altLabel "мөрөн"@mn ;
+  skos:definition "a large natural stream of water (larger than a creek)"@en, "байгалийн томоохон урсгал ус"@mn ;
+  dcterms:type "SubType" .
+
+lc:MountainRange a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46423" ;
+  skos:prefLabel "mountain range"@en, "уул нуруу"@mn ;
+  skos:altLabel "range"@en ;
+  skos:definition "a series of hills or mountains"@en, "цуварсан уул толгодын хэлхээ"@mn ;
+  dcterms:type "SubType" .
+
+lc:Desert a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45062" ;
+  skos:prefLabel "desert"@en, "цөл"@mn ;
+  skos:altLabel "говь"@mn ;
+  skos:definition "arid land with little or no vegetation"@en, "ургамал бага буюу огт ургадаггүй хуурай газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:Plateau a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46572" ;
+  skos:prefLabel "plateau"@en, "тэгш өндөрлөг"@mn ;
+  skos:definition "a relatively flat highland"@en, "харьцангуй тэгш гадаргатай өндөр газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:Mountain a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46306" ;
+  skos:prefLabel "mountain"@en, "уул"@mn ;
+  skos:definition "a land mass that projects well above its surroundings; higher than a hill"@en, "орчноосоо илт өндөр сүндэрлэсэн, толгодоос өндөр газрын хэсэг"@mn ;
+  dcterms:type "SubType" .
+
+lc:MountainPass a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46373" ;
+  skos:prefLabel "mountain pass"@en, "даваа"@mn ;
+  skos:altLabel "pass"@en ;
+  skos:definition "the location in a range of mountains of a geological formation that is lower than the surrounding peaks"@en, "уулсын дундах, орчны оргилуудаас нам дор, дамжин гарах газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:Volcano a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46631" ;
+  skos:prefLabel "volcano"@en, "галт уул"@mn ;
+  skos:definition "a mountain formed by volcanic material"@en, "галт уулын чулуулгаас тогтсон уул"@mn ;
+  dcterms:type "SubType" .
+
+lc:Cave a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45984" ;
+  skos:prefLabel "cave"@en, "агуй"@mn ;
+  skos:definition "a geological formation consisting of an underground enclosure with access from the surface of the ground or from the sea"@en, "газрын гадаргуугаас орох боломжтой газар доорх хөндий"@mn ;
+  dcterms:type "SubType" .
+
+lc:Spring a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46531" ;
+  skos:prefLabel "spring"@en, "булаг"@mn ;
+  skos:altLabel "рашаан"@mn ;
+  skos:definition "a natural flow of ground water"@en, "газрын доорх усны байгалийн гарц"@mn ;
+  dcterms:type "SubType" .
+
+lc:HotSpring a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46183" ;
+  skos:prefLabel "hot spring"@en, "халуун рашаан"@mn ;
+  skos:definition "a natural spring of water at a temperature of 70 F or above"@en, "21°C-аас дээш халуун устай байгалийн булаг"@mn ;
+  dcterms:type "SubType" .
+
+lc:Waterfall a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46641" ;
+  skos:prefLabel "waterfall"@en, "хүрхрээ"@mn ;
+  skos:definition "a steep descent of the water of a river"@en, "голын ус эгц унаж буй хэсэг"@mn ;
+  dcterms:type "SubType" .
+
+lc:Glacier a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46144" ;
+  skos:prefLabel "glacier"@en, "мөсөн гол"@mn ;
+  skos:definition "a slowly moving mass of ice"@en, "удаан хөдөлдөг мөсний их бөөгнөрөл"@mn ;
+  dcterms:type "SubType" .
+
+lc:SandDunes a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46086" ;
+  skos:prefLabel "sand dune"@en, "элсэн манхан"@mn ;
+  skos:altLabel "dune"@en ;
+  skos:definition "a ridge of sand created by the wind; found in deserts or near lakes and oceans"@en, "салхинд хуримтлагдсан элсэн дов"@mn ;
+  dcterms:type "SubType" .
+
+lc:Valley a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46620" ;
+  skos:prefLabel "valley"@en, "хөндий"@mn ;
+  skos:definition "a long depression in the surface of the land that usually contains a river"@en, "ихэвчлэн голтой, газрын гадаргын уртавтар хотгор"@mn ;
+  dcterms:type "SubType" .
+
+lc:Wetland a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-46653" ;
+  skos:prefLabel "wetland"@en, "намгархаг газар"@mn ;
+  skos:definition "a low area where the land is saturated with water"@en, "газар нь усаар ханасан нам дор газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:Canyon a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45977" ;
+  skos:prefLabel "canyon"@en, "хавцал"@mn ;
+  skos:definition "a ravine formed by a river in an area with little rainfall"@en, "гол урсгалын үйлчлэлээр үүссэн гүн жалга"@mn ;
+  dcterms:type "SubType" .
+
+lc:Museum a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-20454" ;
+  skos:prefLabel "museum"@en, "музей"@mn ;
+  skos:definition "a depository for collecting and displaying objects having scientific or historical or artistic value"@en, "шинжлэх ухаан, түүх, урлагийн үнэт зүйлсийг цуглуулж үзүүлдэг газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:ReligiousSite a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-21349" ;
+  skos:prefLabel "place of worship"@en, "шашны газар"@mn ;
+  skos:altLabel "religious site"@en, "мөргөлийн газар"@mn ;
+  skos:definition "any building where congregations gather for prayer"@en, "хүмүүс мөргөл үйлддэг барилга, газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:Monastery a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-20339" ;
+  skos:prefLabel "monastery"@en, "хийд"@mn ;
+  skos:definition "the residence of a religious community"@en, "лам хуврагийн хамт олны оршин суух сүм хийд"@mn ;
+  dcterms:type "SubType" .
+
+lc:ProtectedArea a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "https://wiki.openstreetmap.org/wiki/Tag:boundary%3Dprotected_area" ;
+  skos:prefLabel "protected area"@en, "тусгай хамгаалалттай газар"@mn ;
+  skos:definition "an area of land legally protected because of its natural or cultural value"@en, "байгаль, соёлын үнэт зүйлсийг хамгаалах зорилгоор хууль ёсоор хамгаалалтад авсан газар нутаг"@mn ;
+  skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:boundary%3Dprotected_area> ;
+  dcterms:type "SubType" .
+
+lc:NationalPark a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45449" ;
+  skos:prefLabel "national park"@en, "байгалийн цогцолборт газар"@mn ;
+  skos:altLabel "үндэсний парк"@mn ;
+  skos:definition "a tract of land declared by the national government to be public property"@en, "улсаас нийтийн өмч болгон тунхагласан хамгаалалттай газар нутаг"@mn ;
+  dcterms:type "SubType" .
+
+lc:HistoricSite a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45446" ;
+  skos:prefLabel "historic site"@en, "түүх соёлын дурсгалт газар"@mn ;
+  skos:altLabel "monument"@en ;
+  skos:definition "an important site that is marked and preserved as public property"@en, "тэмдэглэгдэж нийтийн өмч болгон хамгаалагдсан чухал дурсгалт газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:ArchaeologicalSite a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45209" ;
+  skos:prefLabel "archaeological site"@en, "археологийн дурсгалт газар"@mn ;
+  skos:altLabel "excavation"@en ;
+  skos:definition "the site of an archeological exploration"@en, "археологийн судалгаа, малтлага хийгдсэн газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:Viewpoint a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45740" ;
+  skos:prefLabel "viewpoint"@en, "үзэх цэг"@mn ;
+  skos:altLabel "vantage point"@en ;
+  skos:definition "a place from which something can be viewed"@en, "ямар нэг зүйлийг харж, үзэж болох газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:Park a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45480" ;
+  skos:prefLabel "park"@en, "цэцэрлэгт хүрээлэн"@mn ;
+  skos:definition "a piece of open land for recreational use in an urban area"@en, "хотын доторх амралт, чөлөөт цагт зориулсан ил задгай газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:NaturalLandmark a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45530" ;
+  skos:prefLabel "natural landmark"@en, "байгалийн тэмдэгт газар"@mn ;
+  skos:altLabel "landmark"@en ;
+  skos:definition "the position of a prominent or well-known object in a particular landscape"@en, "тухайн нутагт алдартай, онцгой байгалийн объектын байрлал"@mn ;
+  dcterms:type "SubType" .
+
+lc:TouristCamp a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-15520" ;
+  skos:prefLabel "tourist camp"@en, "жуулчны бааз"@mn ;
+  skos:altLabel "ger camp"@en, "camp"@en, "гэр бааз"@mn ;
+  skos:definition "temporary lodgings in the country for travelers or vacationers"@en, "хөдөө нутагт аялагч, амрагчдад зориулсан түр байрлах газар (ихэвчлэн гэрт)"@mn ;
+  dcterms:type "SubType" .
+
+lc:Resort a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45585" ;
+  skos:prefLabel "resort hotel"@en, "амралтын газар"@mn ;
+  skos:altLabel "resort"@en ;
+  skos:definition "a hotel located in a resort area"@en, "амралтын бүсэд байрлах зочид буудал"@mn ;
+  dcterms:type "SubType" .
+
+lc:Lodge a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-19803" ;
+  skos:prefLabel "lodge"@en, "лодж"@mn ;
+  skos:altLabel "урц"@mn ;
+  skos:definition "a small (rustic) house used as a temporary shelter"@en, "түр хоргодох жижиг, энгийн байшин"@mn ;
+  dcterms:type "SubType" .
+
+lc:Homestay a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0004" ;
+  skos:prefLabel "homestay"@en, "айлын буудал"@mn ;
+  skos:definition "accommodation in which a traveller stays in the home of a local (often herder) family"@en, "малчин, нутгийн айлд айлын гишүүдтэй хамт байрлах аялагчийн байр"@mn ;
+  dcterms:type "SubType" .
+
+lc:Hotel a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-18979" ;
+  skos:prefLabel "hotel"@en, "зочид буудал"@mn ;
+  skos:definition "a building where travelers can pay for lodging and meals and other services"@en, "аялагчид төлбөртэй хонож, хооллож, бусад үйлчилгээ авдаг барилга"@mn ;
+  dcterms:type "SubType" .
+
+lc:Guesthouse a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house" ;
+  skos:prefLabel "guest house"@en, "зочны байр"@mn ;
+  skos:definition "a small, usually family-run house offering inexpensive rooms to travellers"@en, "гэр бүлийн эзэмшлийн, цөөн өрөөтэй хямд байрлах газар"@mn ;
+  skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house> ;
+  dcterms:type "SubType" .
+
+lc:Hostel a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-18974" ;
+  skos:prefLabel "hostel"@en, "хостел"@mn ;
+  skos:definition "inexpensive supervised lodging (especially for youths on bicycling trips)"@en, "залуу аялагчдад зориулсан хямд, хяналттай байр"@mn ;
+  dcterms:type "SubType" .
+
+lc:Ger a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-25202" ;
+  skos:prefLabel "ger"@en, "гэр"@mn ;
+  skos:altLabel "yurt"@en ;
+  skos:definition "a circular domed dwelling that is portable and self-supporting; originally used by nomadic Mongol and Turkic people of central Asia but now used as inexpensive alternative or temporary housing"@en, "нүүдэлчин монголчуудын зөөврийн, дугуй хэлбэртэй, бөмбөгөр орон сууц"@mn ;
+  dcterms:type "SubType" .
+
+lc:Restaurant a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-22077" ;
+  skos:prefLabel "restaurant"@en, "ресторан"@mn ;
+  skos:altLabel "зоогийн газар"@mn ;
+  skos:definition "a building where people go to eat"@en, "хүмүүс хооллохоор очдог барилга"@mn ;
+  dcterms:type "SubType" .
+
+lc:FuelStation a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-18277" ;
+  skos:prefLabel "filling station"@en, "шатахуун түгээх станц"@mn ;
+  skos:altLabel "fuel station"@en, "gas station"@en ;
+  skos:definition "a service station that sells gasoline"@en, "бензин, шатахуун худалддаг үйлчилгээний станц"@mn ;
+  dcterms:type "SubType" .
+
+lc:MedicalPoint a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-20121" ;
+  skos:prefLabel "health facility"@en, "эмнэлэг"@mn ;
+  skos:altLabel "medical point"@en, "эрүүл мэндийн цэг"@mn ;
+  skos:definition "building where medicine is practiced"@en, "эмнэлгийн тусламж үйлчилгээ үзүүлдэг газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:Shop a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-22782" ;
+  skos:prefLabel "shop"@en, "дэлгүүр"@mn ;
+  skos:altLabel "store"@en ;
+  skos:definition "a mercantile establishment for the retail sale of goods or services"@en, "бараа, үйлчилгээг жижиглэнгээр худалддаг газар"@mn ;
+  dcterms:type "SubType" .
+
+lc:TransportHub a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-24049" ;
+  skos:prefLabel "terminal"@en, "тээврийн зангилаа"@mn ;
+  skos:altLabel "transport hub"@en, "буудал"@mn ;
+  skos:definition "station where transport vehicles load or unload passengers or goods"@en, "тээврийн хэрэгсэл зорчигч, ачаа ачиж буулгадаг буудал"@mn ;
+  dcterms:type "SubType" .
+
+lc:Airport a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-14056" ;
+  skos:prefLabel "airport"@en, "нисэх буудал"@mn ;
+  skos:definition "an airfield equipped with control tower and hangers as well as accommodations for passengers and cargo"@en, "удирдлагын цамхаг, зорчигч болон ачааны байгууламжтай нисэх онгоцны буудал"@mn ;
+  dcterms:type "SubType" .
+
+lc:BusStation a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-15406" ;
+  skos:prefLabel "bus station"@en, "автобусны буудал"@mn ;
+  skos:definition "a terminal that serves bus passengers"@en, "автобусны зорчигчдод үйлчилдэг буудал"@mn ;
+  dcterms:type "SubType" .
+
+lc:isPartOf a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-6" ;
+  skos:prefLabel "is part of"@en, "-ийн бүрэлдэхүүнд багтана"@mn ;
+  skos:altLabel "part"@en, "хэсэг"@mn ;
+  skos:definition "something determined in relation to something that includes it"@en, "өөрийг нь агуулсан зүйлтэй харьцуулан тодорхойлогдох хэсэг"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:isLocatedIn a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-105846" ;
+  skos:prefLabel "is located in"@en, "-д байрлана"@mn ;
+  skos:altLabel "lie"@en ;
+  skos:definition "be located or situated somewhere; occupy a certain position"@en, "тодорхой газарт оршино; тодорхой байрлал эзэлнэ"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:isSituatedAt a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-106069" ;
+  skos:prefLabel "is situated at"@en, "-д оршино"@mn ;
+  skos:definition "have a place in relation to something else"@en, "өөр зүйлтэй харьцангуй байрлалтай байна"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:provides a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-104121" ;
+  skos:prefLabel "provides"@en, "санал болгоно"@mn ;
+  skos:altLabel "provide"@en, "хангана"@mn ;
+  skos:definition "provide or furnish with"@en, "ямар нэг зүйлээр хангах, нийлүүлэх"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:isOfferedAs a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-103965" ;
+  skos:prefLabel "is offered as"@en, "-аар санал болгогдоно"@mn ;
+  skos:altLabel "offer"@en ;
+  skos:definition "make available or accessible, provide or furnish"@en, "хүртээмжтэй болгох, бэлэн болгож өгөх"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:takesPlaceAt a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-94276" ;
+  skos:prefLabel "takes place at"@en, "-д явагдана"@mn ;
+  skos:altLabel "take place"@en ;
+  skos:definition "come to pass"@en, "тохиох, болох"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:consistsOf a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-105578" ;
+  skos:prefLabel "consists of"@en, "-аас бүрдэнэ"@mn ;
+  skos:altLabel "consist"@en ;
+  skos:definition "be composed of"@en, "бүрэлдэхүүн хэсгүүдээс тогтох"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:visits a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-101704" ;
+  skos:prefLabel "visits"@en, "очно"@mn ;
+  skos:altLabel "visit"@en, "зочилно"@mn ;
+  skos:definition "go to certain places as for sightseeing"@en, "үзэж сонирхох зорилгоор тодорхой газруудад очих"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:startsAt a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-105460" ;
+  skos:prefLabel "starts at"@en, "-аас эхэлнэ"@mn ;
+  skos:altLabel "start"@en ;
+  skos:definition "have a beginning, in a temporal, spatial, or evaluative sense"@en, "цаг хугацаа, орон зайн хувьд эхлэлтэй байх"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:listedNear a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-76467" ;
+  skos:prefLabel "listed near"@en, "ойролцоо бүртгэгдсэн"@mn ;
+  skos:altLabel "near"@en, "ойр"@mn ;
+  skos:definition "not far distant in time or space or degree or circumstances"@en, "цаг хугацаа, орон зай, түвшний хувьд хол биш"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:contains a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-105896" ;
+  skos:prefLabel "contains"@en, "агуулна"@mn ;
+  skos:altLabel "contain"@en ;
+  skos:definition "contain or hold; have within"@en, "дотроо агуулах, багтаах"@mn ;
+  dcterms:type "ObjectProperty" .
+
+lc:name a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-2" ;
+  skos:prefLabel "name"@en, "нэр"@mn ;
+  skos:definition "a language unit by which a person or thing is known"@en, "хүн, юмыг нэрлэх хэлний нэгж"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:level a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-69022" ;
+  skos:prefLabel "level"@en, "түвшин"@mn ;
+  skos:altLabel "зэрэглэл"@mn ;
+  skos:definition "a relative position or degree of value in a graded group"@en, "шат дараалсан бүлэг дэх харьцангуй байр суурь"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:code a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-34002" ;
+  skos:prefLabel "code"@en, "код"@mn ;
+  skos:altLabel "identification number"@en, "таних дугаар"@mn ;
+  skos:definition "a numeral or string of numerals that is used for identification"@en, "таних зорилгоор ашигладаг тоо, тэмдэгтийн дараалал"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:area a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-27784" ;
+  skos:prefLabel "area"@en, "талбай"@mn ;
+  skos:definition "the extent of a 2-dimensional surface enclosed within a boundary"@en, "хил хязгаараар хүрээлэгдсэн хоёр хэмжээст гадаргын хэмжээ"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:latitude a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45423" ;
+  skos:prefLabel "latitude"@en, "өргөрөг"@mn ;
+  skos:definition "the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself"@en, "экватороос хойд, урагш хэмжсэн өнцгийн зай"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:longitude a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-45429" ;
+  skos:prefLabel "longitude"@en, "уртраг"@mn ;
+  skos:definition "the angular distance between a point on any meridian and the prime meridian at Greenwich"@en, "аливаа меридиан ба Гринвичийн тэг меридиан хоорондын өнцгийн зай"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:elevation a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-27798" ;
+  skos:prefLabel "elevation"@en, "өндөр (далайн түвшнээс)"@mn ;
+  skos:definition "distance of something above a reference point (such as sea level)"@en, "далайн түвшин зэрэг суурь цэгээс дээших зай"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:description a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-3" ;
+  skos:prefLabel "description"@en, "тайлбар"@mn ;
+  skos:definition "a statement that represents something in words"@en, "ямар нэг зүйлийг үгээр илэрхийлсэн өгүүлбэр"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:entranceFee a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-62990" ;
+  skos:prefLabel "entrance fee"@en, "орох төлбөр"@mn ;
+  skos:definition "the fee charged for admission"@en, "нэвтрэх эрхийн төлбөр"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:capacity a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-65568" ;
+  skos:prefLabel "capacity"@en, "багтаамж"@mn ;
+  skos:definition "the amount that can be contained"@en, "багтаах боломжтой хэмжээ (зочдын тоо)"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:phone a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-34007" ;
+  skos:prefLabel "telephone number"@en, "утасны дугаар"@mn ;
+  skos:altLabel "phone number"@en ;
+  skos:definition "the number is used in calling a particular telephone"@en, "тодорхой утас руу залгахад ашигладаг дугаар"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:openSeason a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-73445" ;
+  skos:prefLabel "open season"@en, "ажиллах улирал"@mn ;
+  skos:altLabel "season"@en ;
+  skos:definition "a period of the year marked by special events or activities in some field"@en, "жилийн тухайн үйл ажиллагаа явагддаг хугацаа"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:openingHours a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "https://wiki.openstreetmap.org/wiki/Key:opening_hours" ;
+  skos:prefLabel "opening hours"@en, "ажиллах цаг"@mn ;
+  skos:definition "the hours during which a service point is open to the public"@en, "үйлчилгээний цэг нээлттэй байх цагийн хуваарь"@mn ;
+  skos:exactMatch <https://wiki.openstreetmap.org/wiki/Key:opening_hours> ;
+  dcterms:type "DataProperty" .
+
+lc:season a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-73428" ;
+  skos:prefLabel "season"@en, "улирал"@mn ;
+  skos:definition "one of the natural periods into which the year is divided by the equinoxes and solstices or atmospheric conditions"@en, "жилийг цаг уурын байдлаар хуваасан байгалийн үе"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:price a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-62880" ;
+  skos:prefLabel "price"@en, "үнэ"@mn ;
+  skos:definition "the amount of money needed to purchase something"@en, "ямар нэг зүйлийг худалдан авахад шаардагдах мөнгөний хэмжээ"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:currency a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-63347" ;
+  skos:prefLabel "currency"@en, "валют"@mn ;
+  skos:definition "the metal or paper medium of exchange that is presently used"@en, "одоо хэрэглэгдэж буй төлбөрийн хэрэгсэл (мөнгөн тэмдэгт)"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:duration a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-72859" ;
+  skos:prefLabel "duration"@en, "үргэлжлэх хугацаа"@mn ;
+  skos:definition "the period of time during which something continues"@en, "ямар нэг зүйл үргэлжлэх хугацаа"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:hour a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-73388" ;
+  skos:prefLabel "hour"@en, "цаг"@mn ;
+  skos:definition "a period of time equal to 1/24th of a day"@en, "хоногийн 1/24-тэй тэнцэх хугацаа"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:day a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-72993" ;
+  skos:prefLabel "day"@en, "өдөр"@mn ;
+  skos:altLabel "хоног"@mn ;
+  skos:definition "time for Earth to make a complete rotation on its axis"@en, "дэлхий тэнхлэгээ нэг бүтэн эргэх хугацаа"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:month a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-73281" ;
+  skos:prefLabel "month"@en, "сар"@mn ;
+  skos:definition "one of the twelve divisions of the calendar year"@en, "хуанлийн жилийн арван хоёр хуваалтын нэг"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:kilometer a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-64743" ;
+  skos:prefLabel "kilometer"@en, "километр"@mn ;
+  skos:definition "a metric unit of length equal to 1000 meters (or 0.621371 miles)"@en, "1000 метртэй тэнцэх уртын нэгж"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:stopOrder a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-44849" ;
+  skos:prefLabel "order"@en, "дараалал"@mn ;
+  skos:altLabel "sequence"@en ;
+  skos:definition "serial arrangement in which things follow in logical order or a recurrent pattern"@en, "зүйлс логик дарааллаар дагалдсан цуваа зохион байгуулалт"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:operator a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-51409" ;
+  skos:prefLabel "operator"@en, "аялал зохион байгуулагч"@mn ;
+  skos:definition "someone who owns or operates a business"@en, "бизнес эрхэлж, ажиллуулдаг хүн, байгууллага"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:type a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-31362" ;
+  skos:prefLabel "type"@en, "төрөл"@mn ;
+  skos:definition "a subdivision of a particular kind of thing"@en, "тодорхой зүйлийн дэд ангилал"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:category a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-31356" ;
+  skos:prefLabel "category"@en, "ангилал"@mn ;
+  skos:definition "a general concept that marks divisions or coordinations in a conceptual scheme"@en, "ухагдахууны схем дэх хуваалтыг тэмдэглэх ерөнхий ойлголт"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:note a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-35614" ;
+  skos:prefLabel "note"@en, "тэмдэглэл"@mn ;
+  skos:altLabel "тайлбар"@mn ;
+  skos:definition "a comment or instruction (usually added)"@en, "нэмж оруулсан тайлбар, заавар"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:source a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-35156" ;
+  skos:prefLabel "source"@en, "эх сурвалж"@mn ;
+  skos:definition "a document (or organization) from which information is obtained"@en, "мэдээлэл авсан баримт бичиг эсвэл байгууллага"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:identifier a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-38423" ;
+  skos:prefLabel "identifier"@en, "танигч"@mn ;
+  skos:altLabel "ID"@mn ;
+  skos:definition "a symbol that establishes the identity of the one bearing it"@en, "эзэмшигчийнхээ хувийн байдлыг тогтоох тэмдэг"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:date a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-73014" ;
+  skos:prefLabel "date"@en, "огноо"@mn ;
+  skos:definition "a particular day specified as the time something happens"@en, "ямар нэг зүйл болсон тодорхой өдөр"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:verified a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-31289" ;
+  skos:prefLabel "verification"@en, "баталгаажуулалт"@mn ;
+  skos:altLabel "verified"@en ;
+  skos:definition "additional proof that something that was believed (some fact or hypothesis or theory) is correct"@en, "үнэн гэж үзсэн баримтыг зөв болохыг нотолсон нэмэлт нотолгоо"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:coordinateQuality a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-26113" ;
+  skos:prefLabel "accuracy"@en, "нарийвчлал"@mn ;
+  skos:altLabel "coordinate quality"@en ;
+  skos:definition "the quality of being near to the true value"@en, "жинхэнэ утгад ойр байх чанар"@mn ;
+  dcterms:type "DataProperty" .
+
+lc:Hiking a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-1372" ;
+  skos:prefLabel "hiking"@en, "явган аялал"@mn ;
+  skos:altLabel "hike"@en ;
+  skos:definition "a long walk usually for exercise or pleasure"@en, "ихэвчлэн дасгал, таашаалын зорилготой урт алхалт"@mn ;
+  dcterms:type "Value" .
+
+lc:HorseRiding a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-2231" ;
+  skos:prefLabel "horseback riding"@en, "морь унах"@mn ;
+  skos:altLabel "horse riding"@en ;
+  skos:definition "the sport of siting on the back of a horse while controlling its movements"@en, "морины хөдөлгөөнийг удирдан нуруун дээр нь сууж явах спорт"@mn ;
+  dcterms:type "Value" .
+
+lc:CamelRiding a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0005" ;
+  skos:prefLabel "camel riding"@en, "тэмээ унах"@mn ;
+  skos:definition "riding a camel as a tourist activity, typically in the Gobi desert or on sand dunes"@en, "аялагч тэмээ унаж говь, элсэн манхнаар аялах үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:Fishing a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-2253" ;
+  skos:prefLabel "fishing"@en, "загас барих"@mn ;
+  skos:definition "the act of someone who fishes as a diversion"@en, "чөлөөт цагаараа загасчлах үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:Boating a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-1527" ;
+  skos:prefLabel "boating"@en, "завиар аялах"@mn ;
+  skos:altLabel "kayaking"@en ;
+  skos:definition "water travel for pleasure"@en, "таашаал авах зорилгоор усаар аялах (завь, каяк)"@mn ;
+  dcterms:type "Value" .
+
+lc:Swimming a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-2176" ;
+  skos:prefLabel "swimming"@en, "усанд сэлэх"@mn ;
+  skos:definition "the act of swimming"@en, "усанд сэлэх үйлдэл"@mn ;
+  dcterms:type "Value" .
+
+lc:Rafting a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0006" ;
+  skos:prefLabel "rafting"@en, "рафтинг"@mn ;
+  skos:definition "descending river rapids on an inflatable raft"@en, "хийлдэг завиар голын түргэн урсгалаар уруудах үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:Mountaineering a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-1584" ;
+  skos:prefLabel "mountaineering"@en, "ууланд авирах"@mn ;
+  skos:definition "the activity of climbing a mountain"@en, "ууланд авирах үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:WildlifeWatching a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0007" ;
+  skos:prefLabel "wildlife watching"@en, "зэрлэг амьтан ажиглах"@mn ;
+  skos:definition "observing and photographing wild animals in their natural habitat"@en, "байгаль дээр зэрлэг амьтдыг ажиглах, зураг авах үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:BirdWatching a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0008" ;
+  skos:prefLabel "bird watching"@en, "шувуу ажиглах"@mn ;
+  skos:definition "observing and studying birds in their natural habitat"@en, "шувуудыг байгалийн орчинд нь ажиглаж судлах үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:HotSpringBathing a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0009" ;
+  skos:prefLabel "hot spring bathing"@en, "рашаан сувилал"@mn ;
+  skos:definition "bathing in the water of a natural hot spring for relaxation or health"@en, "халуун рашаанд биеэ дүрж амрах, сувилуулах үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:Sandboarding a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0010" ;
+  skos:prefLabel "sandboarding"@en, "элсэн гулгалт"@mn ;
+  skos:definition "sliding down sand dunes on a board"@en, "самбар ашиглан элсэн манхнаас гулгах үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:CulturalVisit a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0011" ;
+  skos:prefLabel "cultural visit"@en, "соёл"@mn ;
+  skos:altLabel "religious visit"@en, "шашны газар үзэх"@mn ;
+  skos:definition "visiting monasteries, temples or other places of cultural or religious heritage"@en, "хийд, сүм, соёлын өвийн газарт зочлон үзэж танилцах"@mn ;
+  dcterms:type "Value" .
+
+lc:MuseumVisit a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0012" ;
+  skos:prefLabel "museum visit"@en, "музей үзэх"@mn ;
+  skos:definition "visiting a museum to see its exhibits"@en, "музейд зочилж үзмэртэй танилцах үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:Sightseeing a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-4439" ;
+  skos:prefLabel "sightseeing"@en, "үзэсгэлэнт газар үзэх"@mn ;
+  skos:altLabel "photography"@en, "гэрэл зураг"@mn ;
+  skos:definition "going about to look at places of interest"@en, "сонирхолтой газруудаар явж үзэх"@mn ;
+  dcterms:type "Value" .
+
+lc:Camping a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-5342" ;
+  skos:prefLabel "camping"@en, "майхан аялал"@mn ;
+  skos:definition "the act of encamping and living in tents in a camp"@en, "майханд хонож амрах"@mn ;
+  dcterms:type "Value" .
+
+lc:Caving a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-4023" ;
+  skos:prefLabel "caving"@en, "агуй судлах"@mn ;
+  skos:altLabel "speleology"@en ;
+  skos:definition "the pastime of exploring caves"@en, "агуйг судлан аялах чөлөөт цагийн үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:ArchaeologyTour a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0013" ;
+  skos:prefLabel "fossil tour"@en, "олдвор"@mn ;
+  skos:altLabel "archaeology tour"@en, "археологийн аялал"@mn ;
+  skos:definition "a tour to fossil or archaeological sites"@en, "үлэг гүрвэлийн олдвор, археологийн дурсгалт газруудаар аялах"@mn ;
+  dcterms:type "Value" .
+
+lc:Outdoor a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0014" ;
+  skos:prefLabel "outdoor activity"@en, "гадаа үйл ажиллагаа"@mn ;
+  skos:definition "a category of physically active activities that take place in the open air"@en, "ил задгай байгальд явагддаг идэвхтэй үйл ажиллагааны ангилал"@mn ;
+  dcterms:type "Value" .
+
+lc:Water a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-2175" ;
+  skos:prefLabel "water sport"@en, "усан спорт"@mn ;
+  skos:definition "sports that involve bodies of water"@en, "усан сантай холбоотой спорт, үйл ажиллагаа"@mn ;
+  dcterms:type "Value" .
+
+lc:Nature a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "KGE25-4-0015" ;
+  skos:prefLabel "nature activity"@en, "байгалийн үйл ажиллагаа"@mn ;
+  skos:definition "a category of activities centred on observing nature, wildlife and plants"@en, "байгаль, амьтан, ургамлыг ажиглахад чиглэсэн үйл ажиллагааны ангилал"@mn ;
+  dcterms:type "Value" .
+
+lc:Wellness a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-69130" ;
+  skos:prefLabel "wellness"@en, "эрүүл мэнд"@mn ;
+  skos:definition "a healthy state of wellbeing free from disease"@en, "өвчингүй, эрүүл сайн сайхан байдал"@mn ;
+  dcterms:type "Value" .
+
+lc:Culture a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-32057" ;
+  skos:prefLabel "culture"@en, "соёл"@mn ;
+  skos:definition "all the knowledge and values shared by a society"@en, "нийгмийн хуваалцдаг мэдлэг, үнэт зүйлсийн цогц"@mn ;
+  dcterms:type "Value" .
+
+lc:Leisure a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-5397" ;
+  skos:prefLabel "leisure"@en, "чөлөөт цаг"@mn ;
+  skos:definition "freedom to choose a pastime or enjoyable activity"@en, "таашаал авах үйл ажиллагааг сонгох чөлөө"@mn ;
+  dcterms:type "Value" .
+
+lc:Summer a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-73431" ;
+  skos:prefLabel "summer"@en, "зун"@mn ;
+  skos:definition "the warmest season of the year; in the northern hemisphere it extends from the summer solstice to the autumnal equinox"@en, "жилийн хамгийн дулаан улирал"@mn ;
+  dcterms:type "Value" .
+
+lc:Winter a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-73433" ;
+  skos:prefLabel "winter"@en, "өвөл"@mn ;
+  skos:definition "the coldest season of the year; in the northern hemisphere it extends from the winter solstice to the vernal equinox"@en, "жилийн хамгийн хүйтэн улирал"@mn ;
+  dcterms:type "Value" .
+
+lc:SpringSeason a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-73430" ;
+  skos:prefLabel "spring"@en, "хавар"@mn ;
+  skos:definition "the season of growth"@en, "ургамал ургаж эхлэх улирал"@mn ;
+  dcterms:type "Value" .
+
+lc:Autumn a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-73429" ;
+  skos:prefLabel "autumn"@en, "намар"@mn ;
+  skos:altLabel "fall"@en ;
+  skos:definition "the season when the leaves fall from the trees"@en, "модны навч унах улирал"@mn ;
+  dcterms:type "Value" .
+
+lc:Tugrik a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-65123" ;
+  skos:prefLabel "tugrik"@en, "төгрөг"@mn ;
+  skos:altLabel "MNT"@en ;
+  skos:definition "the basic unit of money in Mongolia"@en, "Монгол Улсын мөнгөний үндсэн нэгж"@mn ;
+  dcterms:type "Value" .
+
+lc:Dollar a skos:Concept ;
+  skos:inScheme lc:scheme ;
+  skos:notation "UKC-64752" ;
+  skos:prefLabel "dollar"@en, "доллар"@mn ;
+  skos:altLabel "USD"@en ;
+  skos:definition "the basic monetary unit in many countries; equal to 100 cents"@en, "олон улсын мөнгөний үндсэн нэгж, 100 центтэй тэнцэнэ"@mn ;
+  dcterms:type "Value" .

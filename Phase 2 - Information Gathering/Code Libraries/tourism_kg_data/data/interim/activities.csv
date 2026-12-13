@@ -1,0 +1,19 @@
+activity_id,name_en,category
+ACT-01,Hiking,Outdoor
+ACT-02,Horse Riding,Outdoor
+ACT-03,Camel Riding,Outdoor
+ACT-04,Fishing,Outdoor
+ACT-05,Boating / Kayaking,Water
+ACT-06,Swimming,Water
+ACT-07,Rafting,Water
+ACT-08,Mountaineering,Outdoor
+ACT-09,Wildlife Watching,Nature
+ACT-10,Bird Watching,Nature
+ACT-11,Hot Spring Bathing,Wellness
+ACT-12,Sandboarding,Outdoor
+ACT-13,Cultural / Religious Visit,Culture
+ACT-14,Museum Visit,Culture
+ACT-15,Photography / Sightseeing,Leisure
+ACT-16,Camping,Outdoor
+ACT-17,Caving,Outdoor
+ACT-18,Fossil / Archaeology Tour,Culture

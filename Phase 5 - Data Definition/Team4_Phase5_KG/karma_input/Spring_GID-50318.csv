@@ -1,0 +1,89 @@
+uri,has_identifier_GID-39085,has_name_GID-2@en,has_name_GID-2@mn,has_latitude_GID-46263,has_longitude_GID-46270,has_elevation_GID-28270,has_isLocatedIn_GID-113597_uri,has_wikidataIdentifier_GID-39085,has_source_GID-35781,has_sourceIdentifier_GID-39085
+https://w3id.org/kge-mn/tourism/resource/FEA-00115,FEA-00115,Shargaljuut Hot Spring,,46.33236,101.22744,,https://w3id.org/kge-mn/tourism/resource/SUM-152,Q121811341,Wikidata,Q121811341
+https://w3id.org/kge-mn/tourism/resource/FEA-00120,FEA-00120,Tsenkher Hot Spring,,47.31992,101.6485,1850.0,https://w3id.org/kge-mn/tourism/resource/SUM-111,Q121422611,Wikidata,Q121422611
+https://w3id.org/kge-mn/tourism/resource/FEA-00708,FEA-00708,Jirgalanta Bulag,,42.91806,101.74889,1511.0,https://w3id.org/kge-mn/tourism/resource/SUM-165,Q27703836,Wikidata,Q27703836
+https://w3id.org/kge-mn/tourism/resource/FEA-00711,FEA-00711,Naran Daatsa Bulag,,43.46639,100.43778,,https://w3id.org/kge-mn/tourism/resource/SUM-165,Q27703895,Wikidata,Q27703895
+https://w3id.org/kge-mn/tourism/resource/FEA-00882,FEA-00882,Erdeni Bulag,,43.05028,104.20806,1600.0,https://w3id.org/kge-mn/tourism/resource/SUM-319,Q27704387,Wikidata,Q27704387
+https://w3id.org/kge-mn/tourism/resource/FEA-00983,FEA-00983,Hobor Bulag,,42.70167,105.215,1507.0,https://w3id.org/kge-mn/tourism/resource/SUM-206,Q27704111,Wikidata,Q27704111
+https://w3id.org/kge-mn/tourism/resource/FEA-00989,FEA-00989,Erdeni Bulag,,42.6575,105.01111,1310.0,https://w3id.org/kge-mn/tourism/resource/SUM-206,Q27704386,Wikidata,Q27704386
+https://w3id.org/kge-mn/tourism/resource/FEA-00997,FEA-00997,Bordzon Bulag,,42.50861,105.25028,1169.0,https://w3id.org/kge-mn/tourism/resource/SUM-206,Q27705127,Wikidata,Q27705127
+https://w3id.org/kge-mn/tourism/resource/FEA-01312,FEA-01312,Rodnik Khukh-Ergiyn-Bulak,,44.72389,110.39806,,https://w3id.org/kge-mn/tourism/resource/SUM-222,Q27728443,Wikidata,Q27728443
+https://w3id.org/kge-mn/tourism/resource/FEA-01793,FEA-01793,Naran-Dats,Наран-Дац,43.46434,100.44665,,https://w3id.org/kge-mn/tourism/resource/SUM-165,,OpenStreetMap,node/1404785467
+https://w3id.org/kge-mn/tourism/resource/FEA-01794,FEA-01794,Bulag,Булаг,44.08982,102.40266,,https://w3id.org/kge-mn/tourism/resource/SUM-246,,OpenStreetMap,node/1448416525
+https://w3id.org/kge-mn/tourism/resource/FEA-01795,FEA-01795,6-2 toviin shugamd holbogdson gunii hudag,6-2 товиин шугамд холбогдсон гунии худаг,49.49772,105.94705,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968373
+https://w3id.org/kge-mn/tourism/resource/FEA-01796,FEA-01796,6-3 toviin shugamd holbogdson gunii hudag,6-3 товиин шугамд холбогдсон худаг,49.50056,105.94888,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968374
+https://w3id.org/kge-mn/tourism/resource/FEA-01797,FEA-01797,6-4 toviin shugamd holbogdson gunii hudag,6-4 товиин шугамд холбогдсон худаг,49.49909,105.95029,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968375
+https://w3id.org/kge-mn/tourism/resource/FEA-01798,FEA-01798,6-5 toviin shugamd holbogdson hudag,6-5 товиин шугамд холбогдсон худаг,49.49692,105.94726,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968378
+https://w3id.org/kge-mn/tourism/resource/FEA-01799,FEA-01799,6-6 toviin shugamd holbogdson hudag,6-6 товиин шугамд холбогдсон худаг,49.49508,105.9534,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968379
+https://w3id.org/kge-mn/tourism/resource/FEA-01800,FEA-01800,6-7 toviin shugamd kholbogdson khudag,6-7 товиин шугамд холбогдсон худаг,49.49729,105.95752,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968380
+https://w3id.org/kge-mn/tourism/resource/FEA-01801,FEA-01801,6-8 toviin shugamd kholbogdson khudag 9-r khudag,6-8 товиин шугамд холбогдсон худаг 9-р худаг,49.4929,105.95922,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968382
+https://w3id.org/kge-mn/tourism/resource/FEA-01802,FEA-01802,7-5 toviin shugamd holbogdson hudag,7-5 товиин шугамд холбогдсон худаг,49.49996,105.94641,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968383
+https://w3id.org/kge-mn/tourism/resource/FEA-01803,FEA-01803,7-6 toviin shugamd kholbogdson khudag 5-r khudag,7-6 товиин шугамд холбогдсон худаг 5-р худаг,49.48874,105.95081,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968385
+https://w3id.org/kge-mn/tourism/resource/FEA-01804,FEA-01804,7-7 toviin shugamd holbogdson hudag 6-r hudag,,49.4898,105.95389,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968386
+https://w3id.org/kge-mn/tourism/resource/FEA-01805,FEA-01805,7-8 tuiin shugamd kholbogdson khudag,7-8 туиин шугамд холбогдсон худаг,49.49171,105.95331,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968387
+https://w3id.org/kge-mn/tourism/resource/FEA-01806,FEA-01806,7-9 toviin shugamd kholbogdson khudag 8-r khudag,7-9 товиин шугамд холбогдсон худаг 8-р худаг,49.49194,105.95731,,https://w3id.org/kge-mn/tourism/resource/SUM-130,,OpenStreetMap,node/1543968388
+https://w3id.org/kge-mn/tourism/resource/FEA-01841,FEA-01841,Shivertiin khaluun rashaan,Шивэртийн халуун рашаан,47.64524,101.5262,,https://w3id.org/kge-mn/tourism/resource/SUM-026,,OpenStreetMap,node/4006545682
+https://w3id.org/kge-mn/tourism/resource/FEA-01842,FEA-01842,Hot spring,,50.77473,100.79917,,https://w3id.org/kge-mn/tourism/resource/SUM-115,,OpenStreetMap,node/4295663189
+https://w3id.org/kge-mn/tourism/resource/FEA-01844,FEA-01844,Spring water for eyes,,46.20415,106.01926,,https://w3id.org/kge-mn/tourism/resource/SUM-135,,OpenStreetMap,node/4322862489
+https://w3id.org/kge-mn/tourism/resource/FEA-01846,FEA-01846,Well,,44.08065,103.7195,,https://w3id.org/kge-mn/tourism/resource/SUM-090,,OpenStreetMap,node/4353198196
+https://w3id.org/kge-mn/tourism/resource/FEA-01858,FEA-01858,Khadatiin rashaan,Хадатын рашаан,48.37595,99.9384,,https://w3id.org/kge-mn/tourism/resource/SUM-265,,OpenStreetMap,node/5030841821
+https://w3id.org/kge-mn/tourism/resource/FEA-01982,FEA-01982,Rashaan,Рашаан,49.49309,105.07711,,https://w3id.org/kge-mn/tourism/resource/SUM-023,,OpenStreetMap,node/5762952095
+https://w3id.org/kge-mn/tourism/resource/FEA-01988,FEA-01988,Clear river,,47.15018,92.74232,,https://w3id.org/kge-mn/tourism/resource/SUM-334,,OpenStreetMap,node/5836269085
+https://w3id.org/kge-mn/tourism/resource/FEA-01993,FEA-01993,Yuruu hot spring,Ерөөгийн халуун рашаан,49.01879,107.54546,,https://w3id.org/kge-mn/tourism/resource/SUM-326,,OpenStreetMap,node/6249783887
+https://w3id.org/kge-mn/tourism/resource/FEA-01994,FEA-01994,Tsoorkhoin rashaan,Цоорхойн рашаан,46.20284,108.68663,,https://w3id.org/kge-mn/tourism/resource/SUM-257,,OpenStreetMap,node/6354839517
+https://w3id.org/kge-mn/tourism/resource/FEA-01997,FEA-01997,Rashaan,,46.89327,102.32544,,https://w3id.org/kge-mn/tourism/resource/SUM-025,,OpenStreetMap,node/6581438386
+https://w3id.org/kge-mn/tourism/resource/FEA-01998,FEA-01998,emgen bulag,Эмгэн булаг,49.16973,102.35173,,https://w3id.org/kge-mn/tourism/resource/SUM-031,,OpenStreetMap,node/6614686351
+https://w3id.org/kge-mn/tourism/resource/FEA-02009,FEA-02009,Teeliin bulag,Тээлийн булаг,46.97525,95.80869,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7158036073
+https://w3id.org/kge-mn/tourism/resource/FEA-02010,FEA-02010,Shargyn bulag,Шаргын булаг,46.90232,95.79755,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7158814559
+https://w3id.org/kge-mn/tourism/resource/FEA-02011,FEA-02011,Khatuugiin bulag,Хатуугийн булаг,46.89216,95.84906,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7158846413
+https://w3id.org/kge-mn/tourism/resource/FEA-02012,FEA-02012,Must bulag,Мөст булаг,46.71708,96.05683,,https://w3id.org/kge-mn/tourism/resource/SUM-261,,OpenStreetMap,node/7159911990
+https://w3id.org/kge-mn/tourism/resource/FEA-02013,FEA-02013,bulag,булаг,46.79271,95.97571,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7159933515
+https://w3id.org/kge-mn/tourism/resource/FEA-02014,FEA-02014,Khongoryn bulag,Хонгорын булаг,46.82443,95.98694,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7159941298
+https://w3id.org/kge-mn/tourism/resource/FEA-02015,FEA-02015,Undur bulag,Өндөр булаг,46.92353,95.596,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7159942413
+https://w3id.org/kge-mn/tourism/resource/FEA-02016,FEA-02016,bulag,булаг,46.93581,95.5527,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7159957028
+https://w3id.org/kge-mn/tourism/resource/FEA-02017,FEA-02017,Toson shand,Тосон шанд,46.96401,95.56292,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7159967860
+https://w3id.org/kge-mn/tourism/resource/FEA-02018,FEA-02018,Tsagduult shand,Цагдуулт шанд,46.95165,95.54962,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7159969717
+https://w3id.org/kge-mn/tourism/resource/FEA-02019,FEA-02019,Gun bulag,Гүн булаг,46.84935,95.71463,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7160009770
+https://w3id.org/kge-mn/tourism/resource/FEA-02020,FEA-02020,Onongiin khaluun rashaan,Ононгийн халуун рашаан,48.95387,109.01112,,https://w3id.org/kge-mn/tourism/resource/SUM-216,,OpenStreetMap,node/7180295559
+https://w3id.org/kge-mn/tourism/resource/FEA-02023,FEA-02023,Mineral water,Рашаан,46.96109,95.96823,,https://w3id.org/kge-mn/tourism/resource/SUM-173,,OpenStreetMap,node/7354168730
+https://w3id.org/kge-mn/tourism/resource/FEA-02024,FEA-02024,talyn meltes,талын мэлтэс,42.85266,96.56037,,https://w3id.org/kge-mn/tourism/resource/SUM-120,,OpenStreetMap,node/7460789986
+https://w3id.org/kge-mn/tourism/resource/FEA-02092,FEA-02092,Khoid Shar bulag,Хойд Шар булаг,46.62833,96.19254,,https://w3id.org/kge-mn/tourism/resource/SUM-261,,OpenStreetMap,node/7619623513
+https://w3id.org/kge-mn/tourism/resource/FEA-02093,FEA-02093,Urd Shar bulag,Урд Шар булаг,46.61533,96.19838,,https://w3id.org/kge-mn/tourism/resource/SUM-261,,OpenStreetMap,node/7619623516
+https://w3id.org/kge-mn/tourism/resource/FEA-02197,FEA-02197,Seeriin bulag,Сээрийн булаг,46.41174,97.72684,,https://w3id.org/kge-mn/tourism/resource/SUM-318,,OpenStreetMap,node/7679699767
+https://w3id.org/kge-mn/tourism/resource/FEA-02283,FEA-02283,Naimaa bulag,Наймаа булаг,45.32649,93.14757,,https://w3id.org/kge-mn/tourism/resource/SUM-275,,OpenStreetMap,node/7699556111
+https://w3id.org/kge-mn/tourism/resource/FEA-02291,FEA-02291,Zuun Shavartyn bulag,Зүүн Шавартын булаг,45.98597,93.44692,,https://w3id.org/kge-mn/tourism/resource/SUM-275,,OpenStreetMap,node/7702059046
+https://w3id.org/kge-mn/tourism/resource/FEA-02341,FEA-02341,Khatsavchiin bulag,Хацавчийн булаг,46.3639,94.57015,,https://w3id.org/kge-mn/tourism/resource/SUM-248,,OpenStreetMap,node/7707358117
+https://w3id.org/kge-mn/tourism/resource/FEA-02344,FEA-02344,Ovoot bulag,Овоот булаг,46.57957,94.71297,,https://w3id.org/kge-mn/tourism/resource/SUM-127,,OpenStreetMap,node/7707378924
+https://w3id.org/kge-mn/tourism/resource/FEA-02374,FEA-02374,Senjit bulag,Сэнжит булаг,46.02892,97.23936,,https://w3id.org/kge-mn/tourism/resource/SUM-070,,OpenStreetMap,node/7713166627
+https://w3id.org/kge-mn/tourism/resource/FEA-02378,FEA-02378,Altan bulag,Алтан булаг,45.90899,97.50735,,https://w3id.org/kge-mn/tourism/resource/SUM-134,,OpenStreetMap,node/7713166678
+https://w3id.org/kge-mn/tourism/resource/FEA-02390,FEA-02390,bulguud,булгууд,45.2947,97.72141,,https://w3id.org/kge-mn/tourism/resource/SUM-113,,OpenStreetMap,node/7714165408
+https://w3id.org/kge-mn/tourism/resource/FEA-02413,FEA-02413,Khatakhyn bulag,Хатахын булаг,45.8771,96.79523,,https://w3id.org/kge-mn/tourism/resource/SUM-070,,OpenStreetMap,node/7719466654
+https://w3id.org/kge-mn/tourism/resource/FEA-02429,FEA-02429,Rashaantyn bulag /Buuryn,Рашаантын булаг /Буурын,45.10807,96.06467,,https://w3id.org/kge-mn/tourism/resource/SUM-120,,OpenStreetMap,node/7721163423
+https://w3id.org/kge-mn/tourism/resource/FEA-02438,FEA-02438,Tsakhir bulag,Цахир булаг,45.83741,94.16481,,https://w3id.org/kge-mn/tourism/resource/SUM-082,,OpenStreetMap,node/7723217104
+https://w3id.org/kge-mn/tourism/resource/FEA-02442,FEA-02442,bulaguud,булагууд,45.71092,94.05682,,https://w3id.org/kge-mn/tourism/resource/SUM-082,,OpenStreetMap,node/7723217120
+https://w3id.org/kge-mn/tourism/resource/FEA-02454,FEA-02454,Khavtsgaityn ekh,Хавцгайтын эх,45.61822,94.70191,,https://w3id.org/kge-mn/tourism/resource/SUM-271,,OpenStreetMap,node/7723869935
+https://w3id.org/kge-mn/tourism/resource/FEA-02455,FEA-02455,Bor bulag,Бор булаг,45.45905,94.67465,,https://w3id.org/kge-mn/tourism/resource/SUM-082,,OpenStreetMap,node/7723887842
+https://w3id.org/kge-mn/tourism/resource/FEA-02458,FEA-02458,Zuulun suujiin bulag /baruun,Зөөлөн сүүжийн булаг /баруун,45.09047,94.8008,,https://w3id.org/kge-mn/tourism/resource/SUM-082,,OpenStreetMap,node/7723887846
+https://w3id.org/kge-mn/tourism/resource/FEA-02477,FEA-02477,Khunt Hot spring,,48.46508,102.56259,,https://w3id.org/kge-mn/tourism/resource/SUM-237,,OpenStreetMap,node/7769823585
+https://w3id.org/kge-mn/tourism/resource/FEA-02481,FEA-02481,Gakhai spring,Гахайн булаг,47.49053,101.46325,,https://w3id.org/kge-mn/tourism/resource/SUM-149,,OpenStreetMap,node/7961257972
+https://w3id.org/kge-mn/tourism/resource/FEA-02507,FEA-02507,Tungalagiin us bulag,Тунгалагийн ус булаг,47.32034,93.48398,,https://w3id.org/kge-mn/tourism/resource/SUM-128,,OpenStreetMap,node/9702517791
+https://w3id.org/kge-mn/tourism/resource/FEA-02513,FEA-02513,Jamgan spring,Жамганы булаг,47.48835,101.45446,,https://w3id.org/kge-mn/tourism/resource/SUM-149,,OpenStreetMap,node/9897545907
+https://w3id.org/kge-mn/tourism/resource/FEA-02514,FEA-02514,Khundlun spring,Хөндлөн булаг,47.48893,101.43842,,https://w3id.org/kge-mn/tourism/resource/SUM-149,,OpenStreetMap,node/9897545908
+https://w3id.org/kge-mn/tourism/resource/FEA-02515,FEA-02515,2 modnii spring,2 Модны рашаан,47.4826,101.42333,,https://w3id.org/kge-mn/tourism/resource/SUM-149,,OpenStreetMap,node/9897545909
+https://w3id.org/kge-mn/tourism/resource/FEA-02519,FEA-02519,Gun jalgiin huiten rashaan,Гүн жалгын хүйтэн рашаан,48.15227,98.80772,,https://w3id.org/kge-mn/tourism/resource/SUM-103,,OpenStreetMap,node/9897652601
+https://w3id.org/kge-mn/tourism/resource/FEA-02520,FEA-02520,Borburgast spring,Борбургастын рашаан,47.27705,101.97143,,https://w3id.org/kge-mn/tourism/resource/SUM-273,,OpenStreetMap,node/9897658649
+https://w3id.org/kge-mn/tourism/resource/FEA-02521,FEA-02521,Noyon kangai spring,Ноён Хангайн халуун рашаан,47.74355,99.41478,,https://w3id.org/kge-mn/tourism/resource/SUM-301,,OpenStreetMap,node/9897658653
+https://w3id.org/kge-mn/tourism/resource/FEA-02525,FEA-02525,Khaluun rashaan,Халуун рашаан,47.75579,100.24424,,https://w3id.org/kge-mn/tourism/resource/SUM-119,,OpenStreetMap,node/9897696824
+https://w3id.org/kge-mn/tourism/resource/FEA-02526,FEA-02526,Bulangiin rashaan,Булангийн рашаан,48.24964,100.53717,,https://w3id.org/kge-mn/tourism/resource/SUM-218,,OpenStreetMap,node/9899198253
+https://w3id.org/kge-mn/tourism/resource/FEA-02528,FEA-02528,Dotoriin spring,Доторын рашаан,48.26593,102.0976,,https://w3id.org/kge-mn/tourism/resource/SUM-294,,OpenStreetMap,node/9899198303
+https://w3id.org/kge-mn/tourism/resource/FEA-02529,FEA-02529,Spring,Рашаан,48.32609,102.08871,,https://w3id.org/kge-mn/tourism/resource/SUM-294,,OpenStreetMap,node/9899198304
+https://w3id.org/kge-mn/tourism/resource/FEA-02534,FEA-02534,Khanui spring,Хануйн рашаан,48.71277,101.56196,,https://w3id.org/kge-mn/tourism/resource/SUM-106,,OpenStreetMap,node/9899742797
+https://w3id.org/kge-mn/tourism/resource/FEA-02535,FEA-02535,Undur spring,Өндрийн рашаан,48.5534,101.0618,,https://w3id.org/kge-mn/tourism/resource/SUM-154,,OpenStreetMap,node/9899742798
+https://w3id.org/kge-mn/tourism/resource/FEA-02610,FEA-02610,Ishignii ever Rashaan,Ишигний эвэр Рашаан,44.36107,99.97743,,https://w3id.org/kge-mn/tourism/resource/SUM-054,,OpenStreetMap,node/11186905479
+https://w3id.org/kge-mn/tourism/resource/FEA-02727,FEA-02727,Orgidog bulag,Оргидог булаг,50.24365,106.41527,,https://w3id.org/kge-mn/tourism/resource/SUM-009,,OpenStreetMap,node/11893775856
+https://w3id.org/kge-mn/tourism/resource/FEA-02730,FEA-02730,Water Spring,,46.32566,101.85652,,https://w3id.org/kge-mn/tourism/resource/SUM-293,,OpenStreetMap,node/12240172940
+https://w3id.org/kge-mn/tourism/resource/FEA-02731,FEA-02731,Water Spring,,46.56729,102.29338,,https://w3id.org/kge-mn/tourism/resource/SUM-293,,OpenStreetMap,node/12240179126
+https://w3id.org/kge-mn/tourism/resource/FEA-02773,FEA-02773,Istochnik,Источник,47.48736,101.43971,,https://w3id.org/kge-mn/tourism/resource/SUM-149,,OpenStreetMap,node/12852306692
+https://w3id.org/kge-mn/tourism/resource/FEA-02846,FEA-02846,Water spring,,47.58065,92.61608,,https://w3id.org/kge-mn/tourism/resource/SUM-190,,OpenStreetMap,node/13130451954
+https://w3id.org/kge-mn/tourism/resource/FEA-02848,FEA-02848,Urtragiin rashaan,Уртрагийн рашаан,51.65146,99.85815,,https://w3id.org/kge-mn/tourism/resource/SUM-231,,OpenStreetMap,node/13301927464
+https://w3id.org/kge-mn/tourism/resource/FEA-02894,FEA-02894,Eurkh,Эурх,50.93508,100.24711,,https://w3id.org/kge-mn/tourism/resource/SUM-231,,OpenStreetMap,node/14044901521

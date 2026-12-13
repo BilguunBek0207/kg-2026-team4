@@ -1,0 +1,26 @@
+[
+  {
+    "source": "geoBoundaries",
+    "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/MNG",
+    "files": [
+      "data/raw/boundaries/geoBoundaries-MNG-ADM1_simplified.geojson",
+      "data/raw/boundaries/geoBoundaries-MNG-ADM2_simplified.geojson"
+    ],
+    "rows": null,
+    "retrieved_at_utc": "2026-11-19T00:07:42Z"
+  },
+  {
+    "source": "Natural Earth 1:10m",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson",
+    "files": [
+      "data/raw/naturalearth/ne_10m_lakes_MN.geojson",
+      "data/raw/naturalearth/ne_10m_rivers_lake_centerlines_MN.geojson",
+      "data/raw/naturalearth/ne_10m_geography_regions_polys_MN.geojson",
+      "data/raw/naturalearth/ne_10m_populated_places_simple_MN.geojson",
+      "data/raw/naturalearth/ne_10m_roads_MN.geojson",
+      "data/raw/naturalearth/ne_10m_airports_MN.geojson"
+    ],
+    "rows": 303,
+    "retrieved_at_utc": "2026-11-19T06:11:06Z"
+  }
+]

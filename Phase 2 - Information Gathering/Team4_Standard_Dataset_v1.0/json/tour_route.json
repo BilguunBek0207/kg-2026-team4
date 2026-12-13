@@ -1,0 +1,20 @@
+[
+ {
+  "route_id": "TR-01",
+  "name": "Mongolia's natural splendors: a 20-day tour",
+  "duration_days": 20,
+  "start_unit_id": "MN-1",
+  "operator": "Local travel agency (listed on TravelLocal)",
+  "source": "https://www.travellocal.com/en/mongolia/tours/t/20-days-from-norh-khuvsgul-to-south-gobi-desert",
+  "collection_date": "2026-11-19"
+ },
+ {
+  "route_id": "TR-02",
+  "name": "Active Tour in Central Mongolia - 10 Days",
+  "duration_days": 10,
+  "start_unit_id": "MN-1",
+  "operator": "Local specialist (listed on kimkim)",
+  "source": "https://kimkim.com/c/active-tour-in-central-mongolia-10-days",
+  "collection_date": "2026-11-19"
+ }
+]

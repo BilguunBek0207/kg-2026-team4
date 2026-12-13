@@ -1,0 +1,1456 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix etg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9mtn660x1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "TouristAttraction_OSM-tourism-attraction.csv" ;
+	km-dev:modelPublicationTime "1797139437760"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"uri\"}],[{\"columnName\":\"has_type_GID-31834\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_latitude_GID-46263\"}],[{\"columnName\":\"has_description_GID-3\"}],[{\"columnName\":\"has_entranceFee_GID-70681\"}],[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_isSituatedAt_GID-113820_uri\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_elevation_GID-28270\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"has_coordinateQuality_GID-26585\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"uri\"}],[{\"columnName\":\"has_type_GID-31834\"}],[{\"columnName\":\"has_sourceIdentifier_GID-39085\"}],[{\"columnName\":\"has_name_GID-2@mn\"}],[{\"columnName\":\"has_source_GID-35781\"}],[{\"columnName\":\"has_latitude_GID-46263\"}],[{\"columnName\":\"has_description_GID-3\"}],[{\"columnName\":\"has_entranceFee_GID-70681\"}],[{\"columnName\":\"has_longitude_GID-46270\"}],[{\"columnName\":\"has_isSituatedAt_GID-113820_uri\"}],[{\"columnName\":\"has_isLocatedIn_GID-113597_uri\"}],[{\"columnName\":\"has_elevation_GID-28270\"}],[{\"columnName\":\"has_name_GID-2@en\"}],[{\"columnName\":\"has_wikidataIdentifier_GID-39085\"}],[{\"columnName\":\"has_identifier_GID-39085\"}],[{\"columnName\":\"has_coordinateQuality_GID-26585\"}]]" ;
+	km-dev:hasModelLabel "TouristAttraction_OSM-tourism-attraction" ;
+	km-dev:hasBaseURI "https://w3id.org/kge-mn/tourism/resource/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"TouristAttraction_OSM-tourism-attraction\",
+                    \"hasBaseURI\": true,
+                    \"prefix\": \"tr\",
+                    \"baseURI\": \"https://w3id.org/kge-mn/tourism/resource/\",
+                    \"hasPrefix\": true,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@en\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"en\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@en\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2@mn\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"mn\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2@mn\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_type_GID-31834\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_type_GID-31834\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_type_GID-31834\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_type_GID-31834\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_description_GID-3\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_description_GID-3\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_description_GID-3\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_description_GID-3\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_latitude_GID-46263\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-46263\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_longitude_GID-46270\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-46270\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_entranceFee_GID-70681\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_entranceFee_GID-70681\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_entranceFee_GID-70681\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_entranceFee_GID-70681\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_isLocatedIn_GID-113597_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:Entity_GID_11\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isLocatedIn_GID-113597_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_isSituatedAt_GID-113820_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_12\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_12\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etg:Entity_GID_12\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isSituatedAt_GID-113820_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_isSituatedAt_GID-113820_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_elevation_GID-28270\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_elevation_GID-28270\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_elevation_GID-28270\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_elevation_GID-28270\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_coordinateQuality_GID-26585\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_coordinateQuality_GID-26585\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_coordinateQuality_GID-26585\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_coordinateQuality_GID-26585\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_wikidataIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_wikidataIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_source_GID-35781\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_source_GID-35781\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_source_GID-35781\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_sourceIdentifier_GID-39085\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085\",
+                    \"DomainLabel\": \"etg:TouristAttraction_OSM-tourism-attraction1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": false
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2001/XMLSchema#string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_sourceIdentifier_GID-39085\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_11\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"isProvenance\": false,
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_12\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_isSituatedAt_GID-113820\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Entity_GID_1\",
+                    \"isProvenance\": false,
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 a rr:TriplesMap .
+
+_:node1k9mtn660x1 km-dev:hasTriplesMap km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x2 rr:tableName "TouristAttraction_OSM-tourism-attraction.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasLogicalTable _:node1k9mtn660x2 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:logicalTable _:node1k9mtn660x2 ;
+	rr:subjectMap _:node1k9mtn660x3 .
+
+_:node1k9mtn660x1 km-dev:hasSubjectMap _:node1k9mtn660x3 .
+
+_:node1k9mtn660x3 km-dev:isPartOfMapping _:node1k9mtn660x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction1" ;
+	rr:class etg:TouristAttraction_OSM-tourism-attraction ;
+	rr:template "{uri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_5a9c9efb-f5ae-4229-8c6b-aa2f0a2c4db7 rr:predicate etg:has_isLocatedIn_GID-113597 .
+
+km-dev:RefObjectMap_a8ebdd1b-870b-4097-bdd5-7b0ba9833218 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_68602aaf-da40-4937-8edb-6dc840b9ec13 ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap km-dev:RefObjectMap_a8ebdd1b-870b-4097-bdd5-7b0ba9833218 .
+
+km-dev:PredicateObjectMap_5a9c9efb-f5ae-4229-8c6b-aa2f0a2c4db7 rr:objectMap km-dev:RefObjectMap_a8ebdd1b-870b-4097-bdd5-7b0ba9833218 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_5a9c9efb-f5ae-4229-8c6b-aa2f0a2c4db7 .
+
+km-dev:PredicateObjectMap_5a9c9efb-f5ae-4229-8c6b-aa2f0a2c4db7 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_5a9c9efb-f5ae-4229-8c6b-aa2f0a2c4db7 .
+
+km-dev:PredicateObjectMap_ba8bdaba-8306-49db-8800-291993cf72e5 rr:predicate etg:has_isSituatedAt_GID-113820 .
+
+km-dev:RefObjectMap_4d1e96a2-9f6b-4863-9bf6-a6c285616f7c a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_1bd1a491-b932-4d7e-8b4f-60dd96a7ac79 ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap km-dev:RefObjectMap_4d1e96a2-9f6b-4863-9bf6-a6c285616f7c .
+
+km-dev:PredicateObjectMap_ba8bdaba-8306-49db-8800-291993cf72e5 rr:objectMap km-dev:RefObjectMap_4d1e96a2-9f6b-4863-9bf6-a6c285616f7c .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_ba8bdaba-8306-49db-8800-291993cf72e5 .
+
+km-dev:PredicateObjectMap_ba8bdaba-8306-49db-8800-291993cf72e5 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_ba8bdaba-8306-49db-8800-291993cf72e5 .
+
+km-dev:PredicateObjectMap_7f87d2f5-2b86-49c8-94ce-9bd020004f94 rr:predicate etg:has_type_GID-31834 .
+
+_:node1k9mtn660x4 rr:column "has_type_GID-31834" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x4 .
+
+km-dev:PredicateObjectMap_7f87d2f5-2b86-49c8-94ce-9bd020004f94 rr:objectMap _:node1k9mtn660x4 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_7f87d2f5-2b86-49c8-94ce-9bd020004f94 .
+
+km-dev:PredicateObjectMap_7f87d2f5-2b86-49c8-94ce-9bd020004f94 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_7f87d2f5-2b86-49c8-94ce-9bd020004f94 .
+
+km-dev:PredicateObjectMap_4ae0bb07-3d47-478a-b4ff-46cb633fc05d rr:predicate etg:has_sourceIdentifier_GID-39085 .
+
+_:node1k9mtn660x5 rr:column "has_sourceIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x5 .
+
+km-dev:PredicateObjectMap_4ae0bb07-3d47-478a-b4ff-46cb633fc05d rr:objectMap _:node1k9mtn660x5 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_4ae0bb07-3d47-478a-b4ff-46cb633fc05d .
+
+km-dev:PredicateObjectMap_4ae0bb07-3d47-478a-b4ff-46cb633fc05d a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_4ae0bb07-3d47-478a-b4ff-46cb633fc05d .
+
+km-dev:PredicateObjectMap_df5c03c5-c762-4261-be33-07c6bd30b8ac rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtn660x6 rr:column "has_name_GID-2@mn" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "mn" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x6 .
+
+km-dev:PredicateObjectMap_df5c03c5-c762-4261-be33-07c6bd30b8ac rr:objectMap _:node1k9mtn660x6 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_df5c03c5-c762-4261-be33-07c6bd30b8ac .
+
+km-dev:PredicateObjectMap_df5c03c5-c762-4261-be33-07c6bd30b8ac a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_df5c03c5-c762-4261-be33-07c6bd30b8ac .
+
+km-dev:PredicateObjectMap_fdbd3fde-a25e-464a-b2e1-1e044239adf3 rr:predicate etg:has_source_GID-35781 .
+
+_:node1k9mtn660x7 rr:column "has_source_GID-35781" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x7 .
+
+km-dev:PredicateObjectMap_fdbd3fde-a25e-464a-b2e1-1e044239adf3 rr:objectMap _:node1k9mtn660x7 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_fdbd3fde-a25e-464a-b2e1-1e044239adf3 .
+
+km-dev:PredicateObjectMap_fdbd3fde-a25e-464a-b2e1-1e044239adf3 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_fdbd3fde-a25e-464a-b2e1-1e044239adf3 .
+
+km-dev:PredicateObjectMap_a76b5376-8bf0-43cc-adb5-d3878f3799af rr:predicate etg:has_latitude_GID-46263 .
+
+_:node1k9mtn660x8 rr:column "has_latitude_GID-46263" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x8 .
+
+km-dev:PredicateObjectMap_a76b5376-8bf0-43cc-adb5-d3878f3799af rr:objectMap _:node1k9mtn660x8 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_a76b5376-8bf0-43cc-adb5-d3878f3799af .
+
+km-dev:PredicateObjectMap_a76b5376-8bf0-43cc-adb5-d3878f3799af a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_a76b5376-8bf0-43cc-adb5-d3878f3799af .
+
+km-dev:PredicateObjectMap_5a1b289f-5b51-4dda-8d43-5111db7a2d51 rr:predicate etg:has_description_GID-3 .
+
+_:node1k9mtn660x9 rr:column "has_description_GID-3" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x9 .
+
+km-dev:PredicateObjectMap_5a1b289f-5b51-4dda-8d43-5111db7a2d51 rr:objectMap _:node1k9mtn660x9 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_5a1b289f-5b51-4dda-8d43-5111db7a2d51 .
+
+km-dev:PredicateObjectMap_5a1b289f-5b51-4dda-8d43-5111db7a2d51 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_5a1b289f-5b51-4dda-8d43-5111db7a2d51 .
+
+km-dev:PredicateObjectMap_a42ec540-ae91-45bf-a2ea-5a2d7b6c8c8f rr:predicate etg:has_entranceFee_GID-70681 .
+
+_:node1k9mtn660x10 rr:column "has_entranceFee_GID-70681" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x10 .
+
+km-dev:PredicateObjectMap_a42ec540-ae91-45bf-a2ea-5a2d7b6c8c8f rr:objectMap _:node1k9mtn660x10 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_a42ec540-ae91-45bf-a2ea-5a2d7b6c8c8f .
+
+km-dev:PredicateObjectMap_a42ec540-ae91-45bf-a2ea-5a2d7b6c8c8f a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_a42ec540-ae91-45bf-a2ea-5a2d7b6c8c8f .
+
+km-dev:PredicateObjectMap_f501ca68-11ee-4d0c-8397-35403a75f0cf rr:predicate etg:has_longitude_GID-46270 .
+
+_:node1k9mtn660x11 rr:column "has_longitude_GID-46270" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x11 .
+
+km-dev:PredicateObjectMap_f501ca68-11ee-4d0c-8397-35403a75f0cf rr:objectMap _:node1k9mtn660x11 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_f501ca68-11ee-4d0c-8397-35403a75f0cf .
+
+km-dev:PredicateObjectMap_f501ca68-11ee-4d0c-8397-35403a75f0cf a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_f501ca68-11ee-4d0c-8397-35403a75f0cf .
+
+km-dev:PredicateObjectMap_e01630a2-8a50-441e-92d3-dd9e5c2a5346 rr:predicate etg:has_elevation_GID-28270 .
+
+_:node1k9mtn660x12 rr:column "has_elevation_GID-28270" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x12 .
+
+km-dev:PredicateObjectMap_e01630a2-8a50-441e-92d3-dd9e5c2a5346 rr:objectMap _:node1k9mtn660x12 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_e01630a2-8a50-441e-92d3-dd9e5c2a5346 .
+
+km-dev:PredicateObjectMap_e01630a2-8a50-441e-92d3-dd9e5c2a5346 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_e01630a2-8a50-441e-92d3-dd9e5c2a5346 .
+
+km-dev:PredicateObjectMap_3c303936-ee60-47d4-b820-894ccd68a401 rr:predicate etg:has_name_GID-2 .
+
+_:node1k9mtn660x13 rr:column "has_name_GID-2@en" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	rr:language "en" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x13 .
+
+km-dev:PredicateObjectMap_3c303936-ee60-47d4-b820-894ccd68a401 rr:objectMap _:node1k9mtn660x13 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_3c303936-ee60-47d4-b820-894ccd68a401 .
+
+km-dev:PredicateObjectMap_3c303936-ee60-47d4-b820-894ccd68a401 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_3c303936-ee60-47d4-b820-894ccd68a401 .
+
+km-dev:PredicateObjectMap_f16f70ed-2187-4cc0-92d3-500447122f12 rr:predicate etg:has_wikidataIdentifier_GID-39085 .
+
+_:node1k9mtn660x14 rr:column "has_wikidataIdentifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x14 .
+
+km-dev:PredicateObjectMap_f16f70ed-2187-4cc0-92d3-500447122f12 rr:objectMap _:node1k9mtn660x14 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_f16f70ed-2187-4cc0-92d3-500447122f12 .
+
+km-dev:PredicateObjectMap_f16f70ed-2187-4cc0-92d3-500447122f12 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_f16f70ed-2187-4cc0-92d3-500447122f12 .
+
+km-dev:PredicateObjectMap_421a049d-0830-41e8-aa19-18dde1d25c2a rr:predicate etg:has_identifier_GID-39085 .
+
+_:node1k9mtn660x15 rr:column "has_identifier_GID-39085" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x15 .
+
+km-dev:PredicateObjectMap_421a049d-0830-41e8-aa19-18dde1d25c2a rr:objectMap _:node1k9mtn660x15 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_421a049d-0830-41e8-aa19-18dde1d25c2a .
+
+km-dev:PredicateObjectMap_421a049d-0830-41e8-aa19-18dde1d25c2a a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_421a049d-0830-41e8-aa19-18dde1d25c2a .
+
+km-dev:PredicateObjectMap_5331f4af-113f-45ed-965c-3cfb461606c2 rr:predicate etg:has_coordinateQuality_GID-26585 .
+
+_:node1k9mtn660x16 rr:column "has_coordinateQuality_GID-26585" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasObjectMap _:node1k9mtn660x16 .
+
+km-dev:PredicateObjectMap_5331f4af-113f-45ed-965c-3cfb461606c2 rr:objectMap _:node1k9mtn660x16 .
+
+km-dev:TriplesMap_bbf24fbb-c647-4ffc-a3e9-cfb3dc37b8f8 rr:predicateObjectMap km-dev:PredicateObjectMap_5331f4af-113f-45ed-965c-3cfb461606c2 .
+
+km-dev:PredicateObjectMap_5331f4af-113f-45ed-965c-3cfb461606c2 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_5331f4af-113f-45ed-965c-3cfb461606c2 .
+
+km-dev:TriplesMap_68602aaf-da40-4937-8edb-6dc840b9ec13 a rr:TriplesMap .
+
+_:node1k9mtn660x1 km-dev:hasTriplesMap km-dev:TriplesMap_68602aaf-da40-4937-8edb-6dc840b9ec13 .
+
+km-dev:TriplesMap_68602aaf-da40-4937-8edb-6dc840b9ec13 km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x17 rr:tableName "TouristAttraction_OSM-tourism-attraction.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasLogicalTable _:node1k9mtn660x17 .
+
+km-dev:TriplesMap_68602aaf-da40-4937-8edb-6dc840b9ec13 rr:logicalTable _:node1k9mtn660x17 ;
+	rr:subjectMap _:node1k9mtn660x18 .
+
+_:node1k9mtn660x1 km-dev:hasSubjectMap _:node1k9mtn660x18 .
+
+_:node1k9mtn660x18 km-dev:isPartOfMapping _:node1k9mtn660x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Entity_GID_11" ;
+	rr:class etg:Entity_GID_1 ;
+	rr:template "{has_isLocatedIn_GID-113597_uri}" .
+
+km-dev:TriplesMap_1bd1a491-b932-4d7e-8b4f-60dd96a7ac79 a rr:TriplesMap .
+
+_:node1k9mtn660x1 km-dev:hasTriplesMap km-dev:TriplesMap_1bd1a491-b932-4d7e-8b4f-60dd96a7ac79 .
+
+km-dev:TriplesMap_1bd1a491-b932-4d7e-8b4f-60dd96a7ac79 km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x19 rr:tableName "TouristAttraction_OSM-tourism-attraction.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9mtn660x1 .
+
+_:node1k9mtn660x1 km-dev:hasLogicalTable _:node1k9mtn660x19 .
+
+km-dev:TriplesMap_1bd1a491-b932-4d7e-8b4f-60dd96a7ac79 rr:logicalTable _:node1k9mtn660x19 ;
+	rr:subjectMap _:node1k9mtn660x20 .
+
+_:node1k9mtn660x1 km-dev:hasSubjectMap _:node1k9mtn660x20 .
+
+_:node1k9mtn660x20 km-dev:isPartOfMapping _:node1k9mtn660x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Entity_GID_12" ;
+	rr:class etg:Entity_GID_1 ;
+	rr:template "{has_isSituatedAt_GID-113820_uri}" .

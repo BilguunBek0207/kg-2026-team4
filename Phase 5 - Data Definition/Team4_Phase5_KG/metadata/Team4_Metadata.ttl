@@ -1,0 +1,213 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix md: <https://w3id.org/kge-mn/tourism/metadata/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+md:catalog a dcat:Catalog ;
+    dct:publisher md:team4 ;
+    dct:title "Mongolian Tourism KG resources (KGE-MN 2025, Team 4)"@en ;
+    dcat:dataset <https://w3id.org/kge-mn/tourism/metadata/dataset/aligned-datasets>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/karma-mapping>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/kg>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/language-resource>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/standard-dataset>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/teleology> ;
+    foaf:homepage <https://github.com/BilguunBek0207/kg-2026-team4> .
+
+md:project a foaf:Project ;
+    dct:creator md:team4-baasansuren,
+        md:team4-bilguun ;
+    dct:description "KGE-MN 2025 project of Team 4. Following the iTelos methodology, the project builds a knowledge graph of tourism in Mongolia (attractions, accommodation, service points, activities, tour routes, geographic features and administrative units) to answer 14 competency questions."@en ;
+    dct:source "GeoNames",
+        "Natural Earth",
+        "OpenStreetMap",
+        "Team data production",
+        "UKC",
+        "Wikidata",
+        "geoBoundaries",
+        "schema.org" ;
+    dct:title "Mongolian Tourism Knowledge Graph"@en ;
+    dct:type "Knowledge Resource Generation" ;
+    dcat:endDate "2026-12-13"^^xsd:date ;
+    dcat:startDate "2026-11-04"^^xsd:date ;
+    foaf:homepage <https://github.com/BilguunBek0207/kg-2026-team4> ;
+    foaf:made <https://w3id.org/kge-mn/tourism/metadata/dataset/aligned-datasets>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/karma-mapping>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/kg>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/language-resource>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/standard-dataset>,
+        <https://w3id.org/kge-mn/tourism/metadata/dataset/teleology> .
+
+<https://w3id.org/kge-mn/tourism/metadata/dataset/aligned-datasets> a dcat:Dataset ;
+    dct:creator md:team4-baasansuren,
+        md:team4-bilguun ;
+    dct:description "The standard dataset aligned to the teleology v2: one file per leaf EType (38 files, 13,647 entities), with columns named after the teleology properties."@en ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en>,
+        <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:publisher md:team4 ;
+    dct:rightsHolder md:team4 ;
+    dct:spatial <https://www.wikidata.org/entity/Q711> ;
+    dct:title "Mongolian Tourism Aligned Datasets"@en ;
+    dcat:distribution [ a dcat:Distribution ;
+            dct:format "CSV" ;
+            dcat:accessURL <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/aligned_v1> ;
+            dcat:byteSize "1537352"^^xsd:nonNegativeInteger ] ;
+    dcat:keyword "CSV"@en,
+        "aligned dataset"@en,
+        "teleology"@en ;
+    dcat:landingPage <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/aligned_v1> ;
+    dcat:theme "Tourism (society and territory)"@en ;
+    dcat:version "1.0" .
+
+<https://w3id.org/kge-mn/tourism/metadata/dataset/karma-mapping> a dcat:Dataset ;
+    dct:creator md:team4-baasansuren,
+        md:team4-bilguun ;
+    dct:description "Web-Karma models (R2RML) that map the 38 aligned files to the teleology v2, one per leaf EType, and the merged file Team4_Karma_Mapping.ttl."@en ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en>,
+        <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:publisher md:team4 ;
+    dct:rightsHolder md:team4 ;
+    dct:spatial <https://www.wikidata.org/entity/Q711> ;
+    dct:title "Mongolian Tourism Karma Mapping Model"@en ;
+    dcat:distribution [ a dcat:Distribution ;
+            dct:format "R2RML (Turtle)" ;
+            dcat:accessURL <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/karma_models> ;
+            dcat:byteSize "3094600"^^xsd:nonNegativeInteger ] ;
+    dcat:keyword "Karma"@en,
+        "R2RML"@en,
+        "entity definition"@en,
+        "mapping"@en ;
+    dcat:landingPage <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/karma_models> ;
+    dcat:theme "Tourism (society and territory)"@en ;
+    dcat:version "1.0" .
+
+<https://w3id.org/kge-mn/tourism/metadata/dataset/kg> a void:Dataset,
+        dcat:Dataset ;
+    dct:creator md:team4-baasansuren,
+        md:team4-bilguun ;
+    dct:description "Knowledge graph of tourism in Mongolia: 13,627 entities of 38 ETypes, 127,205 triples, names in English and Mongolian. It answers the competency questions of travellers, tour operators and camp owners."@en ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en>,
+        <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:publisher md:team4 ;
+    dct:rightsHolder md:team4 ;
+    dct:spatial <https://www.wikidata.org/entity/Q711> ;
+    dct:title "Mongolian Tourism Knowledge Graph"@en ;
+    void:entities 13627 ;
+    void:triples 127205 ;
+    void:uriSpace "https://w3id.org/kge-mn/tourism/resource/" ;
+    void:vocabulary <http://knowdive.disi.unitn.it/etype#> ;
+    dcat:distribution [ a dcat:Distribution ;
+            dct:format "RDF Turtle, N-Triples" ;
+            dcat:accessURL <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/kg> ;
+            dcat:byteSize "6803387"^^xsd:nonNegativeInteger ] ;
+    dcat:keyword "Mongolia"@en,
+        "RDF"@en,
+        "iTelos"@en,
+        "knowledge graph"@en,
+        "tourism"@en ;
+    dcat:landingPage <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/kg> ;
+    dcat:theme "Tourism (society and territory)"@en ;
+    dcat:version "1.0" .
+
+<https://w3id.org/kge-mn/tourism/metadata/dataset/language-resource> a dcat:Dataset ;
+    dct:creator md:team4-baasansuren,
+        md:team4-bilguun ;
+    dct:description "Domain language of the project: 128 concepts with UKC concept identifiers, English and Mongolian words and glosses."@en ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en>,
+        <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:publisher md:team4 ;
+    dct:rightsHolder md:team4 ;
+    dct:spatial <https://www.wikidata.org/entity/Q711> ;
+    dct:title "Mongolian Tourism Language Resource"@en ;
+    dcat:distribution [ a dcat:Distribution ;
+            dct:format "Excel (xlsx), SKOS Turtle, CSV" ;
+            dcat:accessURL <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%203%20-%20Language%20Definition/Team4_Phase3_Language_Resources/language> ;
+            dcat:byteSize "141349"^^xsd:nonNegativeInteger ] ;
+    dcat:keyword "English"@en,
+        "Mongolian"@en,
+        "UKC"@en,
+        "concepts"@en,
+        "language resource"@en ;
+    dcat:landingPage <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%203%20-%20Language%20Definition/Team4_Phase3_Language_Resources/language> ;
+    dcat:theme "Tourism (society and territory)"@en ;
+    dcat:version "1.0" .
+
+<https://w3id.org/kge-mn/tourism/metadata/dataset/standard-dataset> a dcat:Dataset ;
+    dct:creator md:team4-baasansuren,
+        md:team4-bilguun ;
+    dct:description "Cleaned and integrated data on Mongolian tourism from team data production, geoBoundaries, Natural Earth, Wikidata and OpenStreetMap: 14,350 records in 9 entity files."@en ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en>,
+        <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:publisher md:team4 ;
+    dct:rightsHolder md:team4 ;
+    dct:spatial <https://www.wikidata.org/entity/Q711> ;
+    dct:title "Mongolian Tourism Standard Dataset"@en ;
+    dcat:distribution [ a dcat:Distribution ;
+            dct:format "CSV, GeoJSON, JSON" ;
+            dcat:accessURL <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%202%20-%20Information%20Gathering/Team4_Standard_Dataset_v1.0> ;
+            dcat:byteSize "15525732"^^xsd:nonNegativeInteger ] ;
+    dcat:keyword "Mongolia"@en,
+        "accommodation"@en,
+        "administrative unit"@en,
+        "geographic feature"@en,
+        "tourism"@en,
+        "tourist attraction"@en ;
+    dcat:landingPage <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%202%20-%20Information%20Gathering/Team4_Standard_Dataset_v1.0> ;
+    dcat:theme "Tourism (society and territory)"@en ;
+    dcat:version "1.0" .
+
+<https://w3id.org/kge-mn/tourism/metadata/dataset/teleology> a dcat:Dataset ;
+    dct:creator md:team4-baasansuren,
+        md:team4-bilguun ;
+    dct:description "Teleology of the KG aligned to the UKC: 38 leaf ETypes, 14 object properties and 30 data properties, with English and Mongolian labels."@en ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en>,
+        <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:publisher md:team4 ;
+    dct:rightsHolder md:team4 ;
+    dct:spatial <https://www.wikidata.org/entity/Q711> ;
+    dct:title "Mongolian Tourism Teleology v2"@en ;
+    dcat:distribution [ a dcat:Distribution ;
+            dct:format "OWL (RDF/XML), Turtle" ;
+            dcat:accessURL <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/teleology> ;
+            dcat:byteSize "540741"^^xsd:nonNegativeInteger ] ;
+    dcat:keyword "EType"@en,
+        "OWL"@en,
+        "UKC"@en,
+        "ontology"@en,
+        "teleology"@en ;
+    dcat:landingPage <https://github.com/BilguunBek0207/kg-2026-team4/tree/main/Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/teleology> ;
+    dcat:theme "Tourism (society and territory)"@en ;
+    dcat:version "2.0" .
+
+md:team4-baasansuren a foaf:Person ;
+    rdfs:comment "Project Manager, Data Scientist"@en ;
+    foaf:familyName "D." ;
+    foaf:givenName "Baasansuren" ;
+    foaf:name "Baasansuren D." .
+
+md:team4-bilguun a foaf:Person ;
+    rdfs:comment "Domain Expert, Knowledge Engineer"@en ;
+    foaf:givenName "Bilguun" ;
+    foaf:homepage <https://github.com/BilguunBek0207> ;
+    foaf:name "Bilguun" .
+
+md:team4 a foaf:Organization ;
+    foaf:member md:team4-baasansuren,
+        md:team4-bilguun ;
+    foaf:name "KGE-MN 2025, Team 4" .
+

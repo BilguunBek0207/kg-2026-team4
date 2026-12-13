@@ -1,0 +1,8 @@
+dataset,row,entity,field,old_value,new_value,reason
+placeandresort.csv,13,Secret of Ongi / Khongor Camp,province_name / name_geographic_feature,Umnugovi / Khongoryn Els,dundgovi / Ongi Monastery,"Secret of Ongi camp is beside Ongi Monastery (Saikhan-Ovoo soum, Dundgovi), not Khongoryn Els (Ömnögovi)"
+placeandresort.csv,21,Tsenkher Hot Spring Resort,province_name / name_geographic_feature,Uvurkhangai / Orkhon Valley & Waterfall,arkhangai / Tsenkher Hot Spring,"Tsenkher hot spring is in Tsenkher soum, Arkhangai - not Övörkhangai/Orkhon Valley"
+placeandresort.csv,all,all,phone,phone,phone_unverified,Phone numbers have no recorded source; moved to phone_unverified until checked
+placeandresort.csv,all,all,open_season,'May - Oct' text,open_month / close_month (1-12),Machine-readable season
+placeandresort.csv,all,all,accommodation_type,12 free-text labels,controlled accommodation_type + original as subtype,Controlled vocabulary
+placeandresort.csv,all,all,structure,accommodation + feature in one row,split into destinations.csv and accommodations.csv (near_destination_id link),One file per entity type (normalisation)
+placeandresort.csv,-,DST-TTERELJVALL,province_id,MN-047,"MN-1 (spatial, kept for review)",Destination point falls in a different province polygon than stated by the team (area spans a border) - verify

@@ -1,0 +1,27 @@
+\section{Metadata Definition}\label{sec:metadata}
+To make our resources easy to find and to reuse, we described them with the iTelos metadata schema of the course, which has three parts: \emph{People}, \emph{Project} and \emph{Dataset}. The metadata are in the folder \texttt{Metadata} of the project repository (\url{https://github.com/BilguunBek0207/kg-2026-team4}) in two forms: the metadata sheet \texttt{Team4\_Metadata.xlsx}, with one column per attribute of the schema (\texttt{ds:...}), and the same information in RDF (\texttt{Team4\_Metadata.ttl}, 200 triples), written with standard vocabularies: DCAT and Dublin Core for the catalogue and the datasets, VoID for the size of the KG, and FOAF for people and the project. The sizes and counts in the metadata are computed from the files by a script (\texttt{build\_metadata.py}), so they stay correct when the KG is built again.
+
+\subsection{People and project metadata}
+\emph{People}: the two members of Team~4, Baasansuren~D. (Project Manager, Data Scientist) and Bilguun (Domain Expert, Knowledge Engineer), with name, nationality, affiliation and role. \emph{Project}: the title (\kgname), the URL of the repository, the type \emph{Knowledge Resource Generation}, the description, start and end dates (2026-11-04 to 2026-12-13), the coordinator (the Project Manager), the inputs (team data production, geoBoundaries, Natural Earth, Wikidata, OpenStreetMap, GeoNames, the UKC and schema.org) and the outputs (the six datasets of Table~\ref{tab:md-datasets}).
+
+\subsection{Dataset metadata}
+Table~\ref{tab:md-datasets} lists the resources that the project produced, one for each layer of iTelos: language (Phase~3), knowledge (Phases~4 and~5) and data (Phases~2 and~5). For each of them the metadata give name, description, version, URL, licence, keywords, publisher, creators, owner, natural languages (English and Mongolian), level, size, publication date, domain (tourism, \emph{society and territory}) and file format. The datasets that contain OpenStreetMap data use the Open Database License (ODbL~1.0), because OSM data are shared under ODbL and derived databases must keep it; the language and knowledge resources, which we wrote ourselves, use CC~BY-SA~4.0.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{|l|l|c|l|l|r|}
+\hline
+\rowcolor[HTML]{1F3864} \color{white}\textbf{Dataset} & \color{white}\textbf{Phase} & \color{white}\textbf{Version} & \color{white}\textbf{Format} & \color{white}\textbf{Licence} & \color{white}\textbf{Size} \\ \hline
+Mongolian Tourism Standard Dataset & Phase 2 & 1.0 & CSV, GeoJSON, JSON & ODbL 1.0 & 15.5\,MB \\ \hline
+Mongolian Tourism Language Resource & Phase 3 & 1.0 & Excel (xlsx), SKOS Turtle, CSV & CC BY-SA 4.0 & 0.1\,MB \\ \hline
+Mongolian Tourism Teleology v2 & Phase 4 / 5 & 2.0 & OWL (RDF/XML), Turtle & CC BY-SA 4.0 & 0.5\,MB \\ \hline
+Mongolian Tourism Aligned Datasets & Phase 4 / 5 & 1.0 & CSV & ODbL 1.0 & 1.5\,MB \\ \hline
+Mongolian Tourism Karma Mapping Model & Phase 5 & 1.0 & R2RML (Turtle) & CC BY-SA 4.0 & 3.1\,MB \\ \hline
+Mongolian Tourism Knowledge Graph & Phase 5 & 1.0 & RDF Turtle, N-Triples & ODbL 1.0 & 6.8\,MB \\ \hline
+\end{tabular}
+\caption{Datasets described in the metadata}
+\label{tab:md-datasets}
+\end{table}
+
+\subsection{Project repository}
+All the outputs of the project are in the public GitHub repository \url{https://github.com/BilguunBek0207/kg-2026-team4}, which follows the structure of the course template: one folder per phase (\texttt{Phase 1 - Purpose Formalization} to \texttt{Phase 5 - Data Definition}), with the resources, the scripts that produced them and a \texttt{README}, and the folders \texttt{Metadata}, \texttt{Evaluation} and \texttt{Documentation} (the project report). The final KG is \texttt{Phase 5 - Data Definition/Team4\_Phase5\_KG/kg/Team4\_Tourism\_KG.ttl}.

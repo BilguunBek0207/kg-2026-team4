@@ -1,0 +1,64 @@
+% Purpose ER model in IDEF1X-style notation (revised in Phase 2).
+% Requires: \usepackage{tikz} \usetikzlibrary{positioning,shapes.multipart,arrows.meta,calc}
+\begin{tikzpicture}[
+  font=\scriptsize,
+  ent/.style={rectangle split, rectangle split parts=2, draw, thick, text width=4.1cm, align=left,
+              inner sep=3pt, rectangle split part fill={#1,white}},
+  weak/.style={ent=#1, rounded corners=6pt},
+  title/.style={font=\footnotesize\bfseries, anchor=south, inner sep=2pt},
+  rel/.style={draw, thick, -{Circle[length=5pt]}},
+  nid/.style={rel, dashed},
+  new/.style={draw=red!70!black, very thick},
+  lab/.style={font=\scriptsize\itshape, fill=white, inner sep=1pt, align=center},
+]
+\def\x{6.15}
+% ---------------- row 1
+\node[ent=Contextual] (TR) at (0,0) {\textbf{route\_id}: string
+  \nodepart{two} name: string\\ duration\_days: integer\\ start\_unit\_id (FK): string\\ operator: string};
+\node[weak=Contextual] (RS) at (\x,0) {\textbf{route\_id} (FK): string\\ \textbf{stop\_order}: integer
+  \nodepart{two} day\_number: integer\\ attraction\_id (FK): string};
+\node[ent=Core] (TA) at (2*\x,0) {\textbf{attraction\_id}: string
+  \nodepart{two} name: string\\ attraction\_type: string\\ description: string\\ latitude, longitude: decimal\\
+  entrance\_fee: decimal\\ located\_in\_unit\_id (FK)\\ situated\_at\_feature\_id (FK)};
+% ---------------- row 2
+\node[ent=Contextual] (SP) at (0,-5.6) {\textbf{service\_id}: string
+  \nodepart{two} name: string\\ service\_type: string\\ opening\_hours: string\\ latitude, longitude: decimal\\
+  phone: string\\ located\_in\_unit\_id (FK)};
+\node[ent=Common] (AU) at (\x,-5.6) {\textbf{unit\_id}: string
+  \nodepart{two} name: string\\ level: string\\ code: string\\ area\_km2: decimal\\ part\_of\_unit\_id (FK)};
+\node[ent=Common] (GF) at (2*\x,-5.6) {\textbf{feature\_id}: string
+  \nodepart{two} name: string\\ feature\_type: string\\ latitude, longitude: decimal\\ elevation\_m: decimal\\
+  located\_in\_unit\_id (FK)};
+% ---------------- row 3
+\node[ent=Core] (AC) at (0,-11.2) {\textbf{accommodation\_id}: string
+  \nodepart{two} name: string\\ accommodation\_type: string\\ capacity: integer\\ latitude, longitude: decimal\\
+  phone: string\\ open\_season: string\\ located\_in\_unit\_id (FK)};
+\node[weak=Contextual] (AO) at (\x,-11.2) {\textbf{accommodation\_id} (FK)\\ \textbf{activity\_id} (FK)\\ \textbf{season}: string
+  \nodepart{two} price: decimal\\ currency: string\\ duration\_hours: decimal\\ feature\_id (FK)};
+\node[ent=Core] (AV) at (2*\x,-11.2) {\textbf{activity\_id}: string
+  \nodepart{two} name: string\\ activity\_category: string};
+% titles
+\foreach \n/\t in {TR/TourRoute, RS/RouteStop, TA/TouristAttraction, SP/ServicePoint, AU/AdministrativeUnit,
+                   GF/GeographicFeature, AC/Accommodation, AO/ActivityOffer, AV/Activity}
+  \node[title] at (\n.north) {\t};
+% ---------------- relationships (filled circle = "many" end; solid = identifying, dashed = non-identifying)
+\draw[rel] (TR.east) -- node[lab, above]{consists of\\1:N} (RS.west |- TR.east);
+\draw[nid] (TA.west |- RS.two north) -- node[lab, below]{is visited at\\1:N} (RS.east |- RS.two north);
+\draw[nid, new] (AU.north west) -- node[lab, sloped, above]{starts at (N:1)} (TR.south east);
+\draw[nid] (AU.north east) -- node[lab, sloped, above]{is located in (N:1)} (TA.south west);
+\draw[nid] ($(GF.north east)+(-0.5,0)$) -- node[lab, left]{is situated at\\(N:1)} ($(GF.north east |- TA.south)+(-0.5,0)$);
+\draw[nid] (AU.west) -- node[lab, above]{is located in\\(N:1)} (SP.east |- AU.west);
+\draw[nid] (AU.east) -- node[lab, above]{is located in\\(N:1)} (GF.west |- AU.east);
+\draw[nid] (AU.south west) -- node[lab, sloped, above]{is located in (N:1)} (AC.north east);
+\draw[rel] (AC.east |- AO.text split) -- node[lab, above]{provides\\1:N} (AO.west |- AO.text split);
+\draw[rel] (AV.west |- AO.text split) -- node[lab, above]{is offered as\\1:N} (AO.east |- AO.text split);
+\draw[nid, new] (GF.south west) -- node[lab, sloped, below, pos=0.45]{takes place at (N:1)} (AO.north east);
+\draw[nid] (AU.south) .. controls +(0,-1.1) and +(1.2,-0.8) .. node[lab, below, pos=0.5]{is part of (N:1)} (AU.south east);
+% legend
+\node[anchor=north west, font=\scriptsize, align=left] at ($(AC.south west)+(0,-0.35)$) {%
+  \tikz\fill[Common] (0,0) rectangle (0.3,0.2); Common \quad
+  \tikz\fill[Core] (0,0) rectangle (0.3,0.2); Core \quad
+  \tikz\fill[Contextual] (0,0) rectangle (0.3,0.2); Contextual \quad
+  \textbf{bold} = primary key \quad rounded box = weak entity \quad
+  {\color{red!70!black}\textbf{red}} = relationship added in Phase 2 (CQ3, CQ7)};
+\end{tikzpicture}

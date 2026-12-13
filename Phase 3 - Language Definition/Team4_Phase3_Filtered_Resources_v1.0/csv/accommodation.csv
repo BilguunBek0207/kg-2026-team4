@@ -1,0 +1,1269 @@
+accommodation_id,name,accommodation_type,type_concept_id,capacity,latitude,longitude,phone,open_season,located_in_unit_id,listed_near_attraction_id,verified,source,source_id,name_mn
+ACC-00001,Toilogt Eco Ger Camp,Tourist Camp,UKC-15520,120,50.65533,100.25363,,05-10,SUM-003,ATR-0001,False,Team (manual),placeandresort.csv:row2,
+ACC-00002,Nature's Door Camp,Resort,UKC-45585,90,,,,06-09,SUM-003,ATR-0001,False,Team (manual),placeandresort.csv:row3,
+ACC-00003,Ashihai Resort,Resort,UKC-45585,80,,,,01-12,MN-041,ATR-0001,False,Team (manual),placeandresort.csv:row4,
+ACC-00004,Blue Pearl Ger Camp,Tourist Camp,UKC-15520,60,,,,05-09,SUM-003,ATR-0001,False,Team (manual),placeandresort.csv:row5,
+ACC-00005,Khuvsgul Eco Tour Camp,Tourist Camp,UKC-15520,75,,,,06-10,MN-041,ATR-0001,False,Team (manual),placeandresort.csv:row6,
+ACC-00006,Terelj Hotel & Spa,Resort,UKC-45585,150,,,,01-12,MN-047,ATR-0002,False,Team (manual),placeandresort.csv:row7,
+ACC-00007,Terelj Lodge Camp,Tourist Camp,UKC-15520,110,,,,05-10,MN-047,ATR-0002,False,Team (manual),placeandresort.csv:row8,
+ACC-00008,Terelj Bumban Tour Camp,Tourist Camp,UKC-15520,100,,,,05-10,MN-047,ATR-0002,False,Team (manual),placeandresort.csv:row9,
+ACC-00009,Red Rock Resort,Resort,UKC-45585,130,,,,01-12,MN-047,ATR-0002,False,Team (manual),placeandresort.csv:row10,
+ACC-00010,Mirage Terelj Resort,Tourist Camp,UKC-15520,85,,,,05-09,MN-047,ATR-0002,False,Team (manual),placeandresort.csv:row11,
+ACC-00011,Gobi Anar Ger Camp,Tourist Camp,UKC-15520,70,43.82376,102.39096,,05-10,SUM-246,ATR-0003,False,Team (manual),placeandresort.csv:row12,
+ACC-00012,Secret of Ongi / Khongor Camp,Tourist Camp,UKC-15520,80,45.33466,104.0088,,05-10,SUM-238,ATR-0004,False,Team (manual),placeandresort.csv:row13,
+ACC-00013,Gobi Erdene Camp,Tourist Camp,UKC-15520,65,43.82123,102.33122,,05-10,SUM-246,ATR-0003,False,Team (manual),placeandresort.csv:row14,
+ACC-00014,Gobi Discovery 2 Camp,Tourist Camp,UKC-15520,90,43.77494,102.33888,,05-10,SUM-246,ATR-0003,False,Team (manual),placeandresort.csv:row15,
+ACC-00015,Khongor Sand Dunes Lodge,Resort,UKC-45585,50,,,,05-10,MN-053,ATR-0003,False,Team (manual),placeandresort.csv:row16,
+ACC-00016,Anar Tourist Camp,Tourist Camp,UKC-15520,108,,,,05-09,MN-055,ATR-0005,False,Team (manual),placeandresort.csv:row17,
+ACC-00017,Urguu Tourist Camp,Tourist Camp,UKC-15520,138,,,,05-10,MN-055,ATR-0005,False,Team (manual),placeandresort.csv:row18,
+ACC-00018,Khaan Taij Camp,Resort,UKC-45585,120,,,,05-10,MN-055,ATR-0005,False,Team (manual),placeandresort.csv:row19,
+ACC-00019,Orkhon Waterfall Eco Camp,Tourist Camp,UKC-15520,55,,,,06-09,MN-055,ATR-0005,False,Team (manual),placeandresort.csv:row20,
+ACC-00020,Tsenkher Hot Spring Resort,Resort,UKC-45585,100,,,,01-12,MN-073,ATR-0006,False,Team (manual),placeandresort.csv:row21,
+ACC-00021,Terkhiin Tsagaan Nuur Camp,Tourist Camp,UKC-15520,70,,,,05-10,MN-073,ATR-0007,False,Team (manual),placeandresort.csv:row22,
+ACC-00022,Khorgo Crater Lodge,Lodge,UKC-19803,50,,,,06-09,MN-073,ATR-0007,False,Team (manual),placeandresort.csv:row23,
+ACC-00023,Maya Ger Camp,Tourist Camp,UKC-15520,60,,,,05-09,MN-073,ATR-0007,False,Team (manual),placeandresort.csv:row24,
+ACC-00024,White Lake Tour Camp,Tourist Camp,UKC-15520,80,,,,05-10,MN-073,ATR-0007,False,Team (manual),placeandresort.csv:row25,
+ACC-00025,Arkhangai Paradise Camp,Tourist Camp,UKC-15520,65,,,,05-09,MN-073,ATR-0007,False,Team (manual),placeandresort.csv:row26,
+ACC-00026,Altai Tavan Bogd Base Camp,Tourist Camp,UKC-15520,45,,,,06-09,MN-071,ATR-0008,False,Team (manual),placeandresort.csv:row27,
+ACC-00027,Khoton Lake Eco Camp,Tourist Camp,UKC-15520,40,,,,06-09,MN-071,ATR-0008,False,Team (manual),placeandresort.csv:row28,
+ACC-00028,Kazakh Eagle Hunter Lodge,Homestay,KGE25-4-0004,30,,,,05-10,MN-071,ATR-0008,False,Team (manual),placeandresort.csv:row29,
+ACC-00029,Bayan-Ölgii Mountain Resort,Resort,UKC-45585,50,,,,06-09,MN-071,ATR-0008,False,Team (manual),placeandresort.csv:row30,
+ACC-00030,Tavan Bogd Wilderness Camp,Tourist Camp,UKC-15520,35,,,,06-08,MN-071,ATR-0008,False,Team (manual),placeandresort.csv:row31,
+ACC-00031,Three Camel Lodge,Lodge,UKC-19803,70,43.97511,103.61701,,05-10,SUM-090,ATR-0009,False,Team (manual),placeandresort.csv:row32,
+ACC-00032,Bayanzag Ger Camp,Tourist Camp,UKC-15520,80,,,,05-10,MN-053,ATR-0009,False,Team (manual),placeandresort.csv:row33,
+ACC-00033,Mongolian Desert Camp,Tourist Camp,UKC-15520,60,,,,05-10,MN-053,ATR-0009,False,Team (manual),placeandresort.csv:row34,
+ACC-00034,Gobi Safari Camp,Tourist Camp,UKC-15520,75,,,,05-10,MN-053,ATR-0009,False,Team (manual),placeandresort.csv:row35,
+ACC-00035,Flaming Cliffs Eco Camp,Tourist Camp,UKC-15520,50,,,,05-10,MN-053,ATR-0009,False,Team (manual),placeandresort.csv:row36,
+ACC-00036,Hustai Ger Camp,Tourist Camp,UKC-15520,100,,,,01-12,MN-047,ATR-0010,False,Team (manual),placeandresort.csv:row37,
+ACC-00037,Takhi Eco Resort,Resort,UKC-45585,60,,,,05-10,MN-047,ATR-0010,False,Team (manual),placeandresort.csv:row38,
+ACC-00038,Wild Horse Camp,Tourist Camp,UKC-15520,50,,,,05-10,MN-047,ATR-0010,False,Team (manual),placeandresort.csv:row39,
+ACC-00039,Steppe Nomad Lodge,Lodge,UKC-19803,45,,,,05-09,MN-047,ATR-0010,False,Team (manual),placeandresort.csv:row40,
+ACC-00040,Hustai Valley Resort,Resort,UKC-45585,70,,,,05-10,MN-047,ATR-0010,False,Team (manual),placeandresort.csv:row41,
+ACC-00041,Tsagaan Suvarga Ger Camp,Tourist Camp,UKC-15520,65,,,,05-10,MN-059,ATR-0011,False,Team (manual),placeandresort.csv:row42,
+ACC-00042,White Stupa Tourist Lodge,Tourist Camp,UKC-15520,50,,,,05-10,MN-059,ATR-0011,False,Team (manual),placeandresort.csv:row43,
+ACC-00043,Gobi Sun Resort,Resort,UKC-45585,60,,,,05-10,MN-059,ATR-0011,False,Team (manual),placeandresort.csv:row44,
+ACC-00044,Dundgovi Eco Camp,Tourist Camp,UKC-15520,40,,,,05-09,MN-059,ATR-0011,False,Team (manual),placeandresort.csv:row45,
+ACC-00045,Stupa Horizon Camp,Tourist Camp,UKC-15520,55,,,,05-10,MN-059,ATR-0011,False,Team (manual),placeandresort.csv:row46,
+ACC-00046,Gobi Oasis Ger Camp,Tourist Camp,UKC-15520,80,43.61634,104.3217,,05-10,SUM-304,ATR-0012,False,Team (manual),placeandresort.csv:row47,
+ACC-00047,Yolyin Am Tour Camp,Tourist Camp,UKC-15520,70,,,,05-10,MN-053,ATR-0012,False,Team (manual),placeandresort.csv:row48,
+ACC-00048,Gurvansaikhan Eco Lodge,Lodge,UKC-19803,60,,,,05-10,MN-053,ATR-0012,False,Team (manual),placeandresort.csv:row49,
+ACC-00049,Vulture Gorge Ger Camp,Tourist Camp,UKC-15520,55,,,,05-10,MN-053,ATR-0012,False,Team (manual),placeandresort.csv:row50,
+ACC-00050,Gobi Mirage Lodge,Resort,UKC-45585,90,43.80991,103.90705,,05-10,SUM-090,ATR-0012,False,Team (manual),placeandresort.csv:row51,
+ACC-00051,Hotel Mongolia,Hotel,UKC-18979,,47.92417,107.14139,,,SUM-069,ATR-0181,True,Wikidata,Q2153941,Монгол шилтгээн
+ACC-00052,Ulaanbaatar Hotel,Hotel,UKC-18979,,47.9186,106.923,,,SUM-258,ATR-0182,True,Wikidata,Q10877907,Улаанбаатар зочид буудал
+ACC-00053,Chinggis Khaan Hotel,Hotel,UKC-18979,,47.9221,106.93461,,,SUM-069,ATR-0112,True,Wikidata,Q11074511,Чингис хаан зочид буудал
+ACC-00054,Mountain View Guest House,Hostel,UKC-18974,,49.6452,100.17499,,,SUM-195,ATR-0043,True,Wikidata,Q111117114,
+ACC-00055,Family Guesthouse Ger Camp,Hostel,UKC-18974,,47.20211,102.84329,,,SUM-305,ATR-0158,True,Wikidata,Q111125795,
+ACC-00056,Blue Sky,Hostel,UKC-18974,,47.91639,106.91861,,,SUM-258,ATR-0168,True,Wikidata,Q111120740,
+ACC-00057,Top Tour Guesthouse Mongolia,Hostel,UKC-18974,,47.92022,106.90751,,,SUM-116,ATR-0168,True,Wikidata,Q111120741,
+ACC-00058,UB Guesthouse & Hostel,Hostel,UKC-18974,,47.91958,106.91097,,,SUM-116,ATR-0168,True,Wikidata,Q111120742,
+ACC-00059,Mongolian Vision Tours,Hostel,UKC-18974,,47.91362,106.91284,,,SUM-258,ATR-0168,True,Wikidata,Q111120745,
+ACC-00060,Town Yard Hostel,Hostel,UKC-18974,,47.91997,106.89393,,,SUM-053,ATR-1212,True,Wikidata,Q111120746,
+ACC-00061,Nassan,Hostel,UKC-18974,,47.91789,106.91219,,,SUM-116,ATR-0168,True,Wikidata,Q111120747,
+ACC-00062,Mongolian Steppe Guesthouse,Hostel,UKC-18974,,47.91829,106.90627,,,SUM-116,ATR-0168,True,Wikidata,Q111120748,
+ACC-00063,Golden Gobi,Hostel,UKC-18974,,47.91767,106.90817,,,SUM-116,ATR-0168,True,Wikidata,Q111120749,
+ACC-00064,Okay Hostel,Hostel,UKC-18974,,47.91863,106.90513,,,SUM-116,ATR-0168,True,Wikidata,Q111120752,
+ACC-00065,Fair Mongol Travel Guesthouse,Hostel,UKC-18974,,47.91362,106.91284,,,SUM-258,ATR-0168,True,Wikidata,Q111120753,
+ACC-00066,Adventure Rider Mongolia,Hostel,UKC-18974,,47.91883,106.90563,,,SUM-116,ATR-0168,True,Wikidata,Q111120755,
+ACC-00067,The Corporate Hotel and Convention Centre,Hotel,UKC-18979,,47.90407,106.92233,,,SUM-299,ATR-1002,True,Wikidata,Q111235692,
+ACC-00068,Urgoo Boutique Hotel,Hotel,UKC-18979,,47.91985,106.91474,,,SUM-116,ATR-0168,True,Wikidata,Q111235693,
+ACC-00069,Shangri-La Ulaanbaatar,Hotel,UKC-18979,,47.91319,106.9204,,,SUM-258,ATR-0168,True,Wikidata,Q111235694,
+ACC-00070,The Blue Sky Hotel and Tower,Hotel,UKC-18979,,47.91675,106.91857,,,SUM-258,ATR-0168,True,Wikidata,Q111235695,
+ACC-00071,Springs Hotel Ulaanbaatar,Hotel,UKC-18979,,47.91542,106.92121,,,SUM-258,ATR-0168,True,Wikidata,Q111235696,
+ACC-00072,Bayangol Hotel,Hotel,UKC-18979,,47.91239,106.91392,,,SUM-258,ATR-0168,True,Wikidata,Q133310179,
+ACC-00073,UB Rainbow,Hostel,UKC-18974,,47.89125,106.90188,,,SUM-299,ATR-1002,True,Wikidata,Q111120743,
+ACC-00074,Travel Mongolia Guesthouse,Hostel,UKC-18974,,47.91367,106.9101,,,SUM-258,ATR-0168,True,Wikidata,Q111120744,
+ACC-00075,Majestic Gobi Tour and Guest House,Hostel,UKC-18974,,47.91161,106.91139,,,SUM-258,ATR-0168,True,Wikidata,Q111120750,
+ACC-00076,Khuvsgul Lake Hostel,Hostel,UKC-18974,,47.91926,106.9209,,,SUM-258,ATR-0182,True,Wikidata,Q111120739,
+ACC-00077,Sunpath Mongolia,Hostel,UKC-18974,,47.92484,106.91244,,,SUM-116,ATR-0182,True,Wikidata,Q111120756,
+ACC-00078,Puma Imperial Hotel,Hotel,UKC-18979,,47.9214,106.91948,,,SUM-258,ATR-0182,True,Wikidata,Q111235697,
+ACC-00079,Novotel Ulaanbaatar,Hotel,UKC-18979,,47.92654,106.91706,,,SUM-258,ATR-0182,True,Wikidata,Q111235698,
+ACC-00080,Best Western Premier Tuushin Hotel,Hotel,UKC-18979,,47.92045,106.92088,,,SUM-258,ATR-0182,True,Wikidata,Q111235699,
+ACC-00081,Hotel Nine Ulaanbaatar,Hotel,UKC-18979,,47.92039,106.92197,,,SUM-258,ATR-0182,True,Wikidata,Q111235700,
+ACC-00082,Ichmon Hotel,Hotel,UKC-18979,,47.92156,106.93609,,,SUM-069,ATR-0112,True,Wikidata,Q111235702,
+ACC-00083,Flower Hotel Ulaanbaatar,Hotel,UKC-18979,,47.92452,106.93842,,,SUM-069,ATR-1448,True,Wikidata,Q111235703,
+ACC-00084,Kempinski Hotel Khan Palace,Hotel,UKC-18979,,47.91982,106.94385,,,SUM-069,ATR-1448,True,Wikidata,Q111235706,
+ACC-00085,MBM Hotel,Hotel,UKC-18979,,49.47762,105.94092,,,SUM-130,ATR-0333,True,Wikidata,Q111235708,
+ACC-00086,Khatan Ugii Tourist camp,Tourist Camp,UKC-15520,,47.75181,102.7919,,,SUM-209,ATR-0434,True,OpenStreetMap,node/281265551,Хатан Өгийн жуулчны бааз
+ACC-00087,Өгий далай,Tourist Camp,UKC-15520,,47.75913,102.81345,,,SUM-209,ATR-0434,True,OpenStreetMap,node/281266891,Өгий Далай жуулчны бааз
+ACC-00088,Guru,Tourist Camp,UKC-15520,,47.8806,107.42725,,,SUM-200,ATR-1409,True,OpenStreetMap,node/478551696,
+ACC-00089,Khustai Resort,Resort,UKC-45585,,47.76424,105.87949,,,SUM-013,ATR-0010,True,OpenStreetMap,node/479096217,
+ACC-00090,Hoyor Zagal,Tourist Camp,UKC-15520,,47.32604,103.77429,,,SUM-229,ATR-0063,True,OpenStreetMap,node/479096348,
+ACC-00091,Saikhan Gobi,Tourist Camp,UKC-15520,,45.38552,103.97234,,,SUM-238,ATR-0004,True,OpenStreetMap,node/479789589,
+ACC-00092,Bayan Zag,Tourist Camp,UKC-15520,,44.17493,103.69723,,,SUM-090,ATR-0009,True,OpenStreetMap,node/480036489,
+ACC-00093,Ger Camp,Tourist Camp,UKC-15520,,43.79719,102.27255,,,SUM-246,ATR-0003,True,OpenStreetMap,node/480330943,
+ACC-00094,Ger Camp Khan Bogd,Tourist Camp,UKC-15520,,43.59421,104.03708,,,SUM-304,ATR-0012,True,OpenStreetMap,node/480677831,
+ACC-00095,HOTEL BAYANBURD MNT50000（No WiFi No shower No ENGLISH No restaurant ）,Hotel,UKC-18979,,47.19575,102.82933,,,SUM-305,ATR-0050,True,OpenStreetMap,node/499156584,
+ACC-00096,Bad ulsiit,Hotel,UKC-18979,,46.81251,102.04402,,,SUM-025,ATR-0005,True,OpenStreetMap,node/499160418,
+ACC-00097,Grand Hotel,Hotel,UKC-18979,,48.00362,91.64197,,,SUM-176,ATR-1179,True,OpenStreetMap,node/513788233,
+ACC-00098,Altan Zam,Hotel,UKC-18979,,47.36859,103.88844,,,SUM-229,ATR-0063,True,OpenStreetMap,node/725099960,Алтан Зам
+ACC-00099,Bichigt Khad,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.36611,103.81405,,,SUM-229,ATR-0063,True,OpenStreetMap,node/725102506,Бичигт Хад
+ACC-00100,Princess Camp,Tourist Camp,UKC-15520,,48.12394,107.596,,,SUM-147,ATR-0128,True,OpenStreetMap,node/884302826,
+ACC-00101,Taikhar tourist camp,Tourist Camp,UKC-15520,,47.59977,101.25513,,,SUM-172,,True,OpenStreetMap,node/884302920,Тайхар жуулчны бааз
+ACC-00102,Camp,Tourist Camp,UKC-15520,,47.12013,102.96311,,,SUM-305,ATR-0052,True,OpenStreetMap,node/884302990,
+ACC-00103,Bata's GH,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.65215,100.16789,,,SUM-195,ATR-0043,True,OpenStreetMap,node/959772129,
+ACC-00104,Continental Hotel,Hotel,UKC-18979,,47.9126,106.92483,,,SUM-258,ATR-0168,True,OpenStreetMap,node/1054352870,Континентал зочид буудал
+ACC-00105,Mr Gomez,Hostel,UKC-18974,,47.90967,106.88727,,,SUM-053,ATR-0095,True,OpenStreetMap,node/1091559065,
+ACC-00106,Chingesiin khuree,Tourist Camp,UKC-15520,,47.80871,106.83605,,,SUM-299,ATR-0813,True,OpenStreetMap,node/1193605235,
+ACC-00107,Peace Bridge,Hotel,UKC-18979,,47.90521,106.91031,,,SUM-299,ATR-1002,True,OpenStreetMap,node/1250012406,
+ACC-00108,Ger Camp,Tourist Camp,UKC-15520,,47.91288,107.44614,,,SUM-200,ATR-1409,True,OpenStreetMap,node/1390178895,
+ACC-00109,Ger Camp,Tourist Camp,UKC-15520,,47.93008,107.44393,,,SUM-200,ATR-1409,True,OpenStreetMap,node/1396877612,
+ACC-00110,Bogd Khan Ger Camp,Tourist Camp,UKC-15520,,47.86205,106.90336,,,SUM-299,ATR-1519,True,OpenStreetMap,node/1400358978,
+ACC-00111,Gurvan Nuur amralt,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.03354,111.65747,,,SUM-123,,True,OpenStreetMap,node/1426839117,Гурван Нуур амралт
+ACC-00112,Tsagaan Chuluut,Tourist Camp,UKC-15520,,49.21397,111.06496,,,SUM-123,,True,OpenStreetMap,node/1426874671,Цагаан Чулуут
+ACC-00113,Monrostur,Tourist Camp,UKC-15520,,51.42888,100.77748,,,SUM-303,ATR-0001,True,OpenStreetMap,node/1448937375,Монростур
+ACC-00114,Ice Camp,Tourist Camp,UKC-15520,,48.47247,107.12739,,,SUM-029,,True,OpenStreetMap,node/1548953344,
+ACC-00115,Tsetsegma Hostel,Hostel,UKC-18974,,48.41623,106.94946,,,SUM-029,,True,OpenStreetMap,node/1548955400,
+ACC-00116,White House,Hotel,UKC-18979,,47.91633,106.89304,,,SUM-053,ATR-1214,True,OpenStreetMap,node/1679319306,
+ACC-00117,Ger Camp,Tourist Camp,UKC-15520,,50.59188,100.17767,,,SUM-003,ATR-0001,True,OpenStreetMap,node/1839060990,
+ACC-00118,Ger Camp,Tourist Camp,UKC-15520,,47.87794,107.25362,,,SUM-069,ATR-0854,True,OpenStreetMap,node/1848897815,
+ACC-00119,Ger Camp,Tourist Camp,UKC-15520,,47.4796,101.42227,,,SUM-149,ATR-1385,True,OpenStreetMap,node/1849651121,
+ACC-00120,Berts Ger Camp,Tourist Camp,UKC-15520,,47.98278,107.48776,,,SUM-147,ATR-0002,True,OpenStreetMap,node/2078135171,
+ACC-00121,Juulchin,Tourist Camp,UKC-15520,,44.57821,105.81508,,,SUM-214,ATR-0011,True,OpenStreetMap,node/2091966742,
+ACC-00122,Khong-Kong 3ochid Buudal,Hotel,UKC-18979,,47.91308,106.8501,,,SUM-255,ATR-1406,True,OpenStreetMap,node/2279531975,Хонг-Kонг 3очид Буудал
+ACC-00123,Edelweiss Hotel,Hotel,UKC-18979,,47.91511,106.92828,,,SUM-258,ATR-0112,True,OpenStreetMap,node/2280822233,
+ACC-00124,"""Negdelchin (zoogiin gazar, buudal)""",Hotel,UKC-18979,,47.9181,106.93431,,,SUM-069,ATR-0112,True,OpenStreetMap,node/2280863660,"""Нэгдэлчин (зоогийн газар, буудал)"""
+ACC-00125,Sentii zochid buudal,Hotel,UKC-18979,,47.91038,106.81443,,,SUM-255,ATR-0274,True,OpenStreetMap,node/2285497046,Сэнтий зочид буудал
+ACC-00126,Miraj,Hotel,UKC-18979,,47.91529,106.8179,,,SUM-255,ATR-0274,True,OpenStreetMap,node/2285517571,Мираж
+ACC-00127,Ganzam,Hotel,UKC-18979,,47.91233,106.88889,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2286563005,
+ACC-00128,Derver Nuur Zochid Buudal,Hotel,UKC-18979,,47.91104,106.88829,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2286569380,Дэрвэр Нуур Зочид Буудал
+ACC-00129,Khabu,Hotel,UKC-18979,,47.91111,106.88719,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2286666352,Хабу
+ACC-00130,LG Guesthouse,Hotel,UKC-18979,,47.90976,106.89197,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2286678744,
+ACC-00131,Green,Hotel,UKC-18979,,47.90985,106.8919,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2286680332,
+ACC-00132,Evergreen Hotel,Hotel,UKC-18979,,47.90991,106.89293,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2286680333,
+ACC-00133,Window Hotel,Hotel,UKC-18979,,47.91052,106.8931,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2286683547,
+ACC-00134,Genius,Hotel,UKC-18979,,47.91007,106.88547,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2286685794,
+ACC-00135,LION Hotel,Hotel,UKC-18979,,47.91006,106.88474,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2286685795,
+ACC-00136,Narantuul zochid buudal,Hotel,UKC-18979,,47.91557,106.89613,,,SUM-116,ATR-1214,True,OpenStreetMap,node/2313041294,Нарантуул зочид буудал
+ACC-00137,Richland zochid buudal,Hotel,UKC-18979,,47.47431,101.45926,,,SUM-149,ATR-1114,True,OpenStreetMap,node/2315416086,Ричланд зочид буудал
+ACC-00138,Sunder buudal,Hotel,UKC-18979,,47.47485,101.45756,,,SUM-149,ATR-1114,True,OpenStreetMap,node/2315416090,Сүндэр буудал
+ACC-00139,Mandal,Hotel,UKC-18979,,45.7683,106.27425,,,SUM-235,ATR-1388,True,OpenStreetMap,node/2315757091,Мандал
+ACC-00140,Ger Camp,Tourist Camp,UKC-15520,,47.36655,103.81421,,,SUM-229,ATR-0063,True,OpenStreetMap,node/2317052588,
+ACC-00141,Khunnu,Hotel,UKC-18979,,47.93012,106.93071,,,SUM-258,ATR-0112,True,OpenStreetMap,node/2317188335,Хүннү
+ACC-00142,Ender dov,Tourist Camp,UKC-15520,,47.6834,106.88279,,,SUM-244,ATR-0175,True,OpenStreetMap,node/2318496911,
+ACC-00143,Juulchinii Baaz,Tourist Camp,UKC-15520,,44.57506,105.64554,,,SUM-214,ATR-0011,True,OpenStreetMap,node/2319695944,
+ACC-00144,Soyombo,Hotel,UKC-18979,,47.9263,106.91448,,,SUM-258,ATR-0182,True,OpenStreetMap,node/2321491012,Соёмбо
+ACC-00145,Amarbayasgalant,Hotel,UKC-18979,,47.91515,106.92768,,,SUM-258,ATR-0182,True,OpenStreetMap,node/2321610215,Амарбаясгалант
+ACC-00146,Margad dem buudal,Hotel,UKC-18979,,47.89822,106.89406,,,SUM-299,ATR-1002,True,OpenStreetMap,node/2321695680,Маргад дэм буудал
+ACC-00147,Jiguur grand zochid buudal,Hotel,UKC-18979,,47.90912,106.90892,,,SUM-258,ATR-1002,True,OpenStreetMap,node/2321710139,Жигүүр гранд зочид буудал
+ACC-00148,Dream Hotel,Hotel,UKC-18979,,47.923,106.91175,,,SUM-116,ATR-0168,True,OpenStreetMap,node/2321753375,
+ACC-00149,Lotus Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.92431,106.91243,,,SUM-116,ATR-0182,True,OpenStreetMap,node/2321753377,
+ACC-00150,Berendo Playstion Club,Hotel,UKC-18979,,47.91712,106.90867,,,SUM-116,ATR-0168,True,OpenStreetMap,node/2321857820,Berendo Playstion Club
+ACC-00151,Golden Gobi Guesthouse,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91759,106.90824,,,SUM-116,ATR-0168,True,OpenStreetMap,node/2321857839,
+ACC-00152,Green Steppe Guesthouse,Hotel,UKC-18979,,47.91754,106.90844,,,SUM-116,ATR-0168,True,OpenStreetMap,node/2321857845,
+ACC-00153,Zolo Hotel,Hotel,UKC-18979,,47.909,106.89966,,,SUM-258,ATR-1002,True,OpenStreetMap,node/2321950641,
+ACC-00154,Olympic Hotel,Hotel,UKC-18979,,47.92417,106.86626,,,SUM-053,ATR-1406,True,OpenStreetMap,node/2321984710,
+ACC-00155,Erkhes Odod,Hotel,UKC-18979,,47.92376,106.86596,,,SUM-053,ATR-1406,True,OpenStreetMap,node/2321984721,Эрхэс Одод
+ACC-00156,Altai Buudal,Hotel,UKC-18979,,47.92392,106.86611,,,SUM-053,ATR-1406,True,OpenStreetMap,node/2321984726,Алтай Буудал
+ACC-00157,Royal Hotel Ulaanbaatar,Hotel,UKC-18979,,47.91432,106.86699,,,SUM-053,ATR-1406,True,OpenStreetMap,node/2322020772,
+ACC-00158,New West Hotel,Hotel,UKC-18979,,47.91401,106.862,,,SUM-053,ATR-1406,True,OpenStreetMap,node/2322020774,
+ACC-00159,Nukht Hotel and Resort,Resort,UKC-45585,,47.82567,106.85624,,,SUM-299,ATR-0813,True,OpenStreetMap,node/2326555637,
+ACC-00160,Corporate Hotel & Resort,Resort,UKC-45585,,47.82807,106.85073,,,SUM-299,ATR-0813,True,OpenStreetMap,node/2326555638,
+ACC-00161,Bolorjin zochid buudal,Hotel,UKC-18979,,47.7422,96.84206,,,SUM-290,ATR-1375,True,OpenStreetMap,node/2328889290,Болоржин зочид буудал
+ACC-00162,Russia hotel,Hotel,UKC-18979,,49.4856,105.93668,,,SUM-130,ATR-0333,True,OpenStreetMap,node/2339282758,Орос зочид буудал
+ACC-00163,angiin camp,Tourist Camp,UKC-15520,,48.58226,110.69204,,,SUM-071,,True,OpenStreetMap,node/2345431676,
+ACC-00164,City resort,Resort,UKC-45585,,47.8141,107.33539,,,SUM-200,ATR-0854,True,OpenStreetMap,node/2347399434,
+ACC-00165,Ekh baigali tourist camp,Tourist Camp,UKC-15520,,47.60139,101.25915,,,SUM-172,,True,OpenStreetMap,node/2355595096,Эх байгаль жуулчны бааз
+ACC-00166,Gyaltai suvlal,Tourist Camp,UKC-15520,,49.41641,104.45777,,,SUM-302,,True,OpenStreetMap,node/2377107754,
+ACC-00167,Khetsuu khad,Tourist Camp,UKC-15520,,49.03322,93.47911,,,SUM-332,,True,OpenStreetMap,node/2387139579,Хэцүү хад
+ACC-00168,Khanui juulchinii baaz,Tourist Camp,UKC-15520,,48.94655,102.12881,,,SUM-031,,True,OpenStreetMap,node/2392813909,
+ACC-00169,Ger Camp,Tourist Camp,UKC-15520,,50.59274,100.18217,,,SUM-003,ATR-0001,True,OpenStreetMap,node/2395755126,
+ACC-00170,Khalzan uuliin rashaan,Tourist Camp,UKC-15520,,45.81269,108.59438,,,SUM-124,ATR-0216,True,OpenStreetMap,node/2399973097,
+ACC-00171,Garage 24,Tourist Camp,UKC-15520,,50.45628,100.16607,,,SUM-003,ATR-0001,True,OpenStreetMap,node/2474045138,
+ACC-00172,New World Plaza Hotel,Hotel,UKC-18979,,47.93162,106.92396,,,SUM-258,ATR-0112,True,OpenStreetMap,node/2480164761,
+ACC-00173,Aero Hotel,Hotel,UKC-18979,,47.85679,106.75977,,,SUM-299,ATR-1440,True,OpenStreetMap,node/2489051882,
+ACC-00174,Michelle,Hotel,UKC-18979,,47.92265,106.92614,,,SUM-258,ATR-0112,True,OpenStreetMap,node/2503479944,
+ACC-00175,PARK HOTEL,Hotel,UKC-18979,,47.92133,106.95306,,,SUM-069,ATR-1448,True,OpenStreetMap,node/2513545658,
+ACC-00176,Sunpath Hostel,Hostel,UKC-18974,,47.92465,106.91266,,,SUM-116,ATR-0182,True,OpenStreetMap,node/2515152844,
+ACC-00177,Zochid buudal,Hotel,UKC-18979,,47.92683,106.92001,,,SUM-258,ATR-0112,True,OpenStreetMap,node/2520527193,Зочид буудал
+ACC-00178,Guide Hotel,Hotel,UKC-18979,,47.92702,106.91888,,,SUM-258,ATR-0182,True,OpenStreetMap,node/2521832295,
+ACC-00179,Tuul Riverside Lodge,Tourist Camp,UKC-15520,,47.88519,107.23736,,,SUM-069,ATR-0854,True,OpenStreetMap,node/2910412828,
+ACC-00180,Spring Hotel,Hotel,UKC-18979,,47.91563,106.92146,,,SUM-258,ATR-0168,True,OpenStreetMap,node/2962776846,Спринг зочид буудал
+ACC-00181,Toto,Hotel,UKC-18979,,47.91416,106.87808,,,SUM-053,ATR-0095,True,OpenStreetMap,node/2988992207,
+ACC-00182,Gaya's Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.18781,102.83851,,,SUM-305,ATR-0017,True,OpenStreetMap,node/3070287955,
+ACC-00183,Delphin,Hotel,UKC-18979,,50.31929,106.49422,,,SUM-009,,True,OpenStreetMap,node/3279662852,Дельфин
+ACC-00184,Angel Hotel,Hotel,UKC-18979,,47.91662,106.89794,,,SUM-116,ATR-1214,True,OpenStreetMap,node/3279711195,
+ACC-00185,Tha Spa by Gobi,Hotel,UKC-18979,,47.92158,106.86253,,,SUM-053,ATR-1406,True,OpenStreetMap,node/3279726162,
+ACC-00186,Chandman,Hotel,UKC-18979,,47.90896,106.95222,,,SUM-069,ATR-0090,True,OpenStreetMap,node/3279728970,Чандмань
+ACC-00187,Serebryanyi bereg,Lodge,UKC-19803,,51.48289,100.68162,,,SUM-303,ATR-0001,True,OpenStreetMap,node/3461488897,Серебряный берег
+ACC-00188,Last Frontier,Lodge,UKC-19803,,51.5129,100.64902,,,SUM-303,ATR-0001,True,OpenStreetMap,node/3461488905,
+ACC-00189,Reindeer guesthouse,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.9114,106.89081,,,SUM-053,ATR-0095,True,OpenStreetMap,node/3478779128,
+ACC-00190,Ancient,Tourist Camp,UKC-15520,,50.52168,100.39732,,,SUM-115,ATR-0001,True,OpenStreetMap,node/3535240732,Ancient
+ACC-00191,Ohota tour,Lodge,UKC-19803,,51.48386,100.67871,,,SUM-303,ATR-0001,True,OpenStreetMap,node/3674503882,
+ACC-00192,Zerkalo gor,Lodge,UKC-19803,,51.51214,100.65154,,,SUM-303,ATR-0001,True,OpenStreetMap,node/3674503904,Зеркало гор
+ACC-00193,Barbaris,Lodge,UKC-19803,,51.50433,100.65912,,,SUM-303,ATR-0001,True,OpenStreetMap,node/3674511327,Барбарис
+ACC-00194,New Stars,Hotel,UKC-18979,,46.18428,100.69549,,,SUM-066,,True,OpenStreetMap,node/3729169179,
+ACC-00195,Kharaa zochid buudal,Hotel,UKC-18979,,46.2645,102.778,,,SUM-014,ATR-0058,True,OpenStreetMap,node/3729355181,Хараа зочид буудал
+ACC-00196,Duman Hotel,Hotel,UKC-18979,,48.96578,89.96785,,,SUM-210,ATR-1551,True,OpenStreetMap,node/3732491827,
+ACC-00197,VOYAGE Hotel,Hotel,UKC-18979,,47.90972,106.8936,,,SUM-053,ATR-0095,True,OpenStreetMap,node/3838650302,
+ACC-00198,Hotel VOYAGE 2,Hotel,UKC-18979,,47.92666,106.91183,,,SUM-116,ATR-0182,True,OpenStreetMap,node/3838652583,
+ACC-00199,Ar Mongol Travel,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.9155,106.91722,,,SUM-258,ATR-0168,True,OpenStreetMap,node/3846184685,
+ACC-00200,Majestic,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91147,106.91154,,,SUM-258,ATR-0168,True,OpenStreetMap,node/3886158489,
+ACC-00201,Mongoliona Vision Tours,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.9137,106.9129,,,SUM-258,ATR-0168,True,OpenStreetMap,node/3886158491,
+ACC-00202,Corporate zochid buudal,Hotel,UKC-18979,,47.90391,106.92262,,,SUM-299,ATR-1002,True,OpenStreetMap,node/3887076523,Corporate зочид буудал
+ACC-00203,Eco star,Hotel,UKC-18979,,47.92012,106.92608,,,SUM-258,ATR-0112,True,OpenStreetMap,node/3891276698,
+ACC-00204,Ag 3ochid Buudal,Hotel,UKC-18979,,47.91171,106.84488,,,SUM-053,ATR-1406,True,OpenStreetMap,node/3893407297,Агь 3очид Буудал
+ACC-00205,Dekor zochid buudal,Hotel,UKC-18979,,47.91424,106.8793,,,SUM-053,ATR-0095,True,OpenStreetMap,node/3893530549,Декор зочид буудал
+ACC-00206,Munkhkhaan,Hotel,UKC-18979,,47.91105,106.88033,,,SUM-053,ATR-0095,True,OpenStreetMap,node/3894619156,Мөнххаан
+ACC-00207,Temujin,Hotel,UKC-18979,,45.76465,106.27859,,,SUM-235,ATR-1388,True,OpenStreetMap,node/3894623634,Тэмүжин
+ACC-00208,Seoul hotel,Hotel,UKC-18979,,47.91641,106.9017,,,SUM-116,ATR-1214,True,OpenStreetMap,node/3894651586,
+ACC-00209,New World Hotel,Hotel,UKC-18979,,47.70919,106.95136,,,SUM-339,ATR-0175,True,OpenStreetMap,node/3894703843,
+ACC-00210,Erkhes,Hotel,UKC-18979,,47.92527,106.87752,,,SUM-053,ATR-0169,True,OpenStreetMap,node/3894786451,Эрхэс
+ACC-00211,Ska,Hotel,UKC-18979,,47.9228,106.88676,,,SUM-053,ATR-0074,True,OpenStreetMap,node/3894812016,Ска
+ACC-00212,Ramada,Hotel,UKC-18979,,47.91543,106.89187,,,SUM-053,ATR-1214,True,OpenStreetMap,node/3896062563,
+ACC-00213,Bigweiser 3ochid Buudal,Hotel,UKC-18979,,47.91674,106.84227,,,SUM-255,ATR-1406,True,OpenStreetMap,node/3897040248,Bigweiser 3очид Буудал
+ACC-00214,Urguut,Hotel,UKC-18979,,47.66951,102.55077,,,SUM-209,ATR-1077,True,OpenStreetMap,node/3897532249,Өргөөт
+ACC-00215,liberty zochid buudal,Hotel,UKC-18979,,47.92262,106.86468,,,SUM-053,ATR-1406,True,OpenStreetMap,node/3899215593,liberty зочид буудал
+ACC-00216,ace zochid buudal,Hotel,UKC-18979,,47.92211,106.86566,,,SUM-053,ATR-1406,True,OpenStreetMap,node/3899223043,ace зочид буудал
+ACC-00217,Sky Hotel,Hotel,UKC-18979,,47.92276,106.88656,,,SUM-053,ATR-0074,True,OpenStreetMap,node/3900071748,
+ACC-00218,Idre Tour & Hostel in Mongolia,Hotel,UKC-18979,,47.91089,106.89446,,,SUM-053,ATR-1214,True,OpenStreetMap,node/3900866676,
+ACC-00219,Tengis buudal,Hotel,UKC-18979,,47.99346,91.63401,,,SUM-176,ATR-1179,True,OpenStreetMap,node/3900920182,Тэнгис буудал
+ACC-00220,Tsambagarav buudal,Hotel,UKC-18979,,48.00206,91.6343,,,SUM-176,ATR-1179,True,OpenStreetMap,node/3900927287,Цамбагарав буудал
+ACC-00221,Boorj buudal,Hotel,UKC-18979,,48.00314,91.63457,,,SUM-176,ATR-1179,True,OpenStreetMap,node/3900930845,Боорж буудал
+ACC-00222,Taigam tal zochid buudal,Hotel,UKC-18979,,46.37234,96.25038,,,SUM-327,,True,OpenStreetMap,node/3900945552,Тайгам тал зочид буудал
+ACC-00223,goodoin zuslan,Tourist Camp,UKC-15520,,48.04297,106.92388,,,SUM-258,ATR-1446,True,OpenStreetMap,node/3900953442,
+ACC-00224,Dugan khad,Hotel,UKC-18979,,46.37564,96.26037,,,SUM-327,,True,OpenStreetMap,node/3900976352,Дуган хад
+ACC-00225,JDL zochid buudal,Hotel,UKC-18979,,47.91213,106.85124,,,SUM-053,ATR-1406,True,OpenStreetMap,node/3901016937,JDL зочид буудал
+ACC-00226,Nomado Boutique Hotel,Hotel,UKC-18979,,47.91852,106.89139,,,SUM-053,ATR-1212,True,OpenStreetMap,node/3901159355,
+ACC-00227,Sansar Hotel,Hotel,UKC-18979,,47.92371,106.93923,,,SUM-069,ATR-1448,True,OpenStreetMap,node/3901539875,
+ACC-00228,Ale khaus,Hotel,UKC-18979,,47.92219,106.88906,,,SUM-053,ATR-0074,True,OpenStreetMap,node/3902492869,Алэ хаус
+ACC-00229,Miami hotel,Hotel,UKC-18979,,47.91506,106.90103,,,SUM-258,ATR-1214,True,OpenStreetMap,node/3902498943,
+ACC-00230,Ger buliin,Hotel,UKC-18979,,47.91543,106.9337,,,SUM-069,ATR-0112,True,OpenStreetMap,node/3902611310,Гэр бүлийн
+ACC-00231,Darkhan Zochid buudal,Hotel,UKC-18979,,49.46981,105.96297,,,SUM-130,ATR-0333,True,OpenStreetMap,node/3902627027,Дархан Зочид буудал
+ACC-00232,White house,Hotel,UKC-18979,,47.91818,106.8899,,,SUM-053,ATR-1214,True,OpenStreetMap,node/3906206275,
+ACC-00233,Sansar Khairkhan zochid buudal,Hotel,UKC-18979,,46.35611,108.36648,,,SUM-257,ATR-0486,True,OpenStreetMap,node/3910677829,Сансар Хайрхан зочид буудал
+ACC-00234,Bayanmongol zochid buudal,Hotel,UKC-18979,,49.4732,105.95541,,,SUM-130,ATR-0333,True,OpenStreetMap,node/3912566102,Баянмонгол зочид буудал
+ACC-00235,Ulzii,Hotel,UKC-18979,,47.91537,106.9357,,,SUM-069,ATR-1448,True,OpenStreetMap,node/3913872282,Өлзий
+ACC-00236,"""Naranbulag buudal, restoran""",Hotel,UKC-18979,,47.90999,106.87729,,,SUM-053,ATR-0095,True,OpenStreetMap,node/3913898086,"""Наранбулаг буудал, ресторан"""
+ACC-00237,Sod 3ochid Buudal,Hotel,UKC-18979,,47.91321,106.86682,,,SUM-053,ATR-1406,True,OpenStreetMap,node/3913970910,Сод 3очид Буудал
+ACC-00238,tawan od,Hotel,UKC-18979,,49.99078,92.06459,,,SUM-264,ATR-0787,True,OpenStreetMap,node/3914827061,
+ACC-00239,Chandman KhKhK,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91532,106.91615,,,SUM-258,ATR-0168,True,OpenStreetMap,node/3931556475,Чандмань ХХК
+ACC-00240,Altai konstrakshn,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91452,106.91513,,,SUM-258,ATR-0168,True,OpenStreetMap,node/3931560966,Алтай констракшн
+ACC-00241,Tumen tuv,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91034,106.91222,,,SUM-258,ATR-0168,True,OpenStreetMap,node/3931575158,Түмэн төв
+ACC-00242,Blue Sky Tower,Hotel,UKC-18979,,47.91656,106.9186,,,SUM-258,ATR-0168,True,OpenStreetMap,node/3931577157,Блю скай товер
+ACC-00243,Baga toiruu 23 bair,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.9258,106.91959,,,SUM-258,ATR-0182,True,OpenStreetMap,node/3931645758,Бага тойруу 23 байр
+ACC-00244,Nisora,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.92484,106.93544,,,SUM-069,ATR-0112,True,OpenStreetMap,node/3931659767,
+ACC-00245,Khugun Khan,Tourist Camp,UKC-15520,,47.40732,103.67244,,,SUM-229,ATR-1477,True,OpenStreetMap,node/3964977866,
+ACC-00246,Ger Camp,Tourist Camp,UKC-15520,,47.42654,103.7233,,,SUM-229,ATR-1476,True,OpenStreetMap,node/3964977867,
+ACC-00247,Ger Camp,Tourist Camp,UKC-15520,,47.4442,103.74084,,,SUM-229,ATR-1476,True,OpenStreetMap,node/3964977868,
+ACC-00248,Natianal circue,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.9112,106.90757,,,SUM-258,ATR-0168,True,OpenStreetMap,node/4029405289,
+ACC-00249,B PLAN,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91375,106.90573,,,SUM-258,ATR-0168,True,OpenStreetMap,node/4029417389,
+ACC-00250,Saihan Solongos ger ahui,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91779,106.9071,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4029423590,
+ACC-00251,NTN,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91779,106.90848,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4029423591,
+ACC-00252,25-r TV,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91918,106.90398,,,SUM-116,ATR-0083,True,OpenStreetMap,node/4029426990,
+ACC-00253,Lion D'Or,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91309,106.90341,,,SUM-258,ATR-1214,True,OpenStreetMap,node/4029426994,
+ACC-00254,oriflama,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91135,106.9088,,,SUM-258,ATR-0168,True,OpenStreetMap,node/4029438991,
+ACC-00255,Grandlux Restaurant,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91854,106.90695,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4029445797,
+ACC-00256,MINII DELGUUR,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91269,106.90477,,,SUM-258,ATR-0168,True,OpenStreetMap,node/4029445990,МИНИЙ ДЭЛГҮҮР
+ACC-00257,new tokyo,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91956,106.91105,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4029447189,
+ACC-00258,Mongol savhi collection,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91751,106.90711,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4029447192,
+ACC-00259,MERCURY DALAI EEJ,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91206,106.9046,,,SUM-258,ATR-1214,True,OpenStreetMap,node/4029449989,MERCURY ДАЛАЙ ЭЭЖ
+ACC-00260,Yamato dinning,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91786,106.90891,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4029449992,
+ACC-00261,PUBLIC HOUSE PADDY'S,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91271,106.90572,,,SUM-258,ATR-0168,True,OpenStreetMap,node/4029450589,
+ACC-00262,Rich korean food,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91714,106.90721,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4029453289,
+ACC-00263,FIL HAUS korean restaurant,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91839,106.90699,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4029461389,
+ACC-00264,Bluemon,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.9223,106.92187,,,SUM-258,ATR-0182,True,OpenStreetMap,node/4029474089,
+ACC-00265,Selenge tsainy gazar,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.92033,106.90666,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4029480889,Сэлэнгэ цайны газар
+ACC-00266,Shangri-La Oulan-Bator,Hotel,UKC-18979,,47.91301,106.92014,,,SUM-258,ATR-0168,True,OpenStreetMap,node/4065302989,Шангри-Ла зочид буудал
+ACC-00267,J Hotel,Hotel,UKC-18979,,47.91385,106.9296,,,SUM-258,ATR-0112,True,OpenStreetMap,node/4173664737,
+ACC-00268,Zaya Hostel,Hotel,UKC-18979,,47.91707,106.90166,,,SUM-116,ATR-0083,True,OpenStreetMap,node/4175052989,Заяа
+ACC-00269,zuslan ar gunt,Tourist Camp,UKC-15520,,48.08979,106.76252,,,SUM-255,ATR-1004,True,OpenStreetMap,node/4200278892,
+ACC-00270,Khadat Villa,Tourist Camp,UKC-15520,,48.05778,107.02849,,,SUM-258,ATR-1446,True,OpenStreetMap,node/4222196295,
+ACC-00271,Gan-oyu Guesthouse,Hostel,UKC-18974,,49.63752,100.15884,,,SUM-195,ATR-0043,True,OpenStreetMap,node/4225072595,
+ACC-00272,Pu akh,Tourist Camp,UKC-15520,,48.7768,102.46096,,,SUM-237,,True,OpenStreetMap,node/4239026389,
+ACC-00273,Sara,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.64414,100.19143,,,SUM-195,ATR-0043,True,OpenStreetMap,node/4243874189,
+ACC-00274,Bmg Telecom camp,Tourist Camp,UKC-15520,,43.70006,105.44133,,,SUM-121,,True,OpenStreetMap,node/4257302489,
+ACC-00275,Achit Nuur HOTEL,Hotel,UKC-18979,,49.98351,92.06065,,,SUM-264,ATR-0787,True,OpenStreetMap,node/4262341289,Ачит Нуур HOTEL
+ACC-00276,La petite marmotte,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.92864,106.91581,,,SUM-258,ATR-0182,True,OpenStreetMap,node/4274725593,
+ACC-00277,Saraa's Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.6442,100.19146,,,SUM-195,ATR-0043,True,OpenStreetMap,node/4274757290,
+ACC-00278,345 ~r bair,Hostel,UKC-18974,,46.26445,102.78538,,,SUM-014,ATR-0058,True,OpenStreetMap,node/4275837818,345 ~р байр
+ACC-00279,Monkhsuuri Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.19664,102.85525,,,SUM-305,ATR-0017,True,OpenStreetMap,node/4278409695,
+ACC-00280,KhANGAMJIIN 24,Hostel,UKC-18974,,46.26403,102.77665,,,SUM-014,ATR-0058,True,OpenStreetMap,node/4279365793,ХАНГАМЖИЙН 24
+ACC-00281,Tavan bogd base camp,Tourist Camp,UKC-15520,,49.14997,87.94296,,,SUM-289,ATR-0008,True,OpenStreetMap,node/4281789190,
+ACC-00282,khizil jar,Tourist Camp,UKC-15520,,47.92009,90.0389,,,SUM-006,,True,OpenStreetMap,node/4281990998,
+ACC-00283,Bosgo khairkhan,Tourist Camp,UKC-15520,,47.48542,106.44718,,,SUM-008,,True,OpenStreetMap,node/4286848109,Босго хайрхан
+ACC-00284,moskva ger,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.9128,106.82732,,,SUM-255,ATR-0274,True,OpenStreetMap,node/4289740689,
+ACC-00285,Grand hotel,Hotel,UKC-18979,,49.98859,92.06493,,,SUM-264,ATR-0787,True,OpenStreetMap,node/4290498696,
+ACC-00286,Altan Shar Zam Buudal. Hotel. market,Hotel,UKC-18979,,46.26947,102.79485,,,SUM-014,ATR-0058,True,OpenStreetMap,node/4292873989,Алтан Шар Зам Буудал. Hotel. market
+ACC-00287,40 Ail oron suuts,Hostel,UKC-18974,,46.2647,102.78495,,,SUM-014,ATR-0058,True,OpenStreetMap,node/4292874189,40 Айл орон сууц
+ACC-00288,Tsuurait gol khkhk,Hostel,UKC-18974,,46.26023,102.78037,,,SUM-014,ATR-0058,True,OpenStreetMap,node/4292874289,Цуурайт гол ххк
+ACC-00289,Hotel Gobi & Supermarket,Hotel,UKC-18979,,43.19666,107.19345,,,SUM-300,ATR-0173,True,OpenStreetMap,node/4293461898,
+ACC-00290,Bulgan Hotel,Hotel,UKC-18979,,48.81495,103.52993,,,SUM-086,,True,OpenStreetMap,node/4293473629,
+ACC-00291,Undrantuuv Hotel,Hotel,UKC-18979,,44.08067,106.87016,,,SUM-189,,True,OpenStreetMap,node/4293481094,
+ACC-00292,Tsetsii,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,43.71959,105.568,,,SUM-121,,True,OpenStreetMap,node/4293551691,Цэций
+ACC-00293,Chinggis hotel,Hotel,UKC-18979,,49.98186,92.06612,,,SUM-264,ATR-0787,True,OpenStreetMap,node/4294058892,Чингис зочид буудал
+ACC-00294,Tsevegmaa Camp,Tourist Camp,UKC-15520,,47.88524,107.38959,,,SUM-200,ATR-1409,True,OpenStreetMap,node/4294760095,Цэвэгмаа жуулчны бааз
+ACC-00295,aavyn nutag,Tourist Camp,UKC-15520,,47.94835,99.9384,,,SUM-301,,True,OpenStreetMap,node/4296400112,аавын нутаг
+ACC-00296,khar zurkhnii khukh nuur,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.79164,108.5776,,,SUM-112,,True,OpenStreetMap,node/4301677691,
+ACC-00297,Platinum Hotel,Hotel,UKC-18979,,47.91671,106.92694,,,SUM-258,ATR-0112,True,OpenStreetMap,node/4301810090,
+ACC-00298,Torlogt Camp,Tourist Camp,UKC-15520,,48.15852,106.38186,,,SUM-045,,True,OpenStreetMap,node/4301856989,Торлогт жуулчны бааз
+ACC-00299,Ger camp,Tourist Camp,UKC-15520,,47.03594,102.0848,,,SUM-111,ATR-1456,True,OpenStreetMap,node/4303400791,
+ACC-00300,Ger camp,Tourist Camp,UKC-15520,,48.20667,99.84688,,,SUM-265,ATR-0007,True,OpenStreetMap,node/4303422493,
+ACC-00301,Ger camp,Tourist Camp,UKC-15520,,48.20044,99.84829,,,SUM-265,ATR-0007,True,OpenStreetMap,node/4303463489,
+ACC-00302,Ger camp,Tourist Camp,UKC-15520,,47.03833,102.08422,,,SUM-111,ATR-1456,True,OpenStreetMap,node/4303463490,
+ACC-00303,Top Tours Guesthouse,Hostel,UKC-18974,,47.92001,106.90739,,,SUM-116,ATR-0168,True,OpenStreetMap,node/4306709189,
+ACC-00304,Tengis,Tourist Camp,UKC-15520,,51.47081,99.02784,,,SUM-231,,True,OpenStreetMap,node/4307136899,
+ACC-00305,ecovoyage,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91694,106.89717,,,SUM-116,ATR-1214,True,OpenStreetMap,node/4307166290,
+ACC-00306,tsenher mandal,Tourist Camp,UKC-15520,,48.01705,108.94507,,,SUM-112,,True,OpenStreetMap,node/4308247490,
+ACC-00307,Base Camp,Tourist Camp,UKC-15520,,49.15002,87.94308,,,SUM-289,ATR-0008,True,OpenStreetMap,node/4314041691,
+ACC-00308,corporate UB-room,Hotel,UKC-18979,,47.90356,106.92275,,,SUM-299,ATR-0090,True,OpenStreetMap,node/4316563593,
+ACC-00309,Munkh-Tenger,Tourist Camp,UKC-15520,,47.19091,102.79434,,,SUM-305,ATR-0050,True,OpenStreetMap,node/4317693201,
+ACC-00310,Tunba,Tourist Camp,UKC-15520,,48.34026,88.80385,,,SUM-233,,True,OpenStreetMap,node/4321102741,Тунба
+ACC-00311,Shumek,Tourist Camp,UKC-15520,,48.39958,88.8658,,,SUM-233,,True,OpenStreetMap,node/4321120199,
+ACC-00312,Shegirtai,Tourist Camp,UKC-15520,,47.87697,90.49045,,,SUM-140,,True,OpenStreetMap,node/4321143997,
+ACC-00313,Zagas barih,Tourist Camp,UKC-15520,,47.78548,102.73439,,,SUM-209,ATR-0434,True,OpenStreetMap,node/4323198290,
+ACC-00314,Atlantis Zochid buudal,Hotel,UKC-18979,,47.90195,106.9019,,,SUM-299,ATR-1002,True,OpenStreetMap,node/4324593290,Atlantis Зочид буудал
+ACC-00315,Tsagaan Nuur,Hotel,UKC-18979,,48.15702,99.88374,,,SUM-265,ATR-0007,True,OpenStreetMap,node/4324684193,Цагаан Нуур
+ACC-00316,Tenkhelg Hotel,Hotel,UKC-18979,,49.63827,100.16486,,,SUM-195,ATR-0043,True,OpenStreetMap,node/4325314008,
+ACC-00317,Gobi Sands,Hotel,UKC-18979,,43.57412,104.4296,,,SUM-125,,True,OpenStreetMap,node/4325314094,
+ACC-00318,Bayan Govi,Hotel,UKC-18979,,43.57561,104.43549,,,SUM-125,,True,OpenStreetMap,node/4325335290,
+ACC-00319,Family guesthouse and gers,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.20818,102.81906,,,SUM-305,ATR-0050,True,OpenStreetMap,node/4327594390,
+ACC-00320,Tunkhel,Tourist Camp,UKC-15520,,48.63077,106.75315,,,SUM-186,,True,OpenStreetMap,node/4335024494,
+ACC-00321,Haruul zangi,Tourist Camp,UKC-15520,,50.71659,100.2494,,,SUM-003,ATR-0001,True,OpenStreetMap,node/4335068290,
+ACC-00322,five hills training center,Tourist Camp,UKC-15520,,47.83207,106.37304,,,SUM-008,ATR-0910,True,OpenStreetMap,node/4336847791,
+ACC-00323,Sektor,Tourist Camp,UKC-15520,,47.76938,102.72061,,,SUM-209,ATR-0434,True,OpenStreetMap,node/4337134189,
+ACC-00324,Uvs tour,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.10413,92.35308,,,SUM-264,,True,OpenStreetMap,node/4340814391,
+ACC-00325,Uvs nuur,Tourist Camp,UKC-15520,,50.11885,92.39148,,,SUM-264,,True,OpenStreetMap,node/4340834389,
+ACC-00326,TOSK,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.97741,92.07766,,,SUM-264,ATR-0787,True,OpenStreetMap,node/4342760789,ТОСК
+ACC-00327,Delgerkhangai zochid buudal,Hotel,UKC-18979,,47.53526,100.22503,,,SUM-119,,True,OpenStreetMap,node/4344398290,Дэлгэрхангай зочид буудал
+ACC-00328,khorgo,Hotel,UKC-18979,,48.15275,99.89821,,,SUM-265,ATR-0007,True,OpenStreetMap,node/4345344093,
+ACC-00329,Baigal,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.63633,100.17991,,,SUM-195,ATR-0043,True,OpenStreetMap,node/4349423593,
+ACC-00330,Huljiin burd,Tourist Camp,UKC-15520,,46.84543,109.31358,,,SUM-058,,True,OpenStreetMap,node/4349741904,
+ACC-00331,Shine Anagaah Uhaan Biostants,Tourist Camp,UKC-15520,,47.99655,108.96918,,,SUM-112,,True,OpenStreetMap,node/4349794892,
+ACC-00332,Enkh zuslan,Tourist Camp,UKC-15520,,48.03238,114.24084,,,SUM-063,,True,OpenStreetMap,node/4351749879,Энх зуслан
+ACC-00333,DBEKhS TUKhK-iin Saam suvilal,Resort,UKC-45585,,48.1003,114.67235,,,SUM-167,ATR-1472,True,OpenStreetMap,node/4351774998,ДБЭХС ТӨХК-ийн Саам сувилал
+ACC-00334,Dulguun Kherlen amraltyn gazar,Resort,UKC-45585,,48.19413,114.81519,,,SUM-117,,True,OpenStreetMap,node/4351820234,Дөлгөөн Хэрлэн амралтын газар
+ACC-00335,Coembo restaurant hotel,Hotel,UKC-18979,,46.19306,100.7183,,,SUM-066,,True,OpenStreetMap,node/4353120607,
+ACC-00336,Baigal,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.63582,100.18215,,,SUM-195,ATR-0043,True,OpenStreetMap,node/4353309190,
+ACC-00337,Talbiun Ger Camp,Tourist Camp,UKC-15520,,46.89933,102.41308,,,SUM-320,ATR-1478,True,OpenStreetMap,node/4361017189,Талбиун гэр бааз
+ACC-00338,Ulziit Tourist Camp,Tourist Camp,UKC-15520,,49.12677,99.5695,,,SUM-251,,True,OpenStreetMap,node/4361513592,
+ACC-00339,Mongolian Gobi Luxury Tourist Camp,Tourist Camp,UKC-15520,,44.13047,103.70234,,,SUM-090,ATR-0009,True,OpenStreetMap,node/4380078819,
+ACC-00340,Bulgan Haus Resort,Resort,UKC-45585,,48.82621,103.51423,,,SUM-086,,True,OpenStreetMap,node/4385251590,Булган Хаус
+ACC-00341,chachirtyn guurnuud,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.99057,103.25671,,,SUM-083,,True,OpenStreetMap,node/4385253991,
+ACC-00342,Magic Rock Tourists Camp,Hotel,UKC-18979,,47.86674,107.38813,,,SUM-200,ATR-0854,True,OpenStreetMap,node/4396900391,
+ACC-00343,Mini gobi,Tourist Camp,UKC-15520,,47.31623,103.7155,,,SUM-229,ATR-0200,True,OpenStreetMap,node/4396920689,
+ACC-00344,Zaamar,Lodge,UKC-19803,,48.19971,104.76673,,,SUM-329,,True,OpenStreetMap,node/4396931089,Заамар
+ACC-00345,Khiimori,Hotel,UKC-18979,,47.89713,106.89649,,,SUM-299,ATR-1002,True,OpenStreetMap,node/4397629391,Хийморь
+ACC-00346,Camp1 *Mongolia,Tourist Camp,UKC-15520,,48.48555,90.54549,,,SUM-274,,True,OpenStreetMap,node/4397748589,
+ACC-00347,Camping Mongolia Ii,Tourist Camp,UKC-15520,,46.88236,93.82605,,,SUM-128,ATR-1267,True,OpenStreetMap,node/4397748689,
+ACC-00348,Camping Mongolia III,Tourist Camp,UKC-15520,,45.83434,98.22616,,,SUM-134,,True,OpenStreetMap,node/4397748789,
+ACC-00349,Altanbulag,Hotel,UKC-18979,,50.32071,106.49435,,,SUM-009,,True,OpenStreetMap,node/4403821389,Алтанбулаг
+ACC-00350,BATA's Guesthouse,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.65102,100.16714,,,SUM-195,ATR-0043,True,OpenStreetMap,node/4406387989,BATA's Guesthouse
+ACC-00351,4-r tsetserleg,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.24,106.19124,,,SUM-259,,True,OpenStreetMap,node/4416245392,Миний гэр
+ACC-00352,"""khuigan, khovd gol""",Tourist Camp,UKC-15520,,49.31928,90.70336,,,SUM-315,,True,OpenStreetMap,node/4417402405,"""хуйган, ховд гол"""
+ACC-00353,khuigan,Tourist Camp,UKC-15520,,49.32127,90.69023,,,SUM-010,,True,OpenStreetMap,node/4417432089,хуйган
+ACC-00354,Time Hotel,Hotel,UKC-18979,,46.26419,102.77485,,,SUM-014,ATR-0058,True,OpenStreetMap,node/4421308590,
+ACC-00355,starmart,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.49034,109.45831,,,SUM-180,,True,OpenStreetMap,node/4422013589,
+ACC-00356,uubulan,Tourist Camp,UKC-15520,,47.84172,107.55057,,,SUM-200,ATR-1409,True,OpenStreetMap,node/4427269592,уубулан
+ACC-00357,Nuts,Tourist Camp,UKC-15520,,48.02281,107.14532,,,SUM-069,,True,OpenStreetMap,node/4432465092,Самар
+ACC-00358,Khevtertein Ar Teleg,Tourist Camp,UKC-15520,,51.56409,99.24171,,,SUM-100,,True,OpenStreetMap,node/4436295492,Хэвтэртэйн Ар Тэлэг
+ACC-00359,Fishing camp,Tourist Camp,UKC-15520,,51.07169,99.28725,,,SUM-231,,True,OpenStreetMap,node/4436296290,Загасчдын бааз
+ACC-00360,Uglugch Wall Eco Lodge,Tourist Camp,UKC-15520,,48.38485,110.17585,,,SUM-028,ATR-0136,True,OpenStreetMap,node/4436386189,Өглөгчий Хэрэм Бааз
+ACC-00361,Khogrog,Tourist Camp,UKC-15520,,51.56268,99.42519,,,SUM-231,,True,OpenStreetMap,node/4436386289,Хогорог
+ACC-00362,Lkagva's summer ground,Tourist Camp,UKC-15520,,47.26707,103.65925,,,SUM-306,ATR-0200,True,OpenStreetMap,node/4436386790,Лхагва ахын зуслан
+ACC-00363,Base Camp Malchen peak,Tourist Camp,UKC-15520,,49.1499,87.9432,,,SUM-289,ATR-0008,True,OpenStreetMap,node/4438893589,
+ACC-00364,Captain's Cabin,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.4605,100.17519,,,SUM-003,ATR-0001,True,OpenStreetMap,node/4448618894,
+ACC-00365,Numrugiin zastav,Tourist Camp,UKC-15520,,47.41664,119.32119,,,SUM-297,,True,OpenStreetMap,node/4450389994,Нөмрөгийн застав
+ACC-00366,Buir lake complex resort,Tourist Camp,UKC-15520,,47.80927,117.88214,,,SUM-297,,True,OpenStreetMap,node/4452690184,Буйр Лэйк Комплекс Резорт
+ACC-00367,chuxag,Hotel,UKC-18979,,47.92222,106.81267,,,SUM-255,ATR-0274,True,OpenStreetMap,node/4453417290,чухаг
+ACC-00368,suvdan sondor hotkhon,Hotel,UKC-18979,,47.91681,106.95131,,,SUM-069,ATR-1448,True,OpenStreetMap,node/4453417389,сувдан сондор хотхон
+ACC-00369,63 bair,Hotel,UKC-18979,,47.91823,106.98193,,,SUM-069,ATR-0181,True,OpenStreetMap,node/4453417489,Манай гэр 😍
+ACC-00370,Zorigoo's Ger camp,Tourist Camp,UKC-15520,,44.54836,105.66344,,,SUM-214,ATR-0011,True,OpenStreetMap,node/4456002589,Zorigoo's Ger camp
+ACC-00371,Televiziin khashaa,Tourist Camp,UKC-15520,,47.93286,106.88982,,,SUM-116,ATR-1003,True,OpenStreetMap,node/4465780891,Телевизийн хашаа
+ACC-00372,Nyamsvren's ger camp,Tourist Camp,UKC-15520,,43.79412,102.20251,,,SUM-246,ATR-0003,True,OpenStreetMap,node/4469598010,Nyamsvren's ger camp
+ACC-00373,BOR KhUDAG BG SUM UNTs BAG,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,45.89384,103.04663,,,SUM-051,,True,OpenStreetMap,node/4474554892,БОР ХУДАГ БГ СУМ ӨНЦ БАГ
+ACC-00374,DAGNALTAIN DERS BG SUM  bag,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,45.91907,103.14918,,,SUM-051,,True,OpenStreetMap,node/4474573789,ДАГНАЛТАЙН ДЭРС БГ СУМ  баг
+ACC-00376,Paradise,Hotel,UKC-18979,,47.85119,106.66161,,,SUM-299,ATR-0748,True,OpenStreetMap,node/4492578792,Paradise
+ACC-00377,Khovd hotel,Hotel,UKC-18979,,48.00462,91.64208,,,SUM-176,ATR-1179,True,OpenStreetMap,node/4501559152,
+ACC-00378,Dotuur bair,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.59553,101.20633,,,SUM-172,,True,OpenStreetMap,node/4502450992,Дотуур байр
+ACC-00379,Bidnii bairlaj bui gazar,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.4851,101.35765,,,SUM-089,ATR-1385,True,OpenStreetMap,node/4502450994,Бидний байрлаж буй газар
+ACC-00380,Peanuts,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.48338,101.35836,,,SUM-089,ATR-1385,True,OpenStreetMap,node/4502450995,Самарны газар
+ACC-00381,ail,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.21548,100.6904,,,SUM-172,,True,OpenStreetMap,node/4502450996,ail
+ACC-00382,ail,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.2602,100.76444,,,SUM-172,,True,OpenStreetMap,node/4502513392,ail
+ACC-00383,Inner Center,Hotel,UKC-18979,,47.92002,106.90315,,,SUM-116,ATR-0083,True,OpenStreetMap,node/4504642597,Дотно төв
+ACC-00384,Anand Khujirt,Hotel,UKC-18979,,46.90078,102.7747,,,SUM-320,,True,OpenStreetMap,node/4504741385,
+ACC-00385,Vear Balley Adventures Tour Company and Ger Camp,Tourist Camp,UKC-15520,,48.96867,89.89859,,,SUM-210,ATR-1551,True,OpenStreetMap,node/4508750990,Bear Valley -Аялал Жуулчлалын Компани (Гэр Бааз)
+ACC-00386,Elstei,Tourist Camp,UKC-15520,,43.02091,108.53849,,,SUM-307,,True,OpenStreetMap,node/4530508689,Элстэй уурхай
+ACC-00387,Hanui rashaan,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.94635,102.1245,,,SUM-031,,True,OpenStreetMap,node/4531933389,Хануй рашаан
+ACC-00388,Buuveit Camp,Tourist Camp,UKC-15520,,47.87717,107.47055,,,SUM-200,ATR-1409,True,OpenStreetMap,node/4535259747,
+ACC-00389,Tamir Wellness Tourist Camp,Tourist Camp,UKC-15520,,47.85638,107.44129,,,SUM-200,ATR-1409,True,OpenStreetMap,node/4536694191,
+ACC-00390,Ankha's vip tour,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.92774,106.92839,,,SUM-258,ATR-0112,True,OpenStreetMap,node/4548950093,
+ACC-00391,Skai buudal,Hotel,UKC-18979,,49.48035,105.94162,,,SUM-130,ATR-0333,True,OpenStreetMap,node/4602267193,Скай буудал
+ACC-00392,Mongolian Altai Mountain Range Protected Area,Hotel,UKC-18979,,48.51567,88.88436,,,SUM-289,,True,OpenStreetMap,node/4608397590,Монгол Алтайн Нурууны Тусгай Хамгаалалттай Газар Нутаг
+ACC-00393,Mungun zam,Tourist Camp,UKC-15520,,48.27996,108.62254,,,SUM-192,,True,OpenStreetMap,node/4614006189,Мөнгөн зам
+ACC-00394,ONONGIIN HALUUN RASHAAN,Tourist Camp,UKC-15520,,48.95544,109.01046,,,SUM-216,,True,OpenStreetMap,node/4614041989,ОНОНГИЙН ХАЛУУН РАШААН
+ACC-00395,baby sky сувилал,Resort,UKC-45585,,48.13461,106.41805,,,SUM-255,,True,OpenStreetMap,node/4620727190,
+ACC-00396,Ugalzat,Hotel,UKC-18979,,47.34441,104.48824,,,SUM-155,,True,OpenStreetMap,node/4621650489,Угалзат
+ACC-00397,Open 2026,Hotel,UKC-18979,,47.33855,104.47088,,,SUM-155,,True,OpenStreetMap,node/4621666791,
+ACC-00398,Ger,Tourist Camp,UKC-15520,,47.31027,103.64932,,,SUM-229,ATR-0200,True,OpenStreetMap,node/4629154689,
+ACC-00399,Ikh Khorum,Hotel,UKC-18979,,47.19635,102.82393,,,SUM-305,ATR-0050,True,OpenStreetMap,node/4634034989,
+ACC-00400,Bulgan zochid buudal,Hotel,UKC-18979,,47.47757,101.4543,,,SUM-149,ATR-1114,True,OpenStreetMap,node/4661347898,Булган зочид буудал
+ACC-00401,dugui khagarsan,Tourist Camp,UKC-15520,,47.60216,108.68372,,,SUM-112,,True,OpenStreetMap,node/4676412094,дугуй хагарсан
+ACC-00402,Ovoonii enger,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.74499,107.00331,,,SUM-069,ATR-0175,True,OpenStreetMap,node/4676539689,Овооны энгэр
+ACC-00403,Manzushir,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.75901,106.99726,,,SUM-069,ATR-0175,True,OpenStreetMap,node/4676539889,Манзушир
+ACC-00404,Daqiun Tamsag Petrochina,Tourist Camp,UKC-15520,,46.95317,116.26383,,,SUM-191,,True,OpenStreetMap,node/4694980890,Дачин Тамсаг Петрочайна компани 19р талбай
+ACC-00405,Minj,Hotel,UKC-18979,,48.00275,91.64168,,,SUM-176,ATR-1179,True,OpenStreetMap,node/4702981589,
+ACC-00406,Mongolian Secret History Complex,Hotel,UKC-18979,,48.52431,106.06708,,,SUM-178,ATR-1588,True,OpenStreetMap,node/4703987590,
+ACC-00407,Galaa,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.77643,108.36655,,,SUM-019,ATR-1523,True,OpenStreetMap,node/4730432323,Галаа
+ACC-00408,Tsagaan urguu,Tourist Camp,UKC-15520,,48.09151,106.79336,,,SUM-255,ATR-1004,True,OpenStreetMap,node/4740989821,Цагаан өргөө
+ACC-00409,Batbayar,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.45065,100.15873,,,SUM-003,ATR-0001,True,OpenStreetMap,node/4741204922,Batbayar
+ACC-00410,batbayar,Tourist Camp,UKC-15520,,50.62173,100.1917,,,SUM-003,ATR-0001,True,OpenStreetMap,node/4741204923,batbayar
+ACC-00411,FOUR SEASON guest house,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91565,106.89678,,,SUM-116,ATR-1214,True,OpenStreetMap,node/4760929023,
+ACC-00412,Solo,Hotel,UKC-18979,,46.68213,113.28196,,,SUM-021,,True,OpenStreetMap,node/4770842923,Соло
+ACC-00413,Meyrim-Enerel NGO,Hostel,UKC-18974,,47.91465,106.89157,,,SUM-053,ATR-1214,True,OpenStreetMap,node/4789490822,Мейрим-Энэрэл ТББ
+ACC-00414,Hustai 1,Tourist Camp,UKC-15520,,47.65003,105.9292,,,SUM-008,ATR-0072,True,OpenStreetMap,node/4792753321,Hustai 1
+ACC-00415,Zuslan,Tourist Camp,UKC-15520,,48.01223,106.77523,,,SUM-255,ATR-0746,True,OpenStreetMap,node/4793701528,Зуслан
+ACC-00416,Camp,Tourist Camp,UKC-15520,,43.71695,105.59005,,,SUM-121,,True,OpenStreetMap,node/4796054522,
+ACC-00417,Puma Imperial Hotel (new),Hotel,UKC-18979,,47.92201,106.91875,,,SUM-258,ATR-0182,True,OpenStreetMap,node/4805278423,
+ACC-00418,Buren camp,Tourist Camp,UKC-15520,,43.80148,102.26485,,,SUM-246,ATR-0003,True,OpenStreetMap,node/4806753322,Buren camp
+ACC-00419,Orgil,Hotel,UKC-18979,,46.3509,108.3922,,,SUM-257,ATR-1401,True,OpenStreetMap,node/4809309522,Оргил
+ACC-00420,Tourist ger,Hostel,UKC-18974,,43.80151,102.26469,,,SUM-246,ATR-0003,True,OpenStreetMap,node/4810801022,
+ACC-00421,Ger camp,Tourist Camp,UKC-15520,,44.17987,103.69115,,,SUM-090,ATR-0009,True,OpenStreetMap,node/4810809721,
+ACC-00422,khuvsgul,Hotel,UKC-18979,,43.71788,111.90206,,,SUM-331,ATR-1390,True,OpenStreetMap,node/4838380829,хөвсгөл
+ACC-00423,Anja Ger Camp,Tourist Camp,UKC-15520,,47.18463,102.79955,,,SUM-305,ATR-0050,True,OpenStreetMap,node/4852880122,Anja Ger Camp
+ACC-00424,Negdelchin Hotel,Hotel,UKC-18979,,47.31993,110.65249,,,SUM-308,,True,OpenStreetMap,node/4854810221,
+ACC-00425,Jigleg,Tourist Camp,UKC-15520,,51.00298,100.28134,,,SUM-231,ATR-0001,True,OpenStreetMap,node/4858886922,Jigleg
+ACC-00426,Anja tourisy camp,Tourist Camp,UKC-15520,,47.18454,102.79975,,,SUM-305,ATR-0050,True,OpenStreetMap,node/4859435921,Анжа эко бааз
+ACC-00427,Altagara Cabin Campsite,Tourist Camp,UKC-15520,,49.03746,111.66233,,,SUM-123,,True,OpenStreetMap,node/4875084522,
+ACC-00428,Hotel 24,Hotel,UKC-18979,,49.53494,101.88386,,,SUM-263,,True,OpenStreetMap,node/4895300523,Зүлэгт
+ACC-00429,Tevsh,Tourist Camp,UKC-15520,,45.9289,106.08249,,,SUM-235,,True,OpenStreetMap,node/4914581321,Тэвш
+ACC-00430,Shar-Us,Tourist Camp,UKC-15520,,48.81366,104.94261,,,SUM-227,,True,OpenStreetMap,node/4918118023,Shar-Us
+ACC-00431,Erdene-Ukhaaa Tourist Camp,Tourist Camp,UKC-15520,,46.28249,105.87695,,,SUM-001,ATR-0016,True,OpenStreetMap,node/4919948894,эрдэнэ-ухаа
+ACC-00432,Baga bayn army camp,Tourist Camp,UKC-15520,,48.15296,106.89273,,,SUM-258,ATR-1004,True,OpenStreetMap,node/4920032322,Бага баян цэргийн амралт
+ACC-00433,nairamdal,Tourist Camp,UKC-15520,,48.01993,106.73339,,,SUM-255,ATR-0746,True,OpenStreetMap,node/4930920022,Найрамдал
+ACC-00434,Huvsgul lake,Tourist Camp,UKC-15520,,50.46044,100.17524,,,SUM-003,ATR-0001,True,OpenStreetMap,node/4933878322,Хөвсгөл нуур
+ACC-00435,God-Khaldun camp,Tourist Camp,UKC-15520,,48.73544,109.04392,,,SUM-216,,True,OpenStreetMap,node/4936000059,Бурхан-Халдун отог
+ACC-00436,Juulchin Gobi 1,Tourist Camp,UKC-15520,,43.75547,104.12612,,,SUM-304,,True,OpenStreetMap,node/4936462321,Жуулчин Говь 1
+ACC-00437,Saridagiin khiid,Tourist Camp,UKC-15520,,48.43127,107.91158,,,SUM-147,,True,OpenStreetMap,node/4937843334,Сарьдагийн хийд-360жил
+ACC-00438,shinjaan restotot,Hotel,UKC-18979,,47.91506,106.90105,,,SUM-258,ATR-1214,True,OpenStreetMap,node/4942564521,шинжаан ресторан
+ACC-00439,Bulagtai,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.42657,107.88635,,,SUM-015,,True,OpenStreetMap,node/4942789423,Булагтай
+ACC-00440,Yurt Hotel,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,44.54695,99.26878,,,SUM-252,,True,OpenStreetMap,node/4945372522,
+ACC-00441,Ereg bureg,Tourist Camp,UKC-15520,,47.92248,108.47631,,,SUM-019,,True,OpenStreetMap,node/4945693523,Эрэг бүрэг
+ACC-00442,Gurvanbulag baaz,Tourist Camp,UKC-15520,,47.67747,103.5204,,,SUM-162,,True,OpenStreetMap,node/4946572326,Гурванбулаг бааз
+ACC-00443,Goyul Huree Tourist Camp,Tourist Camp,UKC-15520,,49.45912,101.37499,,,SUM-170,,True,OpenStreetMap,node/4946573322,
+ACC-00444,Bayan Govi,Tourist Camp,UKC-15520,,47.28406,103.75278,,,SUM-078,ATR-0063,True,OpenStreetMap,node/4950763433,Bayan Govi
+ACC-00445,Aivun tes KhKhK,Tourist Camp,UKC-15520,,48.84897,110.26005,,,SUM-028,,True,OpenStreetMap,node/4951877021,Айвун тэс ХХК
+ACC-00446,Avarga Alt,Tourist Camp,UKC-15520,,49.28114,106.81645,,,SUM-326,,True,OpenStreetMap,node/4951877024,Avarga Alt
+ACC-00447,"""talkh, nariin Boovny tsekh""",Hotel,UKC-18979,,48.33225,92.62877,,,SUM-142,ATR-0153,True,OpenStreetMap,node/4951983123,"""талх, нарийн Боовны цех"""
+ACC-00448,Royal Hotel,Hotel,UKC-18979,,48.00112,91.64211,,,SUM-176,ATR-1179,True,OpenStreetMap,node/4952148829,
+ACC-00449,254UB Hostel,Hostel,UKC-18974,,47.91741,106.90225,,,SUM-116,ATR-0083,True,OpenStreetMap,node/4956929021,254УБ нийтийн байр
+ACC-00450,ongi ineerge,Tourist Camp,UKC-15520,,45.33457,104.00842,,,SUM-238,ATR-0004,True,OpenStreetMap,node/4960690422,
+ACC-00451,Camp Bishrelt,Tourist Camp,UKC-15520,,48.01851,108.94701,,,SUM-112,,True,OpenStreetMap,node/4961914021,Бишрэлт жуулчны баз
+ACC-00452,bumbatyn rashaan,Tourist Camp,UKC-15520,,48.00868,106.78884,,,SUM-255,ATR-0746,True,OpenStreetMap,node/4963104824,бумбатын рашаан
+ACC-00453,Office hotel,Hotel,UKC-18979,,47.91708,106.8944,,,SUM-053,ATR-1214,True,OpenStreetMap,node/4965191721,
+ACC-00454,goy selenge,Tourist Camp,UKC-15520,,50.27476,106.30963,,,SUM-009,,True,OpenStreetMap,node/4965878822,гоё сэлэнгэ
+ACC-00455,Big Sky Lodge,Tourist Camp,UKC-15520,,47.8861,107.44295,,,SUM-200,ATR-1409,True,OpenStreetMap,node/4965977724,
+ACC-00456,Home,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.92619,106.93962,,,SUM-069,ATR-1448,True,OpenStreetMap,node/4972952626,номио гэр
+ACC-00457,Garage Hostel,Hostel,UKC-18974,,47.926,106.86564,,,SUM-053,ATR-1406,True,OpenStreetMap,node/4973648023,Garage Hostel
+ACC-00458,26 bair,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.09755,105.55578,,,SUM-236,,True,OpenStreetMap,node/4974430823,26-р байр
+ACC-00459,Chinbayariin ger,Hotel,UKC-18979,,49.09564,105.55651,,,SUM-236,,True,OpenStreetMap,node/4974455421,ЧИНБАЯРЫН ГЭР
+ACC-00460,Oojoo ah,Tourist Camp,UKC-15520,,47.30997,100.01313,,,SUM-119,,True,OpenStreetMap,node/4974997721,Оожоо ах
+ACC-00461,Zagasan Nud Hotel,Hotel,UKC-18979,,47.74172,96.8482,,,SUM-290,ATR-1375,True,OpenStreetMap,node/4976464345,
+ACC-00462,yangirt,Tourist Camp,UKC-15520,,47.92087,107.42834,,,SUM-200,ATR-1409,True,OpenStreetMap,node/4978536027,янгирт
+ACC-00463,noyon khangain spring,Tourist Camp,UKC-15520,,47.74815,99.4162,,,SUM-301,,True,OpenStreetMap,node/4978867623,ноен хангайн рашаан
+ACC-00464,Juulchny baaz,Tourist Camp,UKC-15520,,48.64592,103.04317,,,SUM-224,,True,OpenStreetMap,node/4981760898,Жуулчны бааз
+ACC-00465,Soyombo guesthouse,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.1916,102.83916,,,SUM-305,ATR-0017,True,OpenStreetMap,node/4989024021,Соёмбо guesthouse
+ACC-00466,Uvs nuur tourist camp,Tourist Camp,UKC-15520,,50.14901,92.33862,,,SUM-264,,True,OpenStreetMap,node/4989127722,Увс нуур жуулчны бааз
+ACC-00467,Selenge Hotel,Hotel,UKC-18979,,50.23888,106.19733,,,SUM-259,,True,OpenStreetMap,node/4993579024,
+ACC-00468,Baatarvan resort,Resort,UKC-45585,,49.38188,102.85733,,,SUM-323,ATR-0162,True,OpenStreetMap,node/5006843029,Baatarvan resort
+ACC-00469,Tourist camp,Tourist Camp,UKC-15520,,49.36841,102.7295,,,SUM-323,ATR-0162,True,OpenStreetMap,node/5008532121,
+ACC-00470,Zuchi,Hotel,UKC-18979,,47.90062,106.9089,,,SUM-299,ATR-1002,True,OpenStreetMap,node/5010708027,
+ACC-00471,small camping,Tourist Camp,UKC-15520,,47.13181,92.28989,,,SUM-190,,True,OpenStreetMap,node/5013165622,гуанз
+ACC-00472,ar gunt,Tourist Camp,UKC-15520,,48.07427,106.75593,,,SUM-255,ATR-1004,True,OpenStreetMap,node/5015691322,ar gunt
+ACC-00473,Telmen lake Zambaga,Tourist Camp,UKC-15520,,48.61958,97.34691,,,SUM-266,,True,OpenStreetMap,node/5016188221,Тэлмэн нуур Замбага
+ACC-00474,songint uul,Tourist Camp,UKC-15520,,48.7906,103.66878,,,SUM-224,,True,OpenStreetMap,node/5016300321,сонгинт уул
+ACC-00475,Bayan gobi,Tourist Camp,UKC-15520,,47.28398,103.75278,,,SUM-078,ATR-0063,True,OpenStreetMap,node/5019803922,Баян говь
+ACC-00476,MND's House,Tourist Camp,UKC-15520,,48.0669,106.96925,,,SUM-258,ATR-1004,True,OpenStreetMap,node/5026353823,
+ACC-00477,Unur Bul,Hotel,UKC-18979,,43.56986,104.43146,,,SUM-125,,True,OpenStreetMap,node/5028704922,Өнөр Бүл
+ACC-00478,hustain davaa,Lodge,UKC-19803,,49.14651,106.04453,,,SUM-313,,True,OpenStreetMap,node/5033316322,хустан даваа
+ACC-00479,bayangol,Tourist Camp,UKC-15520,,49.6075,106.9096,,,SUM-326,,True,OpenStreetMap,node/5033317821,Баянгол
+ACC-00480,ETT,Tourist Camp,UKC-15520,,43.70612,105.44029,,,SUM-121,,True,OpenStreetMap,node/5035946721,эрдэнэс тавантолглй
+ACC-00481,Bolor camp,Tourist Camp,UKC-15520,,49.50331,106.25081,,,SUM-313,,True,OpenStreetMap,node/5036203121,Болор камп
+ACC-00482,NAS'LAGER,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.02636,107.23001,,,SUM-069,,True,OpenStreetMap,node/5036888125,НАС'ЛАГЕР
+ACC-00483,Ger Camp,Tourist Camp,UKC-15520,,46.97806,102.21654,,,SUM-025,ATR-0015,True,OpenStreetMap,node/5036959687,
+ACC-00484,Zolotyye peski,Tourist Camp,UKC-15520,,51.36708,100.80364,,,SUM-303,ATR-0001,True,OpenStreetMap,node/5040272883,Золотые пески
+ACC-00485,adventure camp spot,Tourist Camp,UKC-15520,,46.7898,101.97116,,,SUM-025,ATR-0005,True,OpenStreetMap,node/5043898125,
+ACC-00486,Lkhagva,Tourist Camp,UKC-15520,,47.25946,103.66625,,,SUM-306,ATR-0200,True,OpenStreetMap,node/5044032022,Лхагва Ах
+ACC-00487,family house,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.90387,107.18307,,,SUM-069,ATR-0854,True,OpenStreetMap,node/5047109021,гэр бүлийн амралт
+ACC-00488,Temuujin hotel,Hotel,UKC-18979,,47.32779,110.66639,,,SUM-308,,True,OpenStreetMap,node/5047307426,Тэмүүжин зочид буудал
+ACC-00489,zvvn kharaa amralt,Tourist Camp,UKC-15520,,48.82729,106.44427,,,SUM-186,ATR-0483,True,OpenStreetMap,node/5049887421,zvvn kharaa amralt
+ACC-00490,Mongol Ujin Camp,Tourist Camp,UKC-15520,,50.43724,100.17025,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5049983621,
+ACC-00491,Bluesky Hostel,Hostel,UKC-18974,,47.91541,106.9079,,,SUM-258,ATR-0168,True,OpenStreetMap,node/5052747622,
+ACC-00492,Ger Camp,Tourist Camp,UKC-15520,,50.59351,100.18523,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5054026105,
+ACC-00493,Ger Camp,Tourist Camp,UKC-15520,,50.60147,100.19593,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5054026106,
+ACC-00494,Misheel Ger Camp,Tourist Camp,UKC-15520,,50.60376,100.19678,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5054026107,
+ACC-00495,Ger Camp,Tourist Camp,UKC-15520,,50.60556,100.19776,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5054026108,
+ACC-00496,Uguumur camp,Tourist Camp,UKC-15520,,47.88609,107.46628,,,SUM-200,ATR-1409,True,OpenStreetMap,node/5058633824,Өгөөмөр амралт
+ACC-00497,Homestay Hostel,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91766,106.89175,,,SUM-053,ATR-1214,True,OpenStreetMap,node/5061265921,
+ACC-00498,Baatar's place,Tourist Camp,UKC-15520,,44.15162,103.02311,,,SUM-090,,True,OpenStreetMap,node/5061967424,Баатар Ах
+ACC-00499,Ontsiin tasarkhai,Tourist Camp,UKC-15520,,49.94442,91.27261,,,SUM-281,ATR-1484,True,OpenStreetMap,node/5078485723,Онцын тасархай
+ACC-00500,Royal Hose,Tourist Camp,UKC-15520,,47.85449,106.67857,,,SUM-299,ATR-0748,True,OpenStreetMap,node/5083819324,
+ACC-00501,Royal House,Tourist Camp,UKC-15520,,47.85457,106.67874,,,SUM-299,ATR-0748,True,OpenStreetMap,node/5083819325,
+ACC-00502,ゲル,Tourist Camp,UKC-15520,,49.51521,102.30675,,,SUM-263,,True,OpenStreetMap,node/5096970221,ゲル
+ACC-00503,Road split,Tourist Camp,UKC-15520,,48.3053,110.21514,,,SUM-028,ATR-0136,True,OpenStreetMap,node/5097246421,Зам
+ACC-00504,golin ereg,Tourist Camp,UKC-15520,,48.9121,104.77713,,,SUM-227,ATR-1345,True,OpenStreetMap,node/5098778522,golin ereg
+ACC-00505,Hotel,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,51.3548,99.35637,,,SUM-100,,True,OpenStreetMap,node/5098778523,Буудал
+ACC-00506,Road,Tourist Camp,UKC-15520,,48.34459,110.20562,,,SUM-028,ATR-0136,True,OpenStreetMap,node/5100255924,Зам
+ACC-00507,guest house,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,46.61539,101.77824,,,SUM-293,,True,OpenStreetMap,node/5105686229,
+ACC-00508,Batbold,Tourist Camp,UKC-15520,,45.71907,108.72393,,,SUM-124,ATR-0217,True,OpenStreetMap,node/5106611722,Батболд
+ACC-00509,ger sauna guest house,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,46.70256,101.84068,,,SUM-025,ATR-0005,True,OpenStreetMap,node/5107489023,
+ACC-00510,ALTANGOV Hotel,Hotel,UKC-18979,,45.76087,106.27641,,,SUM-235,ATR-1388,True,OpenStreetMap,node/5114641821,АЛТАНГОВЬ Hotel
+ACC-00511,Iveelt Khaan,Hotel,UKC-18979,,48.58333,110.09813,,,SUM-028,,True,OpenStreetMap,node/5114982826,Ивээлт Хаан
+ACC-00512,Orgoo Hotel,Hotel,UKC-18979,,48.00331,91.6472,,,SUM-176,ATR-1179,True,OpenStreetMap,node/5130367044,
+ACC-00513,"""Well hôtel, 60000T (17$) in 2025""",Hotel,UKC-18979,,48.00374,91.6495,,,SUM-176,ATR-1179,True,OpenStreetMap,node/5130367444,
+ACC-00514,Tolbo tur,Hotel,UKC-18979,,48.59924,90.04153,,,SUM-274,,True,OpenStreetMap,node/5151465023,Толбо тур
+ACC-00515,Buudal,Hotel,UKC-18979,,47.50235,104.601,,,SUM-155,,True,OpenStreetMap,node/5170900508,
+ACC-00516,Buudan,Hotel,UKC-18979,,47.30489,103.63782,,,SUM-306,ATR-0200,True,OpenStreetMap,node/5170901828,
+ACC-00517,Olimp center,Hotel,UKC-18979,,47.85646,105.18394,,,SUM-183,,True,OpenStreetMap,node/5170901834,
+ACC-00518,Khuren ovoo,Tourist Camp,UKC-15520,,45.7476,101.2047,,,SUM-212,,True,OpenStreetMap,node/5175682223,Хүрэн овоо
+ACC-00519,Ursa Major Geolodge,Hotel,UKC-18979,,46.94227,102.58544,,,SUM-320,,True,OpenStreetMap,node/5176342595,
+ACC-00520,Ezent Guren Hotel,Hotel,UKC-18979,,47.32129,110.65436,,,SUM-308,,True,OpenStreetMap,node/5177967423,Эзэнт гүрэн
+ACC-00521,Sats hotel,Hotel,UKC-18979,,47.89704,106.89596,,,SUM-299,ATR-1002,True,OpenStreetMap,node/5203508124,Сац зочид буудал
+ACC-00522,Tsambagarav - Tsambagarav restaurant & hotel,Hotel,UKC-18979,,48.9695,89.96785,,,SUM-210,ATR-1551,True,OpenStreetMap,node/5207217022,Цамбагарав - Tsambagarav restaurant & hotel
+ACC-00524,Khagiin post,Tourist Camp,UKC-15520,,48.08464,107.51037,,,SUM-147,ATR-0128,True,OpenStreetMap,node/5225850223,Хагийн пост
+ACC-00525,7th Oct. 2017,Hotel,UKC-18979,,49.638,100.16477,,,SUM-195,ATR-0043,True,OpenStreetMap,node/5227369521,
+ACC-00527,khanzo mining,Tourist Camp,UKC-15520,,43.6719,108.86849,,,SUM-311,,True,OpenStreetMap,node/5299384721,
+ACC-00528,Onongiin ekh,Tourist Camp,UKC-15520,,48.94311,108.99509,,,SUM-216,,True,OpenStreetMap,node/5329587122,Ононгийн эх
+ACC-00529,Munkhtenger camp,Tourist Camp,UKC-15520,,47.79855,106.80101,,,SUM-299,ATR-0813,True,OpenStreetMap,node/5334459423,
+ACC-00530,Munkh tenger - 2 resort,Resort,UKC-45585,,47.82114,106.7687,,,SUM-299,ATR-0813,True,OpenStreetMap,node/5336084121,Мөнх тэнгэр - 2 resort
+ACC-00532,Summer Camp,Tourist Camp,UKC-15520,,48.0301,106.91939,,,SUM-258,ATR-0111,True,OpenStreetMap,node/5383045821,
+ACC-00533,mongol,Tourist Camp,UKC-15520,,43.61471,105.23758,,,SUM-304,,True,OpenStreetMap,node/5418442721,
+ACC-00536,VMP camp,Tourist Camp,UKC-15520,,43.61465,105.23763,,,SUM-304,,True,OpenStreetMap,node/5426275921,
+ACC-00537,Ar tsaram tour camp,Tourist Camp,UKC-15520,,50.58298,100.16543,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5439838427,Ар царам амралт
+ACC-00538,Burenkhaan Camp,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.61226,100.20063,,,SUM-303,ATR-0001,True,OpenStreetMap,node/5443849221,
+ACC-00540,Nomun rest,Tourist Camp,UKC-15520,,48.05406,107.00329,,,SUM-258,ATR-1446,True,OpenStreetMap,node/5468707323,Номун амралт
+ACC-00543,Batjav's guest house,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.97298,106.70885,,,SUM-255,ATR-0746,True,OpenStreetMap,node/5554376521,Батжав гэст хаус
+ACC-00546,Khuut kemp,Tourist Camp,UKC-15520,,45.71016,107.69473,,,SUM-056,,True,OpenStreetMap,node/5564179946,Хөөт кемп
+ACC-00547,Bogd,Tourist Camp,UKC-15520,,44.67352,102.17234,,,SUM-075,,True,OpenStreetMap,node/5589512921,
+ACC-00548,Tugrug,Tourist Camp,UKC-15520,,45.54137,102.99926,,,SUM-270,,True,OpenStreetMap,node/5589512923,
+ACC-00549,Bayangol,Tourist Camp,UKC-15520,,45.80831,103.44944,,,SUM-051,,True,OpenStreetMap,node/5589512924,
+ACC-00550,iron ore mine,Tourist Camp,UKC-15520,,47.23251,114.08764,,,SUM-260,,True,OpenStreetMap,node/5593446223,эрвэн хүдэр
+ACC-00551,Kaan hotel and pub,Hotel,UKC-18979,,47.32774,110.66134,,,SUM-308,,True,OpenStreetMap,node/5594015825,Хаан
+ACC-00552,Margad Hotel,Hotel,UKC-18979,,47.32353,110.65175,,,SUM-308,,True,OpenStreetMap,node/5594111621,
+ACC-00553,Hotel Negdulchin,Hotel,UKC-18979,,47.31943,110.64996,,,SUM-308,,True,OpenStreetMap,node/5594226821,
+ACC-00554,Khanburged Hotel,Hotel,UKC-18979,,47.3183,110.65588,,,SUM-308,,True,OpenStreetMap,node/5595555724,
+ACC-00555,Bert's Camp,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.97947,107.49679,,,SUM-147,ATR-0002,True,OpenStreetMap,node/5599691421,Гер Хорхог
+ACC-00556,Steppe Hotel,Hotel,UKC-18979,,47.99943,91.63753,,,SUM-176,ATR-1179,True,OpenStreetMap,node/5614758823,
+ACC-00557,Bayan-Ovoo,Hostel,UKC-18974,,47.7852,112.11307,,,SUM-039,,True,OpenStreetMap,node/5615060321,Баян-Овоо
+ACC-00558,Mountain View Guest Guesthouse,Hostel,UKC-18974,,49.64543,100.17493,,,SUM-195,ATR-0043,True,OpenStreetMap,node/5616333724,
+ACC-00559,Naranzangilaa Blue cove,Tourist Camp,UKC-15520,,50.63207,100.19551,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5618969321,Наранзангилаа /Blue cove
+ACC-00560,Steppe Nomads eco camp,Tourist Camp,UKC-15520,,47.60491,108.39596,,,SUM-049,ATR-0130,True,OpenStreetMap,node/5624518822,Гүн Галуут ЖБ
+ACC-00561,Anchin otog,Tourist Camp,UKC-15520,,42.7738,109.73947,,,SUM-307,,True,OpenStreetMap,node/5624538922,Анчин отог
+ACC-00562,Ger Camp,Tourist Camp,UKC-15520,,48.01786,108.95696,,,SUM-112,,True,OpenStreetMap,node/5625696321,
+ACC-00563,Fairfield,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.47833,101.45765,,,SUM-149,ATR-1114,True,OpenStreetMap,node/5627904221,
+ACC-00566,jarmenke,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.96328,89.9636,,,SUM-210,ATR-1551,True,OpenStreetMap,node/5641118421,
+ACC-00567,Govi Caravanserai,Tourist Camp,UKC-15520,,44.57519,105.7006,,,SUM-214,ATR-0011,True,OpenStreetMap,node/5642867623,Говь Каравансерай
+ACC-00568,Ih huraldai,Tourist Camp,UKC-15520,,47.81478,107.3512,,,SUM-200,ATR-0854,True,OpenStreetMap,node/5644870921,
+ACC-00569,Amar Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91055,106.90209,,,SUM-258,ATR-1214,True,OpenStreetMap,node/5649904821,
+ACC-00571,40 guesthouse and tours,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91204,106.92903,,,SUM-258,ATR-0090,True,OpenStreetMap,node/5662144121,
+ACC-00572,Saras Gercamp,Hotel,UKC-18979,,47.86382,107.58445,,,SUM-147,ATR-1409,True,OpenStreetMap,node/5670652472,
+ACC-00573,Khuut samp,Tourist Camp,UKC-15520,,45.72165,107.70041,,,SUM-056,,True,OpenStreetMap,node/5671162121,Хөөт самп
+ACC-00574,Lodges,Tourist Camp,UKC-15520,,49.38199,102.76764,,,SUM-323,ATR-0162,True,OpenStreetMap,node/5680952321,
+ACC-00575,Ger Camp,Tourist Camp,UKC-15520,,49.47948,105.08191,,,SUM-023,ATR-0013,True,OpenStreetMap,node/5683764423,
+ACC-00577,Oyu-Tolgoi camp,Tourist Camp,UKC-15520,,43.04771,106.8184,,,SUM-300,,True,OpenStreetMap,node/5694074821,Оюу толгой кэймп
+ACC-00578,Khan-terelj camp,Tourist Camp,UKC-15520,,47.8897,107.42367,,,SUM-200,ATR-1409,True,OpenStreetMap,node/5694253290,
+ACC-00581,Yoliin Ger camp,Tourist Camp,UKC-15520,,43.55649,104.13226,,,SUM-304,ATR-0012,True,OpenStreetMap,node/5701390222,
+ACC-00583,namhai ahiinh,Tourist Camp,UKC-15520,,48.08008,106.88215,,,SUM-116,ATR-1004,True,OpenStreetMap,node/5711915322,намхай ахынх
+ACC-00584,Hotel Artysh,Hotel,UKC-18979,,48.9466,89.1435,,,SUM-110,,True,OpenStreetMap,node/5715316621,
+ACC-00585,Eagle dream hotel,Hotel,UKC-18979,,48.964,89.96582,,,SUM-210,ATR-1551,True,OpenStreetMap,node/5715316722,
+ACC-00586,Blue wolf ger camp,Tourist Camp,UKC-15520,,48.96396,89.96534,,,SUM-210,ATR-1551,True,OpenStreetMap,node/5715316821,
+ACC-00587,DreamTravel,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91692,106.91144,,,SUM-116,ATR-0168,True,OpenStreetMap,node/5723058080,
+ACC-00588,Tszngyyn Khuvuu Camp,Tourist Camp,UKC-15520,,50.4698,100.17014,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5725971722,Цзнгyyн Хöвöö Camp
+ACC-00589,Dalain Tyrleg,Tourist Camp,UKC-15520,,50.47036,100.17003,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5726003121,Далайн Тyрлэг
+ACC-00590,Munkh tyr,Tourist Camp,UKC-15520,,50.46792,100.17106,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5726968321,Мöнх тyr
+ACC-00591,Gast Haus Camp,Tourist Camp,UKC-15520,,50.46131,100.1735,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5726968323,
+ACC-00592,Pearl Habour Tourist Camp,Tourist Camp,UKC-15520,,50.45408,100.17217,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5726968324,
+ACC-00593,Gyn Nuur,Tourist Camp,UKC-15520,,50.45398,100.17095,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5726968325,Гyн Нуур
+ACC-00594,Green House,Tourist Camp,UKC-15520,,50.453,100.17126,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5726968326,
+ACC-00595,Khatgal Kemp,Tourist Camp,UKC-15520,,50.4631,100.17412,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5726968422,Хатгал Кэмп
+ACC-00596,Durvun Uliral,Tourist Camp,UKC-15520,,50.45179,100.17081,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5726968424,Дöрвöн Улирал
+ACC-00597,Caravan Camp,Tourist Camp,UKC-15520,,50.45095,100.16977,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5726985421,
+ACC-00598,Tultiin Tokhoi Ger Camp,Tourist Camp,UKC-15520,,49.62873,99.94207,,,SUM-081,ATR-0156,True,OpenStreetMap,node/5727813322,
+ACC-00599,Ayanchin lodge,Tourist Camp,UKC-15520,,47.85983,107.4016,,,SUM-200,ATR-0854,True,OpenStreetMap,node/5729752925,Аянчин жуулчны бааз
+ACC-00602,shuusiin boom,Tourist Camp,UKC-15520,,48.71524,111.45537,,,SUM-032,,True,OpenStreetMap,node/5731962749,шуусийн боом
+ACC-00603,Ger Camp,Tourist Camp,UKC-15520,,50.57941,100.1615,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5733063921,
+ACC-00604,Ger Camp,Tourist Camp,UKC-15520,,50.58912,100.17139,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5733064121,
+ACC-00605,Ger Camp,Tourist Camp,UKC-15520,,50.58738,100.16994,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5733064521,
+ACC-00607,Lake,Tourist Camp,UKC-15520,,50.11931,92.39154,,,SUM-264,,True,OpenStreetMap,node/5741974321,
+ACC-00608,Aawinh,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.97647,92.04925,,,SUM-264,ATR-0787,True,OpenStreetMap,node/5741986025,
+ACC-00609,janhai,Tourist Camp,UKC-15520,,50.57688,100.1527,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5742440121,жанхай
+ACC-00610,Khuvsgul,Tourist Camp,UKC-15520,,49.63703,100.16064,,,SUM-195,ATR-0043,True,OpenStreetMap,node/5744941021,Хөвсгөл аймаг Батуука
+ACC-00611,Terkhiin tsagaan nuur,Tourist Camp,UKC-15520,,48.1838,99.80758,,,SUM-265,ATR-0007,True,OpenStreetMap,node/5744941121,Тэрхийн цагаан нуур Батуука
+ACC-00612,Zochid Buudal (no shower),Hostel,UKC-18974,,49.98047,92.06642,,,SUM-264,ATR-0787,True,OpenStreetMap,node/5745430521,Зочид Буудал (no shower)
+ACC-00613,suuj uul,Tourist Camp,UKC-15520,,50.52663,100.14108,,,SUM-003,ATR-0001,True,OpenStreetMap,node/5748840421,сүүж уул
+ACC-00614,Suldet Camp,Tourist Camp,UKC-15520,,50.08774,91.04386,,,SUM-232,,True,OpenStreetMap,node/5749018421,
+ACC-00615,Tsoglog summer camp,Tourist Camp,UKC-15520,,48.53282,106.82058,,,SUM-029,,True,OpenStreetMap,node/5749382022,Цоглог зуслан
+ACC-00616,Khar nuur,Tourist Camp,UKC-15520,,48.32134,96.1236,,,SUM-156,,True,OpenStreetMap,node/5749382023,Хар нуур амралт
+ACC-00617,Travelers Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.96271,89.96155,,,SUM-210,ATR-1551,True,OpenStreetMap,node/5749776821,
+ACC-00618,camping spot,Tourist Camp,UKC-15520,,50.08782,91.03866,,,SUM-232,,True,OpenStreetMap,node/5752275121,
+ACC-00619,Uulaagchnii khar nuur,Tourist Camp,UKC-15520,,48.31871,96.18239,,,SUM-156,,True,OpenStreetMap,node/5755410121,Улаагчны хар нуур
+ACC-00620,King Hotel,Hotel,UKC-18979,,47.47704,101.45466,,,SUM-149,ATR-1114,True,OpenStreetMap,node/5756663821,
+ACC-00622,Comfort Hotel,Hotel,UKC-18979,,49.46229,105.95952,,,SUM-130,ATR-0333,True,OpenStreetMap,node/5762921810,Комфорт зочид буудал
+ACC-00623,Zulzaga zuslan,Tourist Camp,UKC-15520,,49.49362,106.25879,,,SUM-313,,True,OpenStreetMap,node/5762941955,Зулзага зуслан
+ACC-00624,Chimgee guesthouse,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,43.58583,104.41328,,,SUM-125,,True,OpenStreetMap,node/5769552353,
+ACC-00625,CC&GG Gues House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91997,106.90692,,,SUM-116,ATR-0168,True,OpenStreetMap,node/5772761432,
+ACC-00626,Ger Camp,Tourist Camp,UKC-15520,,48.14649,99.76703,,,SUM-265,ATR-0007,True,OpenStreetMap,node/5774263553,
+ACC-00627,Free Camping,Tourist Camp,UKC-15520,,48.14683,99.77227,,,SUM-265,ATR-0007,True,OpenStreetMap,node/5774263653,
+ACC-00628,Tunga Guesthouse,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.15772,99.89139,,,SUM-265,ATR-0007,True,OpenStreetMap,node/5774481953,Тунгаа Гэст Хаус
+ACC-00630,yolin museum,Tourist Camp,UKC-15520,,43.54799,104.03708,,,SUM-304,ATR-0012,True,OpenStreetMap,node/5776421253,
+ACC-00631,Ger buudal,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.47081,101.49356,,,SUM-149,ATR-0044,True,OpenStreetMap,node/5778539753,Гэр буудал
+ACC-00632,Khoid khudag,Tourist Camp,UKC-15520,,48.64995,92.56117,,,SUM-211,,True,OpenStreetMap,node/5791774954,Хойд худаг
+ACC-00633,Telmen nuur,Tourist Camp,UKC-15520,,48.89716,97.37408,,,SUM-266,,True,OpenStreetMap,node/5791775353,Тэлмэн нуур
+ACC-00634,Ikh nayad hotel,Hotel,UKC-18979,,49.98016,92.06687,,,SUM-264,ATR-0787,True,OpenStreetMap,node/5792542720,Их наяд буудал
+ACC-00635,Erdene's guesthouse,Hotel,UKC-18979,,51.35676,99.35365,,,SUM-100,,True,OpenStreetMap,node/5792788354,Эрдэнээгийн зочид буудал
+ACC-00637,Naiman lake,Tourist Camp,UKC-15520,,46.52525,101.83413,,,SUM-293,,True,OpenStreetMap,node/5793728353,
+ACC-00638,The Garage,Hostel,UKC-18974,,47.92596,106.86536,,,SUM-053,ATR-1406,True,OpenStreetMap,node/5793774853,
+ACC-00639,Khaan Kherlen tourist camp,Tourist Camp,UKC-15520,,48.04141,108.58584,,,SUM-192,,True,OpenStreetMap,node/5795206553,
+ACC-00640,tsenkheriin aguin zuvshuurul,Tourist Camp,UKC-15520,,47.3588,91.96213,,,SUM-190,ATR-0029,True,OpenStreetMap,node/5797655356,
+ACC-00641,barilgyn 24-r bair,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.24236,106.19162,,,SUM-259,,True,OpenStreetMap,node/5799194256,барилгын 24-р байр
+ACC-00642,Oyuu tsagaan dalai juulchny baaz,Tourist Camp,UKC-15520,,48.18432,99.7709,,,SUM-265,ATR-0007,True,OpenStreetMap,node/5801574353,Оюу цагаан далай жуулчны бааз
+ACC-00643,Three Camel Lodge,Hotel,UKC-18979,,44.06185,103.52001,,,SUM-090,,True,OpenStreetMap,node/5807015253,Говийн гурван тэмээ
+ACC-00644,Rashaant Village,Tourist Camp,UKC-15520,,49.12153,101.48329,,,SUM-230,,True,OpenStreetMap,node/5809761955,
+ACC-00646,Ongiin guur,Tourist Camp,UKC-15520,,46.38598,102.82967,,,SUM-262,ATR-0058,True,OpenStreetMap,node/5817730855,Онгийн гүүр
+ACC-00647,Khar nuur,Tourist Camp,UKC-15520,,48.32189,96.13444,,,SUM-156,,True,OpenStreetMap,node/5817749855,
+ACC-00648,Tungalag tamir tourist camp,Tourist Camp,UKC-15520,,47.59837,101.24952,,,SUM-172,,True,OpenStreetMap,node/5817764453,Тунгалаг тамир жуулчны бааз
+ACC-00649,Khoyor zagal,Tourist Camp,UKC-15520,,47.32631,103.77413,,,SUM-229,ATR-0063,True,OpenStreetMap,node/5819987255,Хоёр загал
+ACC-00651,Green Gold Hotel,Hotel,UKC-18979,,49.63675,100.16155,,,SUM-195,ATR-0043,True,OpenStreetMap,node/5828488500,
+ACC-00653,Room from 10000T,Hotel,UKC-18979,,50.31746,106.49419,,,SUM-009,,True,OpenStreetMap,node/5831987685,
+ACC-00654,xomvvl,Tourist Camp,UKC-15520,,43.54439,104.56954,,,SUM-304,,True,OpenStreetMap,node/5832229187,
+ACC-00655,Hond rashaan camp,Tourist Camp,UKC-15520,,50.19381,106.64094,,,SUM-009,,True,OpenStreetMap,node/5835567887,
+ACC-00656,Khankh Tur-T,Hotel,UKC-18979,,51.50234,100.66125,,,SUM-303,ATR-0001,True,OpenStreetMap,node/5835930887,Ханх Тур-Т
+ACC-00657,camp of Bodi group,Tourist Camp,UKC-15520,,48.12903,106.88222,,,SUM-258,ATR-1004,True,OpenStreetMap,node/5836001885,бодь группын зуслан
+ACC-00658,Hotel,Hotel,UKC-18979,,46.09145,91.54829,,,SUM-088,,True,OpenStreetMap,node/5836268985,
+ACC-00659,Hotel - highest building in the town,Hotel,UKC-18979,,47.11106,92.84357,,,SUM-334,,True,OpenStreetMap,node/5836269086,
+ACC-00660,Motel,Hotel,UKC-18979,,46.9363,93.61952,,,SUM-128,,True,OpenStreetMap,node/5836269087,
+ACC-00661,shiliin bogd baaz,Tourist Camp,UKC-15520,,45.48349,114.48627,,,SUM-126,,True,OpenStreetMap,node/5836726985,
+ACC-00662,Inn,Hostel,UKC-18974,,51.10958,99.67067,,,SUM-231,,True,OpenStreetMap,node/5839280485,
+ACC-00663,Musun dagina,Lodge,UKC-19803,,51.62623,100.54204,,,SUM-303,ATR-0001,True,OpenStreetMap,node/5840059488,Musun dagina
+ACC-00664,Легенда Хубсугула,Lodge,UKC-19803,,51.50269,100.66095,,,SUM-303,ATR-0001,True,OpenStreetMap,node/5840063188,Легенда хубсугула
+ACC-00665,Musun dagina,Lodge,UKC-19803,,51.63041,100.54571,,,SUM-303,ATR-0001,True,OpenStreetMap,node/5840063189,
+ACC-00666,canping spot,Tourist Camp,UKC-15520,,49.46593,106.0209,,,SUM-313,ATR-0333,True,OpenStreetMap,node/5843414092,
+ACC-00667,Amar Hotel (from 100000T),Hotel,UKC-18979,,46.37393,96.25169,,,SUM-327,,True,OpenStreetMap,node/5845103185,
+ACC-00668,Altai Point,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.96553,89.93864,,,SUM-210,ATR-1551,True,OpenStreetMap,node/5853136585,
+ACC-00669,Ger Camp,Tourist Camp,UKC-15520,,43.78771,102.25833,,,SUM-246,ATR-0003,True,OpenStreetMap,node/5853180687,
+ACC-00670,Silver tree Restaurant and guest house,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.19935,102.82288,,,SUM-305,ATR-0050,True,OpenStreetMap,node/5856724291,Мөнгөн мод
+ACC-00673,Ger camp baga gazariin chuluu,Tourist Camp,UKC-15520,,46.22402,106.00095,,,SUM-001,ATR-0016,True,OpenStreetMap,node/5856742289,
+ACC-00676,Erdenebileg and Oyuna egch ger camp,Tourist Camp,UKC-15520,,43.56274,104.04272,,,SUM-047,ATR-0012,True,OpenStreetMap,node/5856742489,
+ACC-00677,River Point Lodge,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.92673,107.16178,,,SUM-069,ATR-0181,True,OpenStreetMap,node/5860103586,
+ACC-00679,Mandal amraltyn gazar,Resort,UKC-45585,,47.86355,107.58932,,,SUM-147,ATR-1409,True,OpenStreetMap,node/5865641787,Мандал амралтын газар
+ACC-00681,nuhg,Tourist Camp,UKC-15520,,47.96364,107.54573,,,SUM-200,ATR-0002,True,OpenStreetMap,node/5892749986,
+ACC-00683,ERKhES Hotel,Hotel,UKC-18979,,44.41924,105.32024,,,SUM-122,,True,OpenStreetMap,node/5909538483,ЭРХЭС Hotel
+ACC-00684,kharaat uul mine,Tourist Camp,UKC-15520,,45.99095,107.75537,,,SUM-160,,True,OpenStreetMap,node/5914937786,
+ACC-00685,Khutul Ulaan CaF2 mine,Tourist Camp,UKC-15520,,46.01576,108.82497,,,SUM-124,,True,OpenStreetMap,node/5914937787,
+ACC-00686,Oortsog Ovoo Sn deposit,Tourist Camp,UKC-15520,,45.57868,108.12443,,,SUM-056,,True,OpenStreetMap,node/5914937788,
+ACC-00687,Khar Undur mine Fe,Tourist Camp,UKC-15520,,45.87612,108.22576,,,SUM-056,,True,OpenStreetMap,node/5914937789,
+ACC-00688,Ten Khun XXK,Tourist Camp,UKC-15520,,48.56618,105.92627,,,SUM-178,,True,OpenStreetMap,node/5914937790,
+ACC-00689,Bor Undur CaF2 mine,Tourist Camp,UKC-15520,,46.26561,109.43947,,,SUM-076,,True,OpenStreetMap,node/5914938985,
+ACC-00690,Camp,Tourist Camp,UKC-15520,,43.89494,107.29856,,,SUM-189,,True,OpenStreetMap,node/5914939585,
+ACC-00691,Kinkora copper,Tourist Camp,UKC-15520,,43.78976,108.0281,,,SUM-188,,True,OpenStreetMap,node/5918306485,
+ACC-00692,Shuteen,Tourist Camp,UKC-15520,,43.85842,107.65488,,,SUM-189,,True,OpenStreetMap,node/5918306585,
+ACC-00693,Khubilaic Khan Resort Camp,Resort,UKC-45585,,47.84687,107.40877,,,SUM-200,ATR-0854,True,OpenStreetMap,node/5923887485,
+ACC-00697,TDS avarga toson,Hotel,UKC-18979,,47.18328,109.15053,,,SUM-138,ATR-0193,True,OpenStreetMap,node/5934021486,
+ACC-00698,Tsaaganuur Homestay,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.50419,89.73352,,,SUM-205,,True,OpenStreetMap,node/5949005987,
+ACC-00702,Selenge Baaz,Tourist Camp,UKC-15520,,49.44621,104.30856,,,SUM-302,,True,OpenStreetMap,node/6035820285,Сэлэнгэ бааз ГОК-ын амралт
+ACC-00703,Resort World Terelj,Resort,UKC-45585,,47.91,107.4054,,,SUM-200,ATR-1409,True,OpenStreetMap,node/6035835588,
+ACC-00705,Wild Camping,Tourist Camp,UKC-15520,,50.6552,100.2372,,,SUM-003,ATR-0001,True,OpenStreetMap,node/6047221306,
+ACC-00706,nergui,Hotel,UKC-18979,,43.57532,104.43497,,,SUM-125,,True,OpenStreetMap,node/6056206985,
+ACC-00707,Gobi Discovery -Yol Valley,Hotel,UKC-18979,,43.82467,103.92392,,,SUM-090,,True,OpenStreetMap,node/6070542988,
+ACC-00708,Tsagaan Suvraga Ger Camp,Tourist Camp,UKC-15520,,44.57483,105.77602,,,SUM-214,ATR-0011,True,OpenStreetMap,node/6070543085,
+ACC-00712,Hotel （MNT40000 USD15）,Hotel,UKC-18979,,46.09145,91.5483,,,SUM-088,,True,OpenStreetMap,node/6098814186,
+ACC-00713,Orgoo hotel MNT45000 USD17〜,Hotel,UKC-18979,,48.0033,91.64719,,,SUM-176,ATR-1179,True,OpenStreetMap,node/6101723085,
+ACC-00715,Arvaikheer Palace Hotel 「From MNT60000」,Hotel,UKC-18979,,46.26817,102.78195,,,SUM-014,ATR-0058,True,OpenStreetMap,node/6114640985,
+ACC-00718,Od hotel,Hotel,UKC-18979,,49.47139,105.95045,,,SUM-130,ATR-0333,True,OpenStreetMap,node/6154724586,Од буудал
+ACC-00721,Yeruugiin rashaan,Tourist Camp,UKC-15520,,49.01819,107.546,,,SUM-326,,True,OpenStreetMap,node/6189363387,Ерөөгийн рашаан
+ACC-00722,ikh govi,Tourist Camp,UKC-15520,,43.61009,108.62659,,,SUM-188,,True,OpenStreetMap,node/6200129386,
+ACC-00723,Khunkher amralt,Tourist Camp,UKC-15520,,46.77083,95.98273,,,SUM-173,ATR-1006,True,OpenStreetMap,node/6236563680,Хүнхэр амралт
+ACC-00724,Jingen uvuljuu,Lodge,UKC-19803,,47.53936,107.75617,,,SUM-015,,True,OpenStreetMap,node/6264906585,Жингэн өвөлжөө
+ACC-00725,Uvoljoo,Tourist Camp,UKC-15520,,48.29979,91.66315,,,SUM-316,,True,OpenStreetMap,node/6283977985,
+ACC-00726,Travel to Mongolia’s guest house,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.96976,89.96517,,,SUM-210,ATR-1551,True,OpenStreetMap,node/6301160503,
+ACC-00727,"""Mining camp of """"Ail Bayan""""""",Tourist Camp,UKC-15520,,43.71757,108.94661,,,SUM-311,,True,OpenStreetMap,node/6307902185,Айл баянгийн уурхай
+ACC-00728,Gobidiscovery tour,Hotel,UKC-18979,,43.77764,104.06839,,,SUM-304,,True,OpenStreetMap,node/6340965154,
+ACC-00729,Altay tour,Hotel,UKC-18979,,48.96775,89.90227,,,SUM-210,ATR-1551,True,OpenStreetMap,node/6349094785,
+ACC-00731,Shonhlai oil station,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,46.3862,96.27752,,,SUM-327,,True,OpenStreetMap,node/6362947589,Shonhlai oil station
+ACC-00735,Camel Track Guesthouse,Hostel,UKC-18974,,47.91179,106.90527,,,SUM-258,ATR-0168,True,OpenStreetMap,node/6380523386,
+ACC-00739,Amar Hotel,Hotel,UKC-18979,,47.91641,106.96088,,,SUM-069,ATR-1448,True,OpenStreetMap,node/6423721060,
+ACC-00740,Anchin otog tour camp,Tourist Camp,UKC-15520,,42.77858,109.73496,,,SUM-307,,True,OpenStreetMap,node/6427174085,Анчин отог
+ACC-00742,Zavhn budal,Hostel,UKC-18974,,47.7444,96.83924,,,SUM-290,ATR-1375,True,OpenStreetMap,node/6434792586,
+ACC-00743,Mukhar shivert,Tourist Camp,UKC-15520,,43.51959,104.07073,,,SUM-304,ATR-0012,True,OpenStreetMap,node/6457080185,Мухар шивэрт
+ACC-00745,"""City Guesthouse & Tours (4th floor, outside door code: 0929#)""",Hostel,UKC-18974,,47.9145,106.91198,,,SUM-258,ATR-0168,True,OpenStreetMap,node/6499558904,
+ACC-00746,Mongolian Budget Hostel,Hostel,UKC-18974,,47.91633,106.87791,,,SUM-053,ATR-0169,True,OpenStreetMap,node/6502790487,MBH
+ACC-00747,Bayan undral plant,Tourist Camp,UKC-15520,,47.84944,107.14126,,,SUM-069,ATR-0854,True,OpenStreetMap,node/6513546385,
+ACC-00748,"""""""BL"""" Guest house""",Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.45579,100.16189,,,SUM-003,ATR-0001,True,OpenStreetMap,node/6515790785,
+ACC-00749,Hantai,Tourist Camp,UKC-15520,,49.63684,103.10859,,,SUM-323,,True,OpenStreetMap,node/6521699787,
+ACC-00750,Altai Hotel (from 80000T),Hotel,UKC-18979,,46.37388,96.25796,,,SUM-327,,True,OpenStreetMap,node/6525803885,Алтан
+ACC-00751,Hotel Owl Sky,Hotel,UKC-18979,,48.96683,89.96248,,,SUM-210,ATR-1551,True,OpenStreetMap,node/6542622685,
+ACC-00752,Puntsoglin,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91285,106.88552,,,SUM-053,ATR-0095,True,OpenStreetMap,node/6559560886,Пунцоглин
+ACC-00756,Hotel,Hotel,UKC-18979,,48.58243,99.35209,,,SUM-179,ATR-0972,True,OpenStreetMap,node/6573645686,
+ACC-00757,Guesthouse - 20 000 double room,Hotel,UKC-18979,,48.58284,99.34966,,,SUM-179,ATR-0972,True,OpenStreetMap,node/6573657287,
+ACC-00758,Maral Guesthouse,Hotel,UKC-18979,,49.62646,100.15897,,,SUM-195,ATR-0043,True,OpenStreetMap,node/6573657288,
+ACC-00759,Gurvanbulag Camp,Tourist Camp,UKC-15520,,47.67876,103.5227,,,SUM-162,,True,OpenStreetMap,node/6580818689,
+ACC-00760,Kharakhorum Camp Anar,Tourist Camp,UKC-15520,,47.18149,102.79097,,,SUM-305,ATR-0050,True,OpenStreetMap,node/6580818690,
+ACC-00761,Khustai Camp 2,Tourist Camp,UKC-15520,,47.57898,105.80007,,,SUM-008,ATR-0010,True,OpenStreetMap,node/6580818988,Khustai Camp 2 (tent)
+ACC-00762,Khan Khugnu Nomadic Family Road,Tourist Camp,UKC-15520,,47.29733,103.63176,,,SUM-306,ATR-0200,True,OpenStreetMap,node/6580818991,
+ACC-00763,Ugii Lake Camping Site (Tent),Tourist Camp,UKC-15520,,47.74901,102.78067,,,SUM-209,ATR-0434,True,OpenStreetMap,node/6580818999,
+ACC-00764,Khugnu Khan Tent Location,Tourist Camp,UKC-15520,,47.27802,103.64659,,,SUM-229,ATR-0200,True,OpenStreetMap,node/6580819087,
+ACC-00765,Free camping spot,Tourist Camp,UKC-15520,,50.55054,100.15737,,,SUM-303,ATR-0001,True,OpenStreetMap,node/6580859388,
+ACC-00766,Orkhon Valley Tent Camping Site,Tourist Camp,UKC-15520,,46.86629,102.30653,,,SUM-025,ATR-1478,True,OpenStreetMap,node/6581438485,
+ACC-00767,Gon-tes tour ger camp,Tourist Camp,UKC-15520,,50.43144,100.15492,,,SUM-003,ATR-0001,True,OpenStreetMap,node/6586069685,гүн-тэс тур
+ACC-00768,Enkhtal,Hotel,UKC-18979,,49.11924,101.45056,,,SUM-230,,True,OpenStreetMap,node/6590472126,
+ACC-00770,Tuuls 2 room,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.89456,106.9291,,,SUM-299,ATR-1522,True,OpenStreetMap,node/6595626858,
+ACC-00771,oin bulag,Tourist Camp,UKC-15520,,48.12265,106.88201,,,SUM-116,ATR-1004,True,OpenStreetMap,node/6597752085,Ойн булаг
+ACC-00773,Sukhbaatar aimag Sukhbaatar sum Sukhee ah zunjaa,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.41424,113.44596,,,SUM-260,,True,OpenStreetMap,node/6611632786,
+ACC-00775,Gobi Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.92488,106.90647,,,SUM-116,ATR-0167,True,OpenStreetMap,node/6630329557,
+ACC-00776,Camel Riding Camp,Tourist Camp,UKC-15520,,43.77674,102.27263,,,SUM-246,ATR-0003,True,OpenStreetMap,node/6635266089,
+ACC-00777,Dungenee Camp,Tourist Camp,UKC-15520,,43.50234,104.02656,,,SUM-304,ATR-0012,True,OpenStreetMap,node/6635266092,
+ACC-00778,Khuleelt Akh,Tourist Camp,UKC-15520,,43.56636,104.41439,,,SUM-125,,True,OpenStreetMap,node/6635266093,
+ACC-00779,Gobi 3 Saikhan Camp,Tourist Camp,UKC-15520,,43.61553,104.32062,,,SUM-304,,True,OpenStreetMap,node/6635266293,
+ACC-00780,"""Nevt amralt, Duut sum""",Hotel,UKC-18979,,47.5306,91.70965,,,SUM-144,,True,OpenStreetMap,node/6640210486,"""Нэвт амралт, Дуут сум"""
+ACC-00781,Tunga ger,Tourist Camp,UKC-15520,,48.15438,99.75074,,,SUM-265,ATR-0007,True,OpenStreetMap,node/6645326887,
+ACC-00782,Gobi Oasis 2,Tourist Camp,UKC-15520,,44.1634,103.67759,,,SUM-090,ATR-0009,True,OpenStreetMap,node/6647187385,
+ACC-00783,Dorjsuren's Homestay,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.02126,111.64298,,,SUM-123,,True,OpenStreetMap,node/6648437885,
+ACC-00784,GER CAMPING,Tourist Camp,UKC-15520,,50.53432,100.39641,,,SUM-115,ATR-0001,True,OpenStreetMap,node/6660048289,
+ACC-00785,Great camping spot,Tourist Camp,UKC-15520,,44.01901,102.9968,,,SUM-246,ATR-1311,True,OpenStreetMap,node/6663084085,
+ACC-00786,Camp with shellers for tents,Tourist Camp,UKC-15520,,51.5507,99.30897,,,SUM-100,,True,OpenStreetMap,node/6679949686,
+ACC-00787,ART 88 Resort,Resort,UKC-45585,,50.67962,100.23769,,,SUM-003,ATR-0001,True,OpenStreetMap,node/6687249685,арт88 ресорт
+ACC-00790,near yurt,Tourist Camp,UKC-15520,,48.36976,106.20666,,,SUM-077,ATR-1588,True,OpenStreetMap,node/6693899385,
+ACC-00791,rain rescue with a family in the yurt,Tourist Camp,UKC-15520,,47.9379,106.52108,,,SUM-255,ATR-0748,True,OpenStreetMap,node/6694596586,
+ACC-00792,Nash dom USSR,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,51.48631,100.67474,,,SUM-303,ATR-0001,True,OpenStreetMap,node/6698500015,Наш дом СССР
+ACC-00793,Nice family ger camp with private hot spring pools,Tourist Camp,UKC-15520,,47.06522,102.10494,,,SUM-314,ATR-1456,True,OpenStreetMap,node/6699746086,
+ACC-00795,Baavgai,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.09752,112.66957,,,SUM-193,,True,OpenStreetMap,node/6699750114,Баавгай
+ACC-00796,baavgai 2019,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.09746,112.66959,,,SUM-193,,True,OpenStreetMap,node/6699750685,баавгай 2019
+ACC-00797,URKEN hotel,Hotel,UKC-18979,,48.97182,89.96123,,,SUM-210,ATR-1551,True,OpenStreetMap,node/6703665126,
+ACC-00798,Goviin urguu (tourist ger camp),Tourist Camp,UKC-15520,,43.55671,104.03304,,,SUM-047,ATR-0012,True,OpenStreetMap,node/6703678364,
+ACC-00799,Dalai Vam Ger Camp,Tourist Camp,UKC-15520,,49.04724,99.48994,,,SUM-251,,True,OpenStreetMap,node/6706708800,
+ACC-00800,near fence,Tourist Camp,UKC-15520,,47.8579,105.18772,,,SUM-183,,True,OpenStreetMap,node/6715645287,
+ACC-00801,welcome by plant security,Tourist Camp,UKC-15520,,47.1539,102.99062,,,SUM-305,ATR-0052,True,OpenStreetMap,node/6721247685,
+ACC-00802,fever after rain,Tourist Camp,UKC-15520,,47.29154,102.71573,,,SUM-305,ATR-1291,True,OpenStreetMap,node/6725379185,
+ACC-00803,Kholboo Dendger,Tourist Camp,UKC-15520,,46.98519,107.84114,,,SUM-030,,True,OpenStreetMap,node/6744000885,
+ACC-00804,Bukhtiin Guur,Tourist Camp,UKC-15520,,46.90082,107.76558,,,SUM-030,,True,OpenStreetMap,node/6744000886,
+ACC-00806,Middle of Nowhere,Hotel,UKC-18979,,50.38585,99.31337,,,SUM-286,,True,OpenStreetMap,node/6769395386,
+ACC-00807,Town Yard Hostel and Tours,Hostel,UKC-18974,,47.91993,106.89375,,,SUM-053,ATR-1212,True,OpenStreetMap,node/6783202605,
+ACC-00809,Seruen Hotel,Hotel,UKC-18979,,48.96717,89.96734,,,SUM-210,ATR-1551,True,OpenStreetMap,node/6789026266,
+ACC-00810,Altai Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.96786,89.96735,,,SUM-210,ATR-1551,True,OpenStreetMap,node/6789030036,
+ACC-00811,Bastau Hotel,Hotel,UKC-18979,,48.96783,89.96719,,,SUM-210,ATR-1551,True,OpenStreetMap,node/6789030037,
+ACC-00812,Altai Hotel,Hotel,UKC-18979,,48.75896,98.28797,,,SUM-276,,True,OpenStreetMap,node/6795194286,Алтай Зочид Буудал
+ACC-00813,Kazakh nomads,Hotel,UKC-18979,,48.96485,89.93514,,,SUM-210,ATR-1551,True,OpenStreetMap,node/6796147685,
+ACC-00814,mera kemp,Tourist Camp,UKC-15520,,43.68742,105.5594,,,SUM-121,,True,OpenStreetMap,node/6796168986,мера кемп
+ACC-00816,Hasu Shivert rashaan suvilal,Resort,UKC-45585,,47.64342,101.52868,,,SUM-026,,True,OpenStreetMap,node/6798226585,Хасу Шивэрт рашаан сувилал
+ACC-00817,Motel,Hotel,UKC-18979,,49.02149,111.62743,,,SUM-123,,True,OpenStreetMap,node/6839251785,
+ACC-00818,Soyuz tur,Lodge,UKC-19803,,51.49459,100.67089,,,SUM-303,ATR-0001,True,OpenStreetMap,node/6851609386,Союз тур
+ACC-00819,Talbulag,Tourist Camp,UKC-15520,,46.911,113.03062,,,SUM-260,,True,OpenStreetMap,node/6855142985,Талбулаг
+ACC-00821,"""2 beds, heating, privacy.""",Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,46.46493,94.10253,,,SUM-127,,True,OpenStreetMap,node/6911285886,Говь-Алтай Дарив сум
+ACC-00822,Dognuur bridge,Tourist Camp,UKC-15520,,48.34039,115.39319,,,SUM-063,,True,OpenStreetMap,node/6915140685,Догнуур гүүр
+ACC-00823,kharganii tsar,Tourist Camp,UKC-15520,,46.85185,114.42922,,,SUM-260,,True,OpenStreetMap,node/6930069187,харганы цар
+ACC-00825,TAKHI RESORT,Resort,UKC-45585,,47.85663,107.41843,,,SUM-200,ATR-0854,True,OpenStreetMap,node/6992736286,
+ACC-00827,Ganboldiinh,Hotel,UKC-18979,,47.64672,105.26243,,,SUM-183,,True,OpenStreetMap,node/6998128287,
+ACC-00828,Deed ail,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.454,101.5242,,,SUM-095,,True,OpenStreetMap,node/6998130285,
+ACC-00829,Chandmani camping,Tourist Camp,UKC-15520,,45.71972,104.98714,,,SUM-153,,True,OpenStreetMap,node/7013012388,Чандмань хонхор
+ACC-00830,Ger camp,Tourist Camp,UKC-15520,,47.33152,95.80262,,,SUM-173,,True,OpenStreetMap,node/7021481532,
+ACC-00831,Sum tourist camp,Tourist Camp,UKC-15520,,47.83556,107.6228,,,SUM-147,,True,OpenStreetMap,node/7040397185,Сүм жуулчны бааз
+ACC-00834,Tavan Bogd Hotel,Hotel,UKC-18979,,48.96781,89.96667,,,SUM-210,ATR-1551,True,OpenStreetMap,node/7151238185,Таван Богд зочид буудал
+ACC-00835,19 talbai,Tourist Camp,UKC-15520,,46.96598,116.25192,,,SUM-191,,True,OpenStreetMap,node/7178798885,19-р цооног
+ACC-00836,Doloon uul,Hotel,UKC-18979,,51.62123,100.53077,,,SUM-303,ATR-0001,True,OpenStreetMap,node/7187457596,
+ACC-00838,Dul tourist camp,Tourist Camp,UKC-15520,,50.49347,100.16075,,,SUM-003,ATR-0001,True,OpenStreetMap,node/7200300685,Дөл жуулчны бааз
+ACC-00846,Mandala Hotel,Hotel,UKC-18979,,47.91301,106.86476,,,SUM-053,ATR-1406,True,OpenStreetMap,node/7294257885,
+ACC-00854,Tavantolgoi Railway Camp5,Tourist Camp,UKC-15520,,43.9138,107.96042,,,SUM-188,,True,OpenStreetMap,node/7402298486,
+ACC-00855,Otgoo akhiin zuslan,Tourist Camp,UKC-15520,,48.77322,110.89735,,,SUM-071,,True,OpenStreetMap,node/7402312385,
+ACC-00856,Tavantolgoi railway camp,Tourist Camp,UKC-15520,,43.25309,106.03419,,,SUM-038,,True,OpenStreetMap,node/7402312386,TTZ uuriin zuukh
+ACC-00857,Bridge and Optic cable TTZ,Tourist Camp,UKC-15520,,43.2566,106.05389,,,SUM-038,,True,OpenStreetMap,node/7402312387,Таван толгой ТЗ гүүр Оптик кабелийн огтлолцол
+ACC-00858,TTZB1,Tourist Camp,UKC-15520,,43.80344,105.72908,,,SUM-121,,True,OpenStreetMap,node/7402312388,
+ACC-00859,TTZ Camp5,Tourist Camp,UKC-15520,,43.91379,107.96041,,,SUM-188,,True,OpenStreetMap,node/7402312389,
+ACC-00860,TTZ ZB2 camp,Tourist Camp,UKC-15520,,43.94155,106.40399,,,SUM-189,,True,OpenStreetMap,node/7402312390,
+ACC-00861,TTZ Camp2,Tourist Camp,UKC-15520,,43.94051,106.42001,,,SUM-189,,True,OpenStreetMap,node/7402312391,
+ACC-00863,Bugat Amralt,Tourist Camp,UKC-15520,,48.05514,107.40897,,,SUM-147,ATR-0002,True,OpenStreetMap,node/7412928985,Бугат Амралт
+ACC-00866,Tsengeg Khuree,Tourist Camp,UKC-15520,,48.05409,106.86166,,,SUM-116,ATR-1004,True,OpenStreetMap,node/7455697285,Цэнгэг хүрээ
+ACC-00867,Noyod zochid buudal,Hotel,UKC-18979,,47.47231,101.45547,,,SUM-149,ATR-1114,True,OpenStreetMap,node/7455876730,Ноёд зочид буудал
+ACC-00868,Kharuulyn bair,Tourist Camp,UKC-15520,,52.03033,99.06597,,,SUM-100,,True,OpenStreetMap,node/7460789987,Харуулын байр
+ACC-00869,Talyn Meltes,Tourist Camp,UKC-15520,,42.77737,96.43798,,,SUM-120,,True,OpenStreetMap,node/7460790085,Талын Мэлтэс
+ACC-00870,Chuka akhyn lager,Tourist Camp,UKC-15520,,48.03576,107.02025,,,SUM-258,ATR-1446,True,OpenStreetMap,node/7474816185,Чука ахын лагер
+ACC-00871,게르,Hotel,UKC-18979,,43.71965,104.0571,,,SUM-304,,True,OpenStreetMap,node/7477670488,게르-고비노마드
+ACC-00872,Namduumandal suvilal,Resort,UKC-45585,,48.05134,106.9702,,,SUM-258,ATR-1446,True,OpenStreetMap,node/7479656485,Намдуумандал сувилал
+ACC-00875,Khar zurkhnii khukh nuur,Tourist Camp,UKC-15520,,48.01904,108.94813,,,SUM-112,,True,OpenStreetMap,node/7541223586,Хар зүрхний хөх нуур
+ACC-00876,Zelter Camp,Tourist Camp,UKC-15520,,50.22174,104.75943,,,SUM-282,,True,OpenStreetMap,node/7553435185,Зэлтэр амралт
+ACC-00883,Airag nuur,Tourist Camp,UKC-15520,,49.01385,96.10383,,,SUM-254,,True,OpenStreetMap,node/7607967785,
+ACC-00884,Bayan Buir amralt,Hotel,UKC-18979,,47.72502,117.77456,,,SUM-297,,True,OpenStreetMap,node/7626627085,Баян Буйр амралт
+ACC-00885,Buren,Hotel,UKC-18979,,46.92317,105.05792,,,SUM-080,,True,OpenStreetMap,node/7630880386,Бүрэн
+ACC-00886,Anguush's home,Tourist Camp,UKC-15520,,47.76924,107.2428,,,SUM-200,ATR-0854,True,OpenStreetMap,node/7647395585,Ангуушын гэр
+ACC-00887,Kharaa Hotel,Hotel,UKC-18979,,49.46212,105.96027,,,SUM-130,ATR-0333,True,OpenStreetMap,node/7656869687,
+ACC-00888,Duliin zuslan,Tourist Camp,UKC-15520,,48.0951,106.41027,,,SUM-046,,True,OpenStreetMap,node/7658390785,Дөлийн зуслан
+ACC-00889,Biger Sand spa,Tourist Camp,UKC-15520,,45.72944,97.33302,,,SUM-070,,True,OpenStreetMap,node/7679423886,Бигэр элсэн сувилал хүлээн авах
+ACC-00890,Hometown,Tourist Camp,UKC-15520,,45.73116,104.98278,,,SUM-153,,True,OpenStreetMap,node/7679737085,Хөдөө гэр
+ACC-00891,Road,Tourist Camp,UKC-15520,,48.10495,105.32973,,,SUM-285,,True,OpenStreetMap,node/7680285185,
+ACC-00892,Orgomj bulan,Tourist Camp,UKC-15520,,49.88333,98.86648,,,SUM-096,,True,OpenStreetMap,node/7693475685,Оргомж булан
+ACC-00893,Camp2khudag,Tourist Camp,UKC-15520,,43.89022,106.42183,,,SUM-189,,True,OpenStreetMap,node/7700761485,
+ACC-00894,Shiliin bogd juulchny baaz,Tourist Camp,UKC-15520,,45.52506,114.55998,,,SUM-126,,True,OpenStreetMap,node/7705001185,Шилийн богд жуулчны бааз
+ACC-00895,Ikh tengeriin uud amralt,Tourist Camp,UKC-15520,,48.32138,96.05358,,,SUM-156,,True,OpenStreetMap,node/7716579085,Их тэнгэрийн үүд амралт
+ACC-00896,Khar termes,Tourist Camp,UKC-15520,,49.33242,93.15536,,,SUM-185,,True,OpenStreetMap,node/7728032887,Хар тэрмэс
+ACC-00898,Naadam,Hotel,UKC-18979,,49.03386,104.03702,,,SUM-034,ATR-1510,True,OpenStreetMap,node/7728211086,Наадам
+ACC-00899,altan uul,Tourist Camp,UKC-15520,,49.82086,102.62368,,,SUM-269,,True,OpenStreetMap,node/7733033585,
+ACC-00900,hargal,Tourist Camp,UKC-15520,,49.90962,102.73753,,,SUM-269,,True,OpenStreetMap,node/7733033785,
+ACC-00901,Doloon Uul,Hotel,UKC-18979,,51.49948,100.67557,,,SUM-303,ATR-0001,True,OpenStreetMap,node/7735296138,Долоон Уул
+ACC-00904,terelj 01,Tourist Camp,UKC-15520,,47.92646,107.61285,,,SUM-147,ATR-0002,True,OpenStreetMap,node/7796500486,тэрэлж 01
+ACC-00905,terelj 11,Tourist Camp,UKC-15520,,47.8036,107.54843,,,SUM-147,ATR-0123,True,OpenStreetMap,node/7796500487,тэрэлж 11
+ACC-00906,terelj chinggis statue,Tourist Camp,UKC-15520,,47.92943,107.59925,,,SUM-147,ATR-0002,True,OpenStreetMap,node/7796500686,тэрэлж чингис хөшөө
+ACC-00907,terelj 03,Tourist Camp,UKC-15520,,47.91189,107.67232,,,SUM-147,,True,OpenStreetMap,node/7796500687,тэрэлж 03
+ACC-00908,terelj 04,Tourist Camp,UKC-15520,,47.88147,107.65965,,,SUM-147,,True,OpenStreetMap,node/7796500688,тэрэлж 04
+ACC-00909,terelj 02,Tourist Camp,UKC-15520,,47.92549,107.63437,,,SUM-147,ATR-0002,True,OpenStreetMap,node/7796500785,тэрэлж 02
+ACC-00910,terelj 07,Tourist Camp,UKC-15520,,47.84612,107.57528,,,SUM-147,ATR-1409,True,OpenStreetMap,node/7796500886,тэрэлж 07
+ACC-00911,terelj 08,Tourist Camp,UKC-15520,,47.8174,107.55908,,,SUM-147,,True,OpenStreetMap,node/7796500887,тэрэлж 08
+ACC-00912,terelj 09,Tourist Camp,UKC-15520,,47.81349,107.55316,,,SUM-147,ATR-0123,True,OpenStreetMap,node/7796500888,тэрэлж 09
+ACC-00913,terelj 10,Tourist Camp,UKC-15520,,47.80891,107.55142,,,SUM-147,ATR-0123,True,OpenStreetMap,node/7796500889,тэрэлж 10
+ACC-00914,Khagiin khar nuuryn zamd,Tourist Camp,UKC-15520,,48.21419,108.05452,,,SUM-049,,True,OpenStreetMap,node/7798501085,Хагийн хар нуурын замд
+ACC-00915,Tourist camp gurmiin nuur,Tourist Camp,UKC-15520,,47.81553,112.13739,,,SUM-039,,True,OpenStreetMap,node/7802460885,Гүрмийн нуурын жуулчны бааз
+ACC-00931,Tarvaga,Tourist Camp,UKC-15520,,49.05574,102.22546,,,SUM-031,,True,OpenStreetMap,node/7834045385,Тарвага
+ACC-00933,tsanhi,Tourist Camp,UKC-15520,,43.70551,105.44065,,,SUM-121,,True,OpenStreetMap,node/7856555385,
+ACC-00936,xodoo 2020,Tourist Camp,UKC-15520,,48.81984,103.95857,,,SUM-224,,True,OpenStreetMap,node/7860705085,
+ACC-00939,ger 2,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.88246,106.85493,,,SUM-299,ATR-1519,True,OpenStreetMap,node/7919277685,
+ACC-00940,Shar bulgyn rashaan,Tourist Camp,UKC-15520,,48.15092,108.08814,,,SUM-049,,True,OpenStreetMap,node/7940822385,Шар булгын рашаан
+ACC-00946,Duk gazar,Hostel,UKC-18974,,47.77414,106.72442,,,SUM-299,ATR-0813,True,OpenStreetMap,node/7940827086,
+ACC-00948,Elstei mankhantai gol Yag 2020,Tourist Camp,UKC-15520,,47.09064,103.90973,,,SUM-078,,True,OpenStreetMap,node/7940828385,Элстэй манхантай гол Яг 2020
+ACC-00949,Tuul gol altanbulag,Tourist Camp,UKC-15520,,47.74201,106.29218,,,SUM-008,ATR-0910,True,OpenStreetMap,node/7940828386,
+ACC-00950,Rashaant els gol,Tourist Camp,UKC-15520,,47.07019,104.21359,,,SUM-078,,True,OpenStreetMap,node/7940828485,
+ACC-00951,Suudrevch,Tourist Camp,UKC-15520,,47.26355,103.84014,,,SUM-078,ATR-0063,True,OpenStreetMap,node/7940828685,
+ACC-00952,Erdenet Inn zochid buudal,Hotel,UKC-18979,,49.03075,104.05689,,,SUM-034,ATR-0163,True,OpenStreetMap,node/7941163682,Эрдэнэт Инн зочид буудал
+ACC-00954,Base Camp Monkh Khairkhan,Tourist Camp,UKC-15520,,46.95075,91.4607,,,SUM-194,,True,OpenStreetMap,node/7960843324,
+ACC-00955,Burjigar ore mining,Tourist Camp,UKC-15520,,45.81187,109.19376,,,SUM-002,,True,OpenStreetMap,node/7972417485,Буржигар жоншны уурхай
+ACC-00956,Bor Khujir - ore mining,Tourist Camp,UKC-15520,,46.55701,109.24562,,,SUM-129,,True,OpenStreetMap,node/7972417585,Бор Хужир - жоншны уурхай
+ACC-00958,Ulgiin khiid,Tourist Camp,UKC-15520,,43.602,108.20902,,,SUM-188,,True,OpenStreetMap,node/7999567486,
+ACC-00961,land togol,Tourist Camp,UKC-15520,,47.88739,106.98982,,,SUM-069,ATR-1335,True,OpenStreetMap,node/8015283185,
+ACC-00963,Badiv,Hotel,UKC-18979,,46.30742,105.56364,,,SUM-001,,True,OpenStreetMap,node/8093373417,Бадив
+ACC-00965,Surgiin nuga,Hotel,UKC-18979,,49.49938,104.28812,,,SUM-243,,True,OpenStreetMap,node/8220026592,Сүргийн нуга
+ACC-00966,Bishrelt,Hotel,UKC-18979,,49.63685,100.15933,,,SUM-195,ATR-0043,True,OpenStreetMap,node/8237165512,Бишрэлт
+ACC-00969,Aznai,Hotel,UKC-18979,,46.36343,113.57577,,,SUM-016,ATR-0197,True,OpenStreetMap,node/8253233092,
+ACC-00971,Buudal,Hotel,UKC-18979,,46.77254,107.14572,,,SUM-044,,True,OpenStreetMap,node/8256572387,Буудал
+ACC-00972,SUMBER ALT [60.000 single room],Hotel,UKC-18979,,46.35308,108.38473,,,SUM-257,ATR-1401,True,OpenStreetMap,node/8289039787,
+ACC-00979,Ulaan khad,Tourist Camp,UKC-15520,,45.72059,104.94909,,,SUM-153,,True,OpenStreetMap,node/8331009118,
+ACC-00980,CHANDMAI OVOO,Tourist Camp,UKC-15520,,45.72661,104.97682,,,SUM-153,,True,OpenStreetMap,node/8331011555,Чанпмань
+ACC-00982,Arbat camp,Resort,UKC-45585,,47.72183,107.19298,,,SUM-244,,True,OpenStreetMap,node/8372151117,Арбат амралтын газар
+ACC-00983,Joker,Hotel,UKC-18979,,47.91525,106.94014,,,SUM-069,ATR-1448,True,OpenStreetMap,node/8398853417,
+ACC-00989,Mirage Tourist Camp,Tourist Camp,UKC-15520,,47.89462,107.42573,,,SUM-200,ATR-1409,True,OpenStreetMap,node/8487990218,
+ACC-00990,Zochnii Tokhoi,Tourist Camp,UKC-15520,,48.35301,106.83971,,,SUM-029,,True,OpenStreetMap,node/8520071417,Зочны тохой
+ACC-01007,The Pavilions Mongolia,Hotel,UKC-18979,,47.04733,102.70771,,,SUM-305,,True,OpenStreetMap,node/8901567358,
+ACC-01009,PAMUK RESORT,Resort,UKC-45585,,48.9752,89.98245,,,SUM-210,ATR-1551,True,OpenStreetMap,node/8917097817,ПАМУК РЕСОРТ
+ACC-01011,Goliin Ulaan Camp,Tourist Camp,UKC-15520,,48.42466,94.5806,,,SUM-291,,True,OpenStreetMap,node/8926517417,Голын улаан Камп
+ACC-01013,Camping free,Tourist Camp,UKC-15520,,48.18719,99.80545,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9022952517,Майхантай буудаллах газар
+ACC-01017,Batukhan camp,Tourist Camp,UKC-15520,,48.94306,110.87137,,,SUM-071,,True,OpenStreetMap,node/9106278317,Батуханы өвөлжөө
+ACC-01018,Batukhan's winter house,Tourist Camp,UKC-15520,,48.94784,110.86434,,,SUM-071,,True,OpenStreetMap,node/9106278417,Батуханы өвөлжөө
+ACC-01019,Tunkhel Tour amraltiin gazar,Resort,UKC-45585,,48.65671,106.76456,,,SUM-186,,True,OpenStreetMap,node/9123522817,Түнхэл тур амралтын газар
+ACC-01020,Khur hotel,Hotel,UKC-18979,,43.56927,104.42549,,,SUM-125,,True,OpenStreetMap,node/9250482417,Хур зочид буудал
+ACC-01021,Muunuguu farmer,Tourist Camp,UKC-15520,,48.94303,110.87133,,,SUM-071,,True,OpenStreetMap,node/9258969117,Мөөнөгөө өвөлжөө
+ACC-01022,TTZ Camp TT-GS,Tourist Camp,UKC-15520,,43.27132,106.03936,,,SUM-038,,True,OpenStreetMap,node/9270102317,
+ACC-01024,Baatarvan trans,Tourist Camp,UKC-15520,,43.19331,101.18527,,,SUM-165,,True,OpenStreetMap,node/9656068817,Баатарван Транс
+ACC-01025,Birj Guanz Delguur Buudal,Hotel,UKC-18979,,49.12076,112.67401,,,SUM-041,,True,OpenStreetMap,node/9684613843,Бирж Гуанз Дэлгүүр Буудал
+ACC-01027,Erdene Motel & Karaoke,Hotel,UKC-18979,,46.16624,112.95316,,,SUM-298,,True,OpenStreetMap,node/9740852253,Эрдэнэ буудал
+ACC-01029,Undsen otog,Tourist Camp,UKC-15520,,49.15002,87.94308,,,SUM-289,ATR-0008,True,OpenStreetMap,node/9794182847,Үндсэн отог
+ACC-01030,Mungun Agt,Tourist Camp,UKC-15520,,48.11689,108.70041,,,SUM-192,,True,OpenStreetMap,node/9845834617,Мөнгөн Агт
+ACC-01031,Tsetsegt nuga,Tourist Camp,UKC-15520,,48.41374,106.93857,,,SUM-029,,True,OpenStreetMap,node/9862428717,
+ACC-01032,Shilen Khiits camping,Tourist Camp,UKC-15520,,47.88355,117.88105,,,SUM-297,,True,OpenStreetMap,node/9878295517,Шилэн хийц амралт
+ACC-01033,Buiriin Tolio,Tourist Camp,UKC-15520,,47.86394,117.88978,,,SUM-297,,True,OpenStreetMap,node/9878297917,Буйрын Толио
+ACC-01034,Buir Family Resort,Resort,UKC-45585,,47.87643,117.88503,,,SUM-297,,True,OpenStreetMap,node/9878297918,Буйр Гэр Бүлийн Амралт
+ACC-01035,Temuge Camp,Tourist Camp,UKC-15520,,47.88947,117.8799,,,SUM-297,,True,OpenStreetMap,node/9878313717,Тэмүгэ Амралт
+ACC-01036,Uvuu lager,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.0787,106.86064,,,SUM-116,ATR-1004,True,OpenStreetMap,node/9890968417,Өвөө лагерь
+ACC-01037,Maidar san juulchny baaz,Tourist Camp,UKC-15520,,47.44766,101.51678,,,SUM-089,ATR-1114,True,OpenStreetMap,node/9896944323,Майдар сан жуулчны бааз
+ACC-01038,Camping site,Tourist Camp,UKC-15520,,48.14026,99.78974,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9899198301,Майхантай буудаллах газар
+ACC-01039,Nokhoi unadagiin shavar,Tourist Camp,UKC-15520,,48.30415,101.26541,,,SUM-154,,True,OpenStreetMap,node/9899468017,Нохой унадагийн шавар
+ACC-01040,Otgontenger amralt,Tourist Camp,UKC-15520,,47.55595,97.77129,,,SUM-228,,True,OpenStreetMap,node/9901782117,
+ACC-01041,Akhmadiin amralt,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.64644,101.53199,,,SUM-026,,True,OpenStreetMap,node/9903169313,Ахмадын амралт
+ACC-01042,Tamir zuslan,Lodge,UKC-19803,,47.58962,101.53646,,,SUM-026,ATR-0044,True,OpenStreetMap,node/9903214431,Тамир зуслан
+ACC-01043,Chinggisiin khuree juulchni baaz,Tourist Camp,UKC-15520,,47.43943,101.48844,,,SUM-089,ATR-1114,True,OpenStreetMap,node/9903214457,Чингисийн хүрээ жуулчны бааз
+ACC-01044,Hotel,Hotel,UKC-18979,,47.31747,101.11173,,,SUM-089,,True,OpenStreetMap,node/9903214469,Зочид буудал
+ACC-01045,Juulchni baaz,Tourist Camp,UKC-15520,,47.26796,101.14468,,,SUM-089,,True,OpenStreetMap,node/9903214470,Жуулчны бааз
+ACC-01046,Tourist camp,Tourist Camp,UKC-15520,,47.59557,101.24614,,,SUM-172,,True,OpenStreetMap,node/9903214473,Гэр түрээс
+ACC-01047,Tourist camp,Tourist Camp,UKC-15520,,47.52116,101.39655,,,SUM-172,ATR-0254,True,OpenStreetMap,node/9903214474,Гэр түрээс
+ACC-01048,Tourist camp,Tourist Camp,UKC-15520,,47.74961,102.77213,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9904381953,Гэр түрээс
+ACC-01049,Ekh undarga juulchny baaz,Tourist Camp,UKC-15520,,48.1865,99.75106,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696502,Эх ундарга жуулчны бааз
+ACC-01050,Battur,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.18417,99.769,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696503,Баттөр
+ACC-01051,Maikhan Tolgoi camp,Tourist Camp,UKC-15520,,48.18008,99.7626,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696504,Майхан толгой жуулчны бааз
+ACC-01052,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.18584,99.77447,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696505,Гэр түрээс
+ACC-01053,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.18641,99.78197,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696506,Гэр түрээс
+ACC-01054,Duut tsagaan dalai juulchny baaz,Tourist Camp,UKC-15520,,48.18561,99.7928,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696507,Дуут цагаан далай жуулчны бааз
+ACC-01055,Terkhiin tsagaannuur juulchny baaz,Tourist Camp,UKC-15520,,48.1857,99.795,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696508,Тэрхийн цагааннуур жуулчны бааз
+ACC-01056,Terkhiin tsagaannuur juulchny baaz,Tourist Camp,UKC-15520,,48.1857,99.80214,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696509,Тэрхийн цагааннуур жуулчны бааз
+ACC-01057,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.18599,99.80273,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696510,Гэр түрээс
+ACC-01058,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.18534,99.80457,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696512,Гэр түрээс
+ACC-01059,Khorgyn uyanga juulchny baaz,Tourist Camp,UKC-15520,,48.18519,99.80695,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696513,Хоргын уянга жуулчны бааз
+ACC-01060,Sanj tulgatyn urguu juulchny baaz,Tourist Camp,UKC-15520,,48.18502,99.80848,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696514,Санж тулгатын өргөө жуулчны бааз
+ACC-01061,Ovoot Khairkhan juulchny baaz,Tourist Camp,UKC-15520,,48.18351,99.81322,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696515,Овоот Хайрхан жуулчны бааз
+ACC-01062,Ikh khorgo juulchny baaz,Tourist Camp,UKC-15520,,48.18204,99.81196,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911696516,Их хорго жуулчны бааз
+ACC-01063,Khorgo juulchny baaz,Tourist Camp,UKC-15520,,48.20441,99.8473,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911705055,Хорго жуулчны бааз
+ACC-01064,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.19407,99.85176,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911705056,Гэр түрээс
+ACC-01065,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.14868,99.74785,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911705057,Гэр түрээс
+ACC-01066,Dalai van juulchny baaz,Tourist Camp,UKC-15520,,48.143,99.76951,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911705058,Далай ван жуулчны бааз
+ACC-01067,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.14106,99.79885,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911705059,Гэр түрээс
+ACC-01068,Nuuryn ugluu juulchny baaz,Tourist Camp,UKC-15520,,48.14061,99.80389,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911705060,Нуурын өглөө жуулчны бааз
+ACC-01069,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.14099,99.80469,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911705061,Гэр түрээс
+ACC-01070,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.13995,99.81057,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911705063,Гэр түрээс
+ACC-01071,Khorgo,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.14942,99.89327,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911705064,Хорго
+ACC-01072,Terkh enkh juulchny baaz,Tourist Camp,UKC-15520,,48.18075,99.8102,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911710217,Тэрх энх жуулчны бааз
+ACC-01073,Khorgo-Urguu baaz,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.18003,99.81084,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911710218,Хорго-Өргөө бааз
+ACC-01074,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.17853,99.81479,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911710219,Гэр түрээс
+ACC-01075,Tsagaannuur juulchny baaz,Tourist Camp,UKC-15520,,48.17692,99.81145,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911710220,Цагааннуур жуулчны бааз
+ACC-01076,Badmaarag juulchny baaz,Tourist Camp,UKC-15520,,48.11745,99.93888,,,SUM-265,ATR-0007,True,OpenStreetMap,node/9911741031,Бадмаараг жуулчны бааз
+ACC-01077,Dolgoryn bulan juulchny baaz,Tourist Camp,UKC-15520,,48.22821,100.36744,,,SUM-265,ATR-1145,True,OpenStreetMap,node/9911741032,Долгорын булан жуулчны бааз
+ACC-01078,Chuluutyn khavtsal juulchny baaz,Tourist Camp,UKC-15520,,48.14242,100.27732,,,SUM-265,ATR-1463,True,OpenStreetMap,node/9911741033,Чулуутын хавцал жуулчны бааз
+ACC-01079,Altan nutag juulchny baaz,Tourist Camp,UKC-15520,,47.31802,101.64909,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759895,Алтан нутаг жуулчны бааз
+ACC-01080,Tsenkher jiguur juulchny baaz,Tourist Camp,UKC-15520,,47.31927,101.65519,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759896,Цэнхэр жигүүр жуулчны бааз
+ACC-01081,Shiveet mankhan juulchny baaz,Tourist Camp,UKC-15520,,47.32153,101.65817,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759897,Шивээт манхан жуулчны бааз
+ACC-01082,Khangai rezort juulchny baaz,Tourist Camp,UKC-15520,,47.32197,101.65688,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759898,Хангай резорт жуулчны бааз
+ACC-01083,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.32201,101.65371,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759899,Гэр түрээс
+ACC-01084,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.32308,101.65862,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759901,Гэр түрээс
+ACC-01085,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.32194,101.66376,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759903,Гэр түрээс
+ACC-01086,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.32352,101.66355,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759904,Гэр түрээс
+ACC-01087,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.32383,101.66582,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759906,Гэр түрээс
+ACC-01088,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.32042,101.70295,,,SUM-111,ATR-0006,True,OpenStreetMap,node/9911759908,Гэр түрээс
+ACC-01089,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.27851,101.97157,,,SUM-273,ATR-1124,True,OpenStreetMap,node/9911759909,Гэр түрээс
+ACC-01090,zochid buudal,Hotel,UKC-18979,,47.44569,101.75017,,,SUM-111,,True,OpenStreetMap,node/9911759910,зочид буудал
+ACC-01091,Ger buudal,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.4496,101.7524,,,SUM-111,,True,OpenStreetMap,node/9911759911,Гэр буудал
+ACC-01092,Ger buudal,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.45228,101.75483,,,SUM-111,,True,OpenStreetMap,node/9911759912,Гэр буудал
+ACC-01093,Khuch tuv,Hotel,UKC-18979,,47.46762,101.48232,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914785076,Хүч төв
+ACC-01094,Buyan zochid buudal,Hotel,UKC-18979,,47.47081,101.4703,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914785077,Буян зочид буудал
+ACC-01095,Tamir zochid buudal,Hotel,UKC-18979,,47.47494,101.46093,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914785078,Тамир зочид буудал
+ACC-01096,Od zochid buudal,Hotel,UKC-18979,,47.47627,101.45921,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914785079,Од зочид буудал
+ACC-01097,Mandala zochid buudal,Hotel,UKC-18979,,47.47373,101.45849,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914785080,Мандала зочид буудал
+ACC-01098,Bambar zochid buudal,Hotel,UKC-18979,,47.47611,101.45728,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914785081,Бамбар зочид буудал
+ACC-01099,Undram zochid buudal,Hotel,UKC-18979,,47.47259,101.45487,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914785083,Ундрам зочид буудал
+ACC-01100,Khas zochid buudal,Hotel,UKC-18979,,47.47832,101.45877,,,SUM-149,ATR-0044,True,OpenStreetMap,node/9914785084,Хас зочид буудал
+ACC-01101,Jargalan zochid buudal,Hotel,UKC-18979,,47.47751,101.45953,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914785085,Жаргалан зочид буудал
+ACC-01102,Naran zochid buudal,Hotel,UKC-18979,,47.47864,101.45751,,,SUM-149,ATR-0044,True,OpenStreetMap,node/9914785086,Наран зочид буудал
+ACC-01103,Malchin zochid buudal,Hotel,UKC-18979,,47.47369,101.44327,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914785088,Малчин зочид буудал
+ACC-01104,Khavtgai mod juulchny baaz,Tourist Camp,UKC-15520,,47.47953,101.42254,,,SUM-149,ATR-1385,True,OpenStreetMap,node/9914785746,Хавтгай мод жуулчны бааз
+ACC-01105,Gurvan bulgan juulchny baaz,Tourist Camp,UKC-15520,,47.49598,101.45256,,,SUM-149,ATR-0254,True,OpenStreetMap,node/9914785748,Гурван булган жуулчны бааз
+ACC-01106,Tsakhiur zochid buudal,Hotel,UKC-18979,,47.47812,101.45324,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914851611,Цахиур зочид буудал
+ACC-01107,Buyan zochid buudal,Hotel,UKC-18979,,47.47591,101.45156,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914851612,Буян зочид буудал
+ACC-01108,Arvis zochid buudal,Hotel,UKC-18979,,47.47851,101.45494,,,SUM-149,ATR-1114,True,OpenStreetMap,node/9914851613,Арвис зочид буудал
+ACC-01109,Den buudal,Hotel,UKC-18979,,47.53801,100.22543,,,SUM-119,,True,OpenStreetMap,node/9914857246,Дэн буудал
+ACC-01110,Ger turees,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.73795,101.58003,,,SUM-106,,True,OpenStreetMap,node/9914893661,Гэр түрээс
+ACC-01111,Ger turees,Hotel,UKC-18979,,48.8831,101.24165,,,SUM-106,,True,OpenStreetMap,node/9914893663,Гэр түрээс
+ACC-01112,Mandal tuv,Hotel,UKC-18979,,48.53183,101.37138,,,SUM-154,ATR-1165,True,OpenStreetMap,node/9914899933,Мандал төв
+ACC-01113,Norovlin zochid buudal,Hotel,UKC-18979,,48.52677,101.37293,,,SUM-154,ATR-1165,True,OpenStreetMap,node/9914899934,Норовлин зочид буудал
+ACC-01117,mail,Tourist Camp,UKC-15520,,48.01415,110.99475,,,SUM-027,,True,OpenStreetMap,node/9921715817,
+ACC-01119,Zuslan,Tourist Camp,UKC-15520,,48.11234,106.90777,,,SUM-258,ATR-1004,True,OpenStreetMap,node/9941444517,Зуслан
+ACC-01120,Tourist camp,Tourist Camp,UKC-15520,,47.75001,102.79626,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867206,Гэр түрээс
+ACC-01121,Tourist camp,Tourist Camp,UKC-15520,,47.75258,102.80301,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867207,Гэр түрээс
+ACC-01122,Tourist camp,Tourist Camp,UKC-15520,,47.75133,102.80531,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867208,Гэр түрээс
+ACC-01123,Tourist camp,Tourist Camp,UKC-15520,,47.75338,102.80807,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867209,Гэр түрээс
+ACC-01124,Tourist camp,Tourist Camp,UKC-15520,,47.75304,102.81094,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867210,Гэр түрээс
+ACC-01125,Tourist camp,Tourist Camp,UKC-15520,,47.75568,102.81326,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867211,Гэр түрээс
+ACC-01126,Tourist camp,Tourist Camp,UKC-15520,,47.75667,102.81497,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867212,Гэр түрээс
+ACC-01127,Tourist camp,Tourist Camp,UKC-15520,,47.7592,102.81852,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867213,Гэр түрээс
+ACC-01128,Tourist camp,Tourist Camp,UKC-15520,,47.76777,102.80609,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867214,Гэр түрээс
+ACC-01129,Tourist camp,Tourist Camp,UKC-15520,,47.77,102.81019,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867215,Гэр түрээс
+ACC-01130,Tourist camp,Tourist Camp,UKC-15520,,47.77251,102.81303,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946867216,Гэр түрээс
+ACC-01131,Tourist camp,Tourist Camp,UKC-15520,,47.77454,102.81363,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931117,Гэр түрээс
+ACC-01132,Tourist camp,Tourist Camp,UKC-15520,,47.78067,102.81718,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931118,Гэр түрээс
+ACC-01133,Tourist camp,Tourist Camp,UKC-15520,,47.78334,102.81793,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931119,Гэр түрээс
+ACC-01134,Tourist camp,Tourist Camp,UKC-15520,,47.78442,102.82013,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931120,Гэр түрээс
+ACC-01135,Tourist camp,Tourist Camp,UKC-15520,,47.78505,102.81827,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931121,Гэр түрээс
+ACC-01136,Ugii camp,Tourist Camp,UKC-15520,,47.78851,102.81822,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931122,Өгий жуулчны бааз
+ACC-01137,Tourist camp,Tourist Camp,UKC-15520,,47.79641,102.80554,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931123,Гэр түрээс
+ACC-01138,Tourist camp,Tourist Camp,UKC-15520,,47.79585,102.78969,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931124,Гэр түрээс
+ACC-01139,Tourist camp,Tourist Camp,UKC-15520,,47.79574,102.79196,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931125,Гэр түрээс
+ACC-01140,Tourist camp,Tourist Camp,UKC-15520,,47.79552,102.78489,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931127,Гэр түрээс
+ACC-01141,Tourist camp,Tourist Camp,UKC-15520,,47.79544,102.78197,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931128,Гэр түрээс
+ACC-01142,Tourist camp,Tourist Camp,UKC-15520,,47.79533,102.77851,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931129,Гэр түрээс
+ACC-01143,Tourist camp,Tourist Camp,UKC-15520,,47.79414,102.77202,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931130,Гэр түрээс
+ACC-01144,Tourist camp,Tourist Camp,UKC-15520,,47.79403,102.76812,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931132,Гэр түрээс
+ACC-01145,Tourist camp,Tourist Camp,UKC-15520,,47.78967,102.77557,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931133,Гэр түрээс
+ACC-01146,Ugii tour camp,Tourist Camp,UKC-15520,,47.78712,102.77037,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931134,Өгий тур жуулчны бааз
+ACC-01147,Tourist camp,Tourist Camp,UKC-15520,,47.79143,102.76174,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931135,Гэр түрээс
+ACC-01148,Tourist camp,Tourist Camp,UKC-15520,,47.7899,102.74288,,,SUM-209,ATR-0434,True,OpenStreetMap,node/9946931136,Гэр түрээс
+ACC-01149,Motel,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.04294,100.50735,,,SUM-218,,True,OpenStreetMap,node/9946931137,Дэн буудал
+ACC-01150,Буугаад морд,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.0262,100.41341,,,SUM-218,ATR-1463,True,OpenStreetMap,node/9946931138,Буугаад морд
+ACC-01151,Tourist camp,Tourist Camp,UKC-15520,,48.09333,100.29489,,,SUM-218,ATR-1463,True,OpenStreetMap,node/9946931139,Гэр түрээс
+ACC-01152,Tourist camp,Tourist Camp,UKC-15520,,48.09389,100.31052,,,SUM-218,ATR-1463,True,OpenStreetMap,node/9946931140,Гэр түрээс
+ACC-01153,Batchuluut,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.09625,100.31821,,,SUM-218,ATR-1463,True,OpenStreetMap,node/9946931141,Гэр түрээс
+ACC-01154,Tourist camp,Tourist Camp,UKC-15520,,48.10683,100.28905,,,SUM-218,ATR-1463,True,OpenStreetMap,node/9946931142,Гэр түрээс
+ACC-01155,Tourist camp,Tourist Camp,UKC-15520,,48.12858,100.2743,,,SUM-218,ATR-1463,True,OpenStreetMap,node/9946931143,Гэр түрээс
+ACC-01156,Жаргалант хайрхан,Hotel,UKC-18979,,48.60386,101.93613,,,SUM-294,,True,OpenStreetMap,node/9946931144,Гэр түрээс
+ACC-01157,Khuslen,Hotel,UKC-18979,,48.60776,101.9435,,,SUM-294,,True,OpenStreetMap,node/9946931145,Хүслэн дэн буудал
+ACC-01158,Hunnu hotel,Hotel,UKC-18979,,48.60901,101.93879,,,SUM-294,,True,OpenStreetMap,node/9946931147,Хүннү зочид буудал
+ACC-01159,Батгал хайрхан,Hotel,UKC-18979,,48.60827,101.9365,,,SUM-294,,True,OpenStreetMap,node/9946931150,Гэр түрээс
+ACC-01160,Дэлгэрэнгүй,Hotel,UKC-18979,,47.85471,99.42995,,,SUM-301,,True,OpenStreetMap,node/9946931151,Дэлгэрэнгүй дэн буудал
+ACC-01161,Дэн буудал,Hotel,UKC-18979,,47.85559,99.42775,,,SUM-301,,True,OpenStreetMap,node/9946931152,Дэн буудал
+ACC-01162,Artkhan hotel,Hotel,UKC-18979,,47.36823,102.47504,,,SUM-314,,True,OpenStreetMap,node/9946931153,Артхан зочид буудал
+ACC-01163,Ikh khaan Khubilai tourist camp,Tourist Camp,UKC-15520,,47.06274,102.10066,,,SUM-314,ATR-1456,True,OpenStreetMap,node/9946931154,Их хаан Хубилай жуулчны бааз
+ACC-01164,Tsaidam tourist camp,Tourist Camp,UKC-15520,,47.53797,102.84157,,,SUM-306,ATR-0051,True,OpenStreetMap,node/9946931155,Цайпам жуулчны бааз
+ACC-01165,Davaa nuur motel,Hotel,UKC-18979,,48.10387,99.13316,,,SUM-103,,True,OpenStreetMap,node/9946931156,Даваа нуур дэн буудал
+ACC-01166,Tumen Eco ger,Hotel,UKC-18979,,48.10274,99.14009,,,SUM-103,,True,OpenStreetMap,node/9946931157,Түмэн Эко гэр буудал
+ACC-01167,Shovgor,Hotel,UKC-18979,,48.10211,99.14454,,,SUM-103,,True,OpenStreetMap,node/9946931158,Байшин түрээс
+ACC-01168,Delgerekh Shovgor,Hotel,UKC-18979,,48.11154,99.14049,,,SUM-103,,True,OpenStreetMap,node/9946931161,Байшин түрээс
+ACC-01169,Den buudal,Hotel,UKC-18979,,48.10812,99.14199,,,SUM-103,,True,OpenStreetMap,node/9946931164,Байшин түрээс
+ACC-01171,Pearl guest house,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,51.48828,100.67191,,,SUM-303,ATR-0001,True,OpenStreetMap,node/9956557517,Сувд(Жемчук) тур база
+ACC-01172,Khar nuur camping center,Resort,UKC-45585,,48.32207,96.13755,,,SUM-156,,True,OpenStreetMap,node/9967493718,Хар нуур амралтын газар
+ACC-01173,Zagt,Resort,UKC-45585,,48.33197,98.78755,,,SUM-171,,True,OpenStreetMap,node/9967493918,"""Загт рашаан, сувилал"""
+ACC-01174,Night 1,Tourist Camp,UKC-15520,,47.79714,107.13596,,,SUM-069,ATR-0096,True,OpenStreetMap,node/9968851017,
+ACC-01176,Erdenebat ah zuslan,Tourist Camp,UKC-15520,,47.47401,104.74972,,,SUM-220,,True,OpenStreetMap,node/10015707317,
+ACC-01177,"""""""Saihan Kharhiraa"""" children's camp""",Tourist Camp,UKC-15520,,49.92109,91.79265,,,SUM-264,,True,OpenStreetMap,node/10017427962,"""""""Сайхан Хархираа"""" хүүхдийн зусланд"""
+ACC-01178,Makhsum Center Hotel,Hotel,UKC-18979,,48.96609,89.96681,,,SUM-210,ATR-1551,True,OpenStreetMap,node/10038429746,Махсум Төв хотел
+ACC-01183,khongoryn els,Tourist Camp,UKC-15520,,43.73541,102.37735,,,SUM-246,ATR-0003,True,OpenStreetMap,node/10092559718,хонгорын элс
+ACC-01184,left car,Tourist Camp,UKC-15520,,43.72651,102.25053,,,SUM-246,ATR-0003,True,OpenStreetMap,node/10092559719,
+ACC-01185,Selenge,Hotel,UKC-18979,,49.03043,104.05651,,,SUM-034,ATR-0163,True,OpenStreetMap,node/10173928800,Сэлэнгэ
+ACC-01186,Molor Erdene Hotel Snooker,Hotel,UKC-18979,,49.0305,104.04625,,,SUM-034,ATR-0163,True,OpenStreetMap,node/10178078964,
+ACC-01187,Khairkhan,Hotel,UKC-18979,,49.02679,104.04498,,,SUM-034,ATR-0163,True,OpenStreetMap,node/10179892890,Хайрхан
+ACC-01188,Absolute,Hotel,UKC-18979,,49.03327,104.05349,,,SUM-034,ATR-1510,True,OpenStreetMap,node/10180682889,
+ACC-01189,Orgil tuv,Hotel,UKC-18979,,49.02603,104.03908,,,SUM-034,ATR-0163,True,OpenStreetMap,node/10181888705,Оргил төв
+ACC-01190,Arbulag amralt,Lodge,UKC-19803,,49.074,104.04122,,,SUM-034,ATR-1510,True,OpenStreetMap,node/10185239992,Арбулаг амралт
+ACC-01191,Gem,Hotel,UKC-18979,,49.02429,104.04824,,,SUM-034,ATR-0163,True,OpenStreetMap,node/10185598417,
+ACC-01192,Sansar buudal,Hotel,UKC-18979,,49.02955,104.04411,,,SUM-034,ATR-0163,True,OpenStreetMap,node/10185605383,Сансар буудал
+ACC-01193,Tengis,Hotel,UKC-18979,,49.03062,104.04671,,,SUM-034,ATR-0163,True,OpenStreetMap,node/10185670505,Тэнгис
+ACC-01194,Jemstoun,Hotel,UKC-18979,,49.02594,104.05612,,,SUM-034,ATR-0163,True,OpenStreetMap,node/10185817550,Жемстоун
+ACC-01195,khurimt buudal,Hotel,UKC-18979,,49.02527,104.04784,,,SUM-034,ATR-0163,True,OpenStreetMap,node/10185840617,хуримт буудал
+ACC-01197,Force S minning trans,Tourist Camp,UKC-15520,,43.51253,105.79613,,,SUM-121,,True,OpenStreetMap,node/10278681409,
+ACC-01198,Tuul ovootiin guur,Tourist Camp,UKC-15520,,47.30536,105.28062,,,SUM-220,,True,OpenStreetMap,node/10289854709,Туул овоотын гүүр
+ACC-01199,Baaya ahiin uvuljuu,Tourist Camp,UKC-15520,,46.91246,105.43636,,,SUM-080,,True,OpenStreetMap,node/10289854710,Бааяа ахын өвөлжөө
+ACC-01200,Jaran Purevee uvuljuu,Tourist Camp,UKC-15520,,46.82219,105.17558,,,SUM-080,,True,OpenStreetMap,node/10289854711,Жаран Пүрэвээ өвөлжөө
+ACC-01201,Bichigtiin uvuljuu,Tourist Camp,UKC-15520,,47.08988,105.35301,,,SUM-080,,True,OpenStreetMap,node/10289855009,Бичигтийн өвөлжөө
+ACC-01202,Ar suujiin khudag,Tourist Camp,UKC-15520,,47.00033,105.24054,,,SUM-080,,True,OpenStreetMap,node/10289855109,Ар сүүжийн худаг
+ACC-01203,Booyoo ahiin uvuljuu,Tourist Camp,UKC-15520,,46.93145,105.42839,,,SUM-080,,True,OpenStreetMap,node/10289855111,Бооёоо ахын өвөлжөө
+ACC-01204,Khavkhaastain khudag Unjuul bag,Tourist Camp,UKC-15520,,46.85283,105.49672,,,SUM-080,,True,OpenStreetMap,node/10289855209,Хавхаастайн худаг Өнжүүл баг
+ACC-01205,Khonit Altangerel uvuljuu,Tourist Camp,UKC-15520,,47.3436,105.58169,,,SUM-008,ATR-1235,True,OpenStreetMap,node/10289855210,Хоньт Алтангэрэл өвөлжөө
+ACC-01207,Tudem uvuljuu,Tourist Camp,UKC-15520,,45.20644,106.37279,,,SUM-214,,True,OpenStreetMap,node/10561772209,
+ACC-01208,Grand Hill Hotel,Hotel,UKC-18979,,47.91772,106.88192,,,SUM-053,ATR-0169,True,OpenStreetMap,node/10771002270,
+ACC-01209,русскый,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,51.51544,100.64859,,,SUM-303,ATR-0001,True,OpenStreetMap,node/10799074310,
+ACC-01210,MS GUEST HOUSE (MS Guesthouse),Hotel,UKC-18979,,50.43417,100.16147,,,SUM-003,ATR-0001,True,OpenStreetMap,node/10831258605,
+ACC-01211,MS Guest house,Hotel,UKC-18979,,50.43418,100.1615,,,SUM-003,ATR-0001,True,OpenStreetMap,node/10831688905,
+ACC-01212,Oyu nomin lake,Tourist Camp,UKC-15520,,44.98396,100.40501,,,SUM-074,ATR-0049,True,OpenStreetMap,node/10921286305,Оюу номин нуур
+ACC-01213,svxbaatar buudal,Hotel,UKC-18979,,46.68202,113.28184,,,SUM-021,,True,OpenStreetMap,node/10932797105,
+ACC-01214,Hirvesteg,Tourist Camp,UKC-15520,,50.6822,100.24221,,,SUM-003,ATR-0001,True,OpenStreetMap,node/10970070694,
+ACC-01215,Yurt camp,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,45.73891,106.17254,,,SUM-235,ATR-1388,True,OpenStreetMap,node/10994592905,
+ACC-01216,Bayan khuuvur Sanjaa zuslan,Tourist Camp,UKC-15520,,46.54247,105.20279,,,SUM-080,,True,OpenStreetMap,node/10995049905,Баян хөөвөр Санжаа зуслан
+ACC-01217,"""Ger camp, 25000 per person in the yurt""",Tourist Camp,UKC-15520,,43.55078,104.03803,,,SUM-304,ATR-0012,True,OpenStreetMap,node/10997309615,
+ACC-01218,Erdenezam camp,Tourist Camp,UKC-15520,,43.27357,102.90544,,,SUM-047,,True,OpenStreetMap,node/11005278905,
+ACC-01219,Erdenezam,Tourist Camp,UKC-15520,,43.38753,102.56152,,,SUM-246,,True,OpenStreetMap,node/11005278907,Эрдэнэзам
+ACC-01220,Erdenezam,Tourist Camp,UKC-15520,,43.49746,102.52874,,,SUM-246,,True,OpenStreetMap,node/11005280505,Эрдэнэзам
+ACC-01221,"""Ger camp 30,000 per person""",Tourist Camp,UKC-15520,,44.10191,103.70937,,,SUM-090,ATR-0009,True,OpenStreetMap,node/11006415005,
+ACC-01222,"""Yurt stay, 40000 per person""",Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,43.78378,102.25485,,,SUM-246,ATR-0003,True,OpenStreetMap,node/11006415706,
+ACC-01223,Chimdee's house,Tourist Camp,UKC-15520,,48.03078,107.00797,,,SUM-258,ATR-1446,True,OpenStreetMap,node/11016244608,Чимэд-н лагер
+ACC-01224,Ex Pro Mongolia Tour. GuestHouse,Tourist Camp,UKC-15520,,48.98897,89.95351,,,SUM-210,ATR-1551,True,OpenStreetMap,node/11018082905,Кемпинг
+ACC-01229,"""Modern, stylish ger style camp""",Hotel,UKC-18979,,47.87981,117.88305,,,SUM-297,,True,OpenStreetMap,node/11048900805,Buir family resort
+ACC-01230,Small Guesthouse,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,45.70777,97.17625,,,SUM-070,,True,OpenStreetMap,node/11052604906,
+ACC-01233,Takhilt tourist camp,Tourist Camp,UKC-15520,,47.36522,103.67842,,,SUM-229,ATR-0200,True,OpenStreetMap,node/11076710205,Тахилт жуулчны бааз
+ACC-01236,Bek travel,Tourist Camp,UKC-15520,,48.96446,89.9097,,,SUM-210,ATR-1551,True,OpenStreetMap,node/11079664105,
+ACC-01237,Danista Nomads,Hotel,UKC-18979,,47.91773,106.89269,,,SUM-053,ATR-1214,True,OpenStreetMap,node/11099151506,
+ACC-01238,Bek travel,Tourist Camp,UKC-15520,,48.55497,88.43857,,,SUM-110,ATR-0018,True,OpenStreetMap,node/11099226305,
+ACC-01239,Terelj star,Tourist Camp,UKC-15520,,47.86335,107.44742,,,SUM-200,ATR-1409,True,OpenStreetMap,node/11107169405,
+ACC-01240,Tsogoo's Guesthouse,Hostel,UKC-18974,,47.91126,106.8869,,,SUM-053,ATR-0095,True,OpenStreetMap,node/11121678705,
+ACC-01241,Car,Tourist Camp,UKC-15520,,49.94224,99.96669,,,SUM-003,,True,OpenStreetMap,node/11124369005,
+ACC-01242,Undsen otog (Base Camp),Tourist Camp,UKC-15520,,49.15002,87.94308,,,SUM-289,ATR-0008,True,OpenStreetMap,node/11186782416,Үндсэн отог (Base Camp)
+ACC-01243,Gobi Nomad Lodge,Tourist Camp,UKC-15520,,43.71971,104.05876,,,SUM-304,,True,OpenStreetMap,node/11195861438,
+ACC-01245,Taij Business Hotel,Hotel,UKC-18979,,47.91423,106.87957,,,SUM-053,ATR-0095,True,OpenStreetMap,node/11240214737,
+ACC-01246,Burd,Hotel,UKC-18979,,45.76356,106.27498,,,SUM-235,ATR-1388,True,OpenStreetMap,node/11241113937,Бүрд
+ACC-01247,Gobi Hotel,Hotel,UKC-18979,,45.76841,106.27547,,,SUM-235,ATR-1388,True,OpenStreetMap,node/11243624738,
+ACC-01248,Saikhan hotel,Hotel,UKC-18979,,43.58326,104.42301,,,SUM-125,,True,OpenStreetMap,node/11248434121,
+ACC-01249,ViaVia Harganat eco lodge,Hotel,UKC-18979,,49.63533,99.85294,,,SUM-081,ATR-1462,True,OpenStreetMap,node/11256159937,
+ACC-01250,Khyalganat eco camp,Tourist Camp,UKC-15520,,49.4195,104.45319,,,SUM-302,,True,OpenStreetMap,node/11278821705,
+ACC-01251,Tulpar Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.9579,89.95036,,,SUM-210,ATR-1551,True,OpenStreetMap,node/11363364569,Тулпар Guest House
+ACC-01252,Davsan huurai,Tourist Camp,UKC-15520,,45.44513,91.69704,,,SUM-284,,True,OpenStreetMap,node/11393394469,давсан хуурай
+ACC-01253,Bayan Unjuul ruu saldag,Tourist Camp,UKC-15520,,47.16892,106.62547,,,SUM-008,,True,OpenStreetMap,node/11417936769,Баян Өнжүүл рүү салдаг
+ACC-01254,Ikh Nart Nature Reserve Research Camp,Tourist Camp,UKC-15520,,45.72311,108.64483,,,SUM-124,ATR-0217,True,OpenStreetMap,node/11421753414,Их Нартын Бнг Судалгааны Төв
+ACC-01255,English,Hotel,UKC-18979,,51.09766,99.46665,,,SUM-231,,True,OpenStreetMap,node/11484554071,
+ACC-01256,English,Hotel,UKC-18979,,51.08092,99.52584,,,SUM-231,,True,OpenStreetMap,node/11484559269,
+ACC-01264,Dalai Eej Resort,Resort,UKC-45585,,50.48239,100.18981,,,SUM-303,ATR-0001,True,OpenStreetMap,node/11507429869,Далай ээж ресорт
+ACC-01265,Lover Tower,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.07913,106.20858,,,SUM-247,,True,OpenStreetMap,node/11591146506,
+ACC-01269,iven camp 8888 2045 restaurants  hotel,Hotel,UKC-18979,,49.47997,105.07764,,,SUM-023,ATR-0497,True,OpenStreetMap,node/11795638371,
+ACC-01271,UB Guesthouse & Tours,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91935,106.91103,,,SUM-116,ATR-0168,True,OpenStreetMap,node/11865816469,
+ACC-01272,Buudal,Hostel,UKC-18974,,44.4166,105.31965,,,SUM-122,,True,OpenStreetMap,node/11889179669,Буудал
+ACC-01273,Ger complex,Tourist Camp,UKC-15520,,47.12943,102.95668,,,SUM-305,ATR-0052,True,OpenStreetMap,node/11903425070,
+ACC-01274,Gers,Hotel,UKC-18979,,47.98518,91.95673,,,SUM-093,ATR-0153,True,OpenStreetMap,node/11909244969,
+ACC-01275,Delgermurun amralt,Tourist Camp,UKC-15520,,50.15326,98.86566,,,SUM-068,,True,OpenStreetMap,node/11981274769,
+ACC-01276,Daichin Van,Hotel,UKC-18979,,48.8148,103.53272,,,SUM-086,,True,OpenStreetMap,node/12019368397,Дайчин Ван
+ACC-01277,Blue Sky tourist gers,Tourist Camp,UKC-15520,,46.79231,101.94008,,,SUM-025,ATR-0005,True,OpenStreetMap,node/12025266269,
+ACC-01278,Merged family hotel,Hotel,UKC-18979,,49.47119,105.95468,,,SUM-130,ATR-0333,True,OpenStreetMap,node/12030496745,Мэргэд Зочид Буудал
+ACC-01279,Bolor-2 Hotel,Hotel,UKC-18979,,45.92813,109.06357,,,SUM-124,,True,OpenStreetMap,node/12030911583,
+ACC-01280,White house,Hotel,UKC-18979,,46.34976,108.38457,,,SUM-257,ATR-1401,True,OpenStreetMap,node/12037442971,
+ACC-01281,Sunny Hotel,Hotel,UKC-18979,,47.91182,106.95983,,,SUM-069,ATR-1448,True,OpenStreetMap,node/12043086709,
+ACC-01282,Bayan gurem kemp,Hotel,UKC-18979,,47.81432,112.13842,,,SUM-039,,True,OpenStreetMap,node/12054344591,Баян гүрэм кэмп
+ACC-01283,Hotel,Hotel,UKC-18979,,46.4622,102.26839,,,SUM-293,,True,OpenStreetMap,node/12240149881,
+ACC-01284,Holiday Inn Ulaanbaatar,Hotel,UKC-18979,,47.92197,106.90156,,,SUM-116,ATR-0167,True,OpenStreetMap,node/12387756518,
+ACC-01285,3 toirom ar,Tourist Camp,UKC-15520,,46.11491,104.98357,,,SUM-153,ATR-0164,True,OpenStreetMap,node/12538501701,
+ACC-01286,3 owoot ger buuts,Tourist Camp,UKC-15520,,46.27201,104.98455,,,SUM-153,,True,OpenStreetMap,node/12538521001,
+ACC-01287,Good windfree camping spot in side valley,Tourist Camp,UKC-15520,,43.50804,104.01736,,,SUM-304,ATR-0012,True,OpenStreetMap,node/12843536801,
+ACC-01288,Khadag Tour Camp,Tourist Camp,UKC-15520,,48.02845,107.72104,,,SUM-147,,True,OpenStreetMap,node/12921353034,Khadag Tour Camp
+ACC-01289,OD Hotel,Hotel,UKC-18979,,46.01612,92.52376,,,SUM-005,,True,OpenStreetMap,node/12964201794,ОД Hotel
+ACC-01290,Bee Happy Guesthouse,Hostel,UKC-18974,,43.57486,104.42589,,,SUM-125,,True,OpenStreetMap,node/13013021901,
+ACC-01291,Sansar Hostel,Hostel,UKC-18974,,47.92446,106.94058,,,SUM-069,ATR-1448,True,OpenStreetMap,node/13020258201,
+ACC-01292,Minj Hotel,Hotel,UKC-18979,,46.37613,96.26276,,,SUM-327,,True,OpenStreetMap,node/13059638702,
+ACC-01293,Entum Hotel (from 100000T),Hotel,UKC-18979,,46.37429,96.25066,,,SUM-327,,True,OpenStreetMap,node/13060699101,
+ACC-01294,Ulaanbaatar Hostel,Hostel,UKC-18974,,47.92465,106.9125,,,SUM-116,ATR-0182,True,OpenStreetMap,node/13075960301,
+ACC-01295,Nomado Steppe Tourist Hostel,Hostel,UKC-18974,,46.9993,102.34866,,,SUM-314,ATR-0015,True,OpenStreetMap,node/13077714275,
+ACC-01296,Ar Burd Sands,Tourist Camp,UKC-15520,,46.98496,106.20358,,,SUM-036,,True,OpenStreetMap,node/13086142201,
+ACC-01297,Mongolia Nomadic Home Tour,Tourist Camp,UKC-15520,,47.90261,106.34958,,,SUM-013,ATR-0910,True,OpenStreetMap,node/13096583513,
+ACC-01298,Otoglokh Tseg,Tourist Camp,UKC-15520,,48.42472,107.41513,,,SUM-147,,True,OpenStreetMap,node/13105854398,Отоглох Цэг
+ACC-01299,Fairfield Guesthouse,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.00839,91.64367,,,SUM-176,ATR-1179,True,OpenStreetMap,node/13119273358,
+ACC-01300,BT Mongolia Hostel,Hostel,UKC-18974,,48.96101,89.95381,,,SUM-210,ATR-1551,True,OpenStreetMap,node/13135498543,
+ACC-01301,Bulgan Return,Hotel,UKC-18979,,46.0915,91.54326,,,SUM-088,,True,OpenStreetMap,node/13164724401,Булган өгөөж
+ACC-01302,Khyargas Family Resort,Resort,UKC-45585,,49.33654,92.87238,,,SUM-202,,True,OpenStreetMap,node/13204202312,
+ACC-01303,Orkhon Ger Motel,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.1867,102.8353,,,SUM-305,ATR-0017,True,OpenStreetMap,node/13205200914,
+ACC-01304,Vast Mongolia Hostel & Tours,Hostel,UKC-18974,,47.91878,106.91058,,,SUM-116,ATR-0168,True,OpenStreetMap,node/13232135208,
+ACC-01305,cheap hotel,Hotel,UKC-18979,,48.00143,91.64009,,,SUM-176,ATR-1179,True,OpenStreetMap,node/13253799901,
+ACC-01306,Bulbul Jamak travel hostel (100k double/70k single),Hostel,UKC-18974,,48.97691,89.95845,,,SUM-210,ATR-1551,True,OpenStreetMap,node/13257353301,
+ACC-01307,Tsagaannur Travel's Guest House,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.49948,89.72602,,,SUM-205,,True,OpenStreetMap,node/13261785101,
+ACC-01308,Shivertiin khaluun rashaan,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.64661,101.53015,,,SUM-026,,True,OpenStreetMap,node/13324560950,Шивэртийн халуун рашаан
+ACC-01309,Argunt cottage,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,48.09945,106.7962,,,SUM-255,ATR-1004,True,OpenStreetMap,node/13335813301,Ар гүнт коттеж
+ACC-01310,Ger,Hotel,UKC-18979,,47.31015,103.64881,,,SUM-229,ATR-0200,True,OpenStreetMap,node/13339682131,
+ACC-01311,Nine Pines Lodge,Hotel,UKC-18979,,49.05123,111.62954,,,SUM-123,,True,OpenStreetMap,node/13378049388,
+ACC-01312,Khubilai Zochid Buudal,Hotel,UKC-18979,,47.86127,106.80254,,,SUM-299,ATR-1440,True,OpenStreetMap,node/13695129562,Хубилай Зочид Буудал
+ACC-01313,Gav had,Tourist Camp,UKC-15520,,50.25957,106.65601,,,SUM-009,,True,OpenStreetMap,node/13906062302,Гав хад
+ACC-01314,Galshar uul uurhai,Tourist Camp,UKC-15520,,46.53939,110.96879,,,SUM-157,,True,OpenStreetMap,node/13935034601,
+ACC-01317,Gobi Motel,Hotel,UKC-18979,,47.92379,106.95429,,,SUM-069,ATR-1448,True,OpenStreetMap,node/13957300024,
+ACC-01318,Daon Hostel,Hostel,UKC-18974,,47.91792,106.93314,,,SUM-258,ATR-0112,True,OpenStreetMap,node/13975462671,
+ACC-01319,The Shining Star,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.98326,92.05137,,,SUM-264,ATR-0787,True,OpenStreetMap,node/13994559001,
+ACC-01320,My House Residential,Hotel,UKC-18979,,47.91653,106.892,,,SUM-053,ATR-1214,True,OpenStreetMap,node/14006063496,
+ACC-01321,30.000 MNT 8.5 $ - per Person [no shower/no wifi],Hotel,UKC-18979,,46.92879,93.61862,,,SUM-128,,True,OpenStreetMap,node/14025306401,
+ACC-01322,Suun Zam,Tourist Camp,UKC-15520,,48.15342,99.90413,,,SUM-265,ATR-0007,True,OpenStreetMap,node/14039105302,
+ACC-01323,Ger Buudal,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.44878,100.16786,,,SUM-003,ATR-0001,True,OpenStreetMap,node/14048324301,
+ACC-01324,Yesu tourist camp,Tourist Camp,UKC-15520,,50.45374,100.17085,,,SUM-003,ATR-0001,True,OpenStreetMap,node/14048334301,
+ACC-01325,Mother's guesthouse,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.43915,100.17412,,,SUM-003,ATR-0001,True,OpenStreetMap,node/14050308801,
+ACC-01326,Summit guest house,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91167,106.90007,,,SUM-258,ATR-1214,True,OpenStreetMap,node/14061407902,
+ACC-01327,Tyanshi dayaar,Hotel,UKC-18979,,47.92368,106.92181,,,SUM-258,ATR-0112,True,OpenStreetMap,node/14075464879,Тяньши даяар
+ACC-01328,Grand,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,49.63981,100.15328,,,SUM-195,ATR-0043,True,OpenStreetMap,node/14144496441,
+ACC-01329,Burj24 Rooftop Hostel,Hotel,UKC-18979,,47.9138,106.89518,,,SUM-258,ATR-1214,True,OpenStreetMap,node/14152779801,
+ACC-01330,Khan Sugnugur,Tourist Camp,UKC-15520,,48.39745,106.86968,,,SUM-029,,True,OpenStreetMap,node/14163049901,Хан Сөгнөгөр
+ACC-01331,camp,Tourist Camp,UKC-15520,,44.06642,97.97118,,,SUM-145,,True,OpenStreetMap,node/14188918801,
+ACC-01332,Mars respawn hotel,Hotel,UKC-18979,,47.90783,106.93044,,,SUM-258,ATR-0090,True,OpenStreetMap,node/14247671538,
+ACC-01333,Nova,Hotel,UKC-18979,,47.91169,106.84541,,,SUM-053,ATR-1406,True,OpenStreetMap,way/129013303,
+ACC-01334,Mandukhai,Hotel,UKC-18979,,47.91769,106.90372,,,SUM-116,ATR-0083,True,OpenStreetMap,way/153981240,Мандухай
+ACC-01335,Amur zochid buudal,Hotel,UKC-18979,,47.91808,106.88331,,,SUM-053,ATR-0169,True,OpenStreetMap,way/155444877,Амур зочид буудал
+ACC-01336,Sweet Hotel,Hotel,UKC-18979,,47.92103,106.92194,,,SUM-258,ATR-0182,True,OpenStreetMap,way/155541261,
+ACC-01337,Kharaa hotel,Hotel,UKC-18979,,47.91703,106.89818,,,SUM-116,ATR-1214,True,OpenStreetMap,way/155543474,Хараа зочид буудал
+ACC-01338,Corparate,Hotel,UKC-18979,,47.91311,106.91397,,,SUM-258,ATR-0168,True,OpenStreetMap,way/156201418,Корперэйт
+ACC-01339,Q center,Hotel,UKC-18979,,47.91313,106.87338,,,SUM-053,ATR-0095,True,OpenStreetMap,way/161170419,
+ACC-01340,Terelj Hotel,Hotel,UKC-18979,,47.98862,107.46203,,,SUM-200,ATR-0002,True,OpenStreetMap,way/168833874,
+ACC-01341,Mukhulai Hotel,Hotel,UKC-18979,,47.19404,102.83872,,,SUM-305,ATR-0017,True,OpenStreetMap,way/194109782,
+ACC-01342,Mika hotel,Hotel,UKC-18979,,47.91502,106.92577,,,SUM-258,ATR-0168,True,OpenStreetMap,way/209013986,
+ACC-01343,Kaiser Hotel,Hotel,UKC-18979,,47.91626,106.92747,,,SUM-258,ATR-0112,True,OpenStreetMap,way/209014002,
+ACC-01344,SOD,Hotel,UKC-18979,,47.91251,106.93555,,,SUM-069,ATR-0090,True,OpenStreetMap,way/209016484,СОД
+ACC-01345,Destiny Hotel,Hotel,UKC-18979,,47.19105,102.83348,,,SUM-305,ATR-0050,True,OpenStreetMap,way/210011295,
+ACC-01346,"""""""Chilugen"""" zochid buudal""",Hotel,UKC-18979,,47.92204,106.88617,,,SUM-053,ATR-0169,True,OpenStreetMap,way/216403216,"""""""Чилүгэн"""" зочид буудал"""
+ACC-01347,Kinza buudal,Hotel,UKC-18979,,47.92191,106.88913,,,SUM-053,ATR-0074,True,OpenStreetMap,way/216403220,Кинза буудал
+ACC-01348,Khaan shonkhor zochid buudal,Hotel,UKC-18979,,47.91479,106.93765,,,SUM-069,ATR-1448,True,OpenStreetMap,way/218880929,Хаан шонхор зочид буудал
+ACC-01350,Voyage Plus Hotel,Hotel,UKC-18979,,47.92664,106.91183,,,SUM-116,ATR-0182,True,OpenStreetMap,way/219750747,
+ACC-01351,Novotel,Hotel,UKC-18979,,47.92657,106.91713,,,SUM-258,ATR-0182,True,OpenStreetMap,way/219750818,
+ACC-01352,City buudal,Hotel,UKC-18979,,47.91955,106.93267,,,SUM-258,ATR-0112,True,OpenStreetMap,way/219766246,City буудал
+ACC-01353,Slavyanka zochid buudal,Hotel,UKC-18979,,47.92325,106.94853,,,SUM-069,ATR-1448,True,OpenStreetMap,way/219794369,Славянка зочид буудал
+ACC-01354,Khaan Hotel,Hotel,UKC-18979,,47.93129,106.9222,,,SUM-258,ATR-0112,True,OpenStreetMap,way/219907186,Хаан зочид буудал
+ACC-01355,Titem Hotel,Hotel,UKC-18979,,47.92719,106.92327,,,SUM-258,ATR-0112,True,OpenStreetMap,way/219907201,Титэм
+ACC-01356,Topaz hotel,Hotel,UKC-18979,,47.93254,106.92299,,,SUM-258,ATR-0112,True,OpenStreetMap,way/219909882,
+ACC-01357,Zochid buudal,Hotel,UKC-18979,,47.93215,106.92102,,,SUM-258,ATR-0112,True,OpenStreetMap,way/219909884,Зочид буудал
+ACC-01358,Bayangol zochid buudal,Hotel,UKC-18979,,47.9128,106.91409,,,SUM-258,ATR-0168,True,OpenStreetMap,way/219977378,Баянгол зочид буудал
+ACC-01359,Apple Zochid buudal,Hotel,UKC-18979,,47.91688,106.95179,,,SUM-069,ATR-1448,True,OpenStreetMap,way/220088733,Apple Зочид буудал
+ACC-01360,Marco Polo,Hotel,UKC-18979,,47.926,106.92495,,,SUM-258,ATR-0112,True,OpenStreetMap,way/220204289,
+ACC-01361,Khunnu,Hotel,UKC-18979,,47.91795,106.93129,,,SUM-258,ATR-0112,True,OpenStreetMap,way/220204881,Хүннү
+ACC-01362,Sunrise,Hotel,UKC-18979,,47.90861,106.90696,,,SUM-258,ATR-1002,True,OpenStreetMap,way/220233833,
+ACC-01363,Havana buudal,Hotel,UKC-18979,,47.91583,106.88947,,,SUM-053,ATR-1214,True,OpenStreetMap,way/220234657,Havana буудал
+ACC-01364,Ayanchin Hotel,Hotel,UKC-18979,,47.91942,106.87997,,,SUM-053,ATR-0169,True,OpenStreetMap,way/221191442,
+ACC-01365,Life hotel,Hotel,UKC-18979,,47.91559,106.8704,,,SUM-053,ATR-1406,True,OpenStreetMap,way/221283486,
+ACC-01366,Futura buudal,Hotel,UKC-18979,,47.9118,106.84944,,,SUM-053,ATR-1406,True,OpenStreetMap,way/221291816,Футура буудал
+ACC-01367,Rich Land restaurant hotel,Hotel,UKC-18979,,47.47435,101.45927,,,SUM-149,ATR-1114,True,OpenStreetMap,way/222585204,
+ACC-01368,Sunder zochid buudal,Hotel,UKC-18979,,47.4763,101.45753,,,SUM-149,ATR-1114,True,OpenStreetMap,way/222585418,Сүндэр зочид буудал
+ACC-01369,Khangai zochid buudal,Hotel,UKC-18979,,46.2656,102.77643,,,SUM-014,ATR-0058,True,OpenStreetMap,way/222586056,Хангай зочид буудал
+ACC-01370,Zalaa zochid buudal,Hotel,UKC-18979,,46.26506,102.77867,,,SUM-014,ATR-0058,True,OpenStreetMap,way/222587792,Залаа зочид буудал
+ACC-01371,Seoul Hotel,Hotel,UKC-18979,,46.19434,100.71967,,,SUM-066,,True,OpenStreetMap,way/222600725,Сөүл
+ACC-01372,50 100 Hotel,Hotel,UKC-18979,,49.63743,100.15973,,,SUM-195,ATR-0043,True,OpenStreetMap,way/222614567,
+ACC-01373,Delgermurun,Hotel,UKC-18979,,49.6386,100.1581,,,SUM-195,ATR-0043,True,OpenStreetMap,way/222621327,Дэлгэрмөрөн
+ACC-01374,Khunnu palas zochid buudal,Hotel,UKC-18979,,47.93011,106.93064,,,SUM-258,ATR-0112,True,OpenStreetMap,way/222781837,Хүннү палас зочид буудал
+ACC-01375,Rich Khill zochid buudal,Hotel,UKC-18979,,47.91906,106.86584,,,SUM-053,ATR-1406,True,OpenStreetMap,way/222788642,Рич Хилл зочид буудал
+ACC-01376,Choibalsan zochid buudal Choibalsan hotel,Hotel,UKC-18979,,48.07851,114.53451,,,SUM-167,ATR-1472,True,OpenStreetMap,way/223291633,Чойбалсан зочид буудал Choibalsan hotel
+ACC-01377,Gan Kherlen zochid buudal,Hotel,UKC-18979,,48.07009,114.52566,,,SUM-167,ATR-1389,True,OpenStreetMap,way/223292019,Ган Хэрлэн зочид буудал
+ACC-01378,To van hotel,Hotel,UKC-18979,,48.07085,114.5282,,,SUM-167,ATR-1389,True,OpenStreetMap,way/223357994,То ван зочид буудал
+ACC-01379,East Palace Hotel,Hotel,UKC-18979,,48.06609,114.51508,,,SUM-167,ATR-1389,True,OpenStreetMap,way/223358445,Зүүн Ордон Зочид Буудал
+ACC-01380,Chadanguud hotel,Hotel,UKC-18979,,48.07182,114.5221,,,SUM-167,ATR-1389,True,OpenStreetMap,way/223358460,Чадангууд зочид буудал
+ACC-01381,Bayalag od buudal,Hotel,UKC-18979,,49.97774,92.06796,,,SUM-264,ATR-0787,True,OpenStreetMap,way/223365654,Баялаг од буудал
+ACC-01382,ANDUUD,Hotel,UKC-18979,,49.98171,92.06662,,,SUM-264,ATR-0787,True,OpenStreetMap,way/223370261,АНДУУД
+ACC-01383,Nomgon,Hotel,UKC-18979,,43.71966,111.90623,,,SUM-331,ATR-1390,True,OpenStreetMap,way/223385276,Номгон
+ACC-01384,Khan shonkhor 2,Hotel,UKC-18979,,43.71675,111.90545,,,SUM-331,ATR-1390,True,OpenStreetMap,way/223389179,Хан шонхор 2
+ACC-01385,Burug ereg,Hotel,UKC-18979,,43.71765,111.90584,,,SUM-331,ATR-1390,True,OpenStreetMap,way/223392222,Бүрүг эрэг
+ACC-01386,Khan shonkhor 1,Hotel,UKC-18979,,43.71682,111.9059,,,SUM-331,ATR-1390,True,OpenStreetMap,way/223392278,Хан шонхор 1
+ACC-01387,7 burkhan,Hotel,UKC-18979,,43.71673,111.90675,,,SUM-331,ATR-1390,True,OpenStreetMap,way/223392285,7 бурхан
+ACC-01388,"""Uliastai buudal , zoogiin gazar""",Hotel,UKC-18979,,47.74226,96.83803,,,SUM-290,ATR-1375,True,OpenStreetMap,way/224054621,"""Улиастай буудал , зоогийн газар"""
+ACC-01389,Ulan-Ude zochid buudal,Hotel,UKC-18979,,49.46966,105.95596,,,SUM-130,ATR-0333,True,OpenStreetMap,way/225052387,Улан-Үдэ зочид буудал
+ACC-01390,Royal zochid buudal,Hotel,UKC-18979,,49.46849,105.96292,,,SUM-130,ATR-0333,True,OpenStreetMap,way/225053034,Royal зочид буудал
+ACC-01391,Gold hotel,Hotel,UKC-18979,,49.48629,105.93684,,,SUM-130,ATR-0333,True,OpenStreetMap,way/225054755,Алтан зочид буудал
+ACC-01392,Jasper Hotel,Hotel,UKC-18979,,49.48339,105.94164,,,SUM-130,ATR-0333,True,OpenStreetMap,way/225056654,Джаспер зочид буудал
+ACC-01393,Buudal,Hotel,UKC-18979,,47.92318,106.94034,,,SUM-069,ATR-1448,True,OpenStreetMap,way/226346880,Буудал
+ACC-01394,adel bise hotel,Hotel,UKC-18979,,49.63298,100.15671,,,SUM-195,ATR-0043,True,OpenStreetMap,way/227478417,
+ACC-01395,Ikh buural,Hotel,UKC-18979,,47.90807,107.01178,,,SUM-069,ATR-0181,True,OpenStreetMap,way/228325229,Их буурал
+ACC-01396,Erdene suvrag,Hotel,UKC-18979,,47.93709,106.90559,,,SUM-116,ATR-0182,True,OpenStreetMap,way/228486664,Эрдэнэ сувраг
+ACC-01397,Enkh nomun zochid buudal,Hotel,UKC-18979,,46.19867,100.71704,,,SUM-066,,True,OpenStreetMap,way/230567052,Энх номун зочид буудал
+ACC-01398,Bayangol,Tourist Camp,UKC-15520,,46.23089,106.06987,,,SUM-135,ATR-0016,True,OpenStreetMap,way/235267124,
+ACC-01399,Zochid buudal,Hotel,UKC-18979,,47.73783,96.8591,,,SUM-290,ATR-1375,True,OpenStreetMap,way/235569257,Зочид буудал
+ACC-01400,Ovootel,Hotel,UKC-18979,,47.9225,106.88063,,,SUM-053,ATR-0169,True,OpenStreetMap,way/236164526,Овоотэл
+ACC-01401,Dulguun nuur zochid buudal,Hotel,UKC-18979,,47.92908,106.91355,,,SUM-258,ATR-0182,True,OpenStreetMap,way/241092763,Дөлгөөн нуур зочид буудал
+ACC-01402,Motel,Hotel,UKC-18979,,46.8164,102.24567,,,SUM-025,ATR-1478,True,OpenStreetMap,way/241192614,
+ACC-01403,Emneleg,Hostel,UKC-18974,,46.76086,101.93661,,,SUM-025,ATR-0005,True,OpenStreetMap,way/241442579,Эмнэлэг
+ACC-01404,Khuleg,Hotel,UKC-18979,,47.91259,106.93656,,,SUM-069,ATR-0090,True,OpenStreetMap,way/242308617,Хүлэг
+ACC-01405,Center Hotel,Hotel,UKC-18979,,47.92658,106.92071,,,SUM-258,ATR-0112,True,OpenStreetMap,way/243369192,
+ACC-01406,Zaluuchuud,Hotel,UKC-18979,,47.92456,106.92173,,,SUM-258,ATR-0112,True,OpenStreetMap,way/243999064,Залуучууд
+ACC-01407,2-r emnelegiin suvilal,Resort,UKC-45585,,47.97341,107.16223,,,SUM-069,,True,OpenStreetMap,way/268551709,2-р эмнэлэгийн сувилал
+ACC-01408,gurvan bulag amralt,Tourist Camp,UKC-15520,,47.97639,107.1757,,,SUM-069,,True,OpenStreetMap,way/268552048,гурван булаг амралт
+ACC-01409,MUIS dadlagyn baaz,Tourist Camp,UKC-15520,,47.76978,106.88383,,,SUM-299,ATR-0096,True,OpenStreetMap,way/272268815,МУИС дадлагын бааз
+ACC-01410,Reab,Hotel,UKC-18979,,48.09502,107.23458,,,SUM-069,,True,OpenStreetMap,way/287439974,
+ACC-01411,Dayan amraltiin gazar,Resort,UKC-45585,,47.68699,97.26776,,,SUM-004,,True,OpenStreetMap,way/336752170,Даян амралтын газар
+ACC-01412,Noyoyn tour camp,Tourist Camp,UKC-15520,,48.71234,106.71394,,,SUM-186,,True,OpenStreetMap,way/345715408,
+ACC-01413,René’s Overlander Meeting Point,Tourist Camp,UKC-15520,,47.92007,107.13492,,,SUM-069,ATR-0181,True,OpenStreetMap,way/354431572,
+ACC-01414,Altan Plaza,Hotel,UKC-18979,,50.31837,106.49572,,,SUM-009,,True,OpenStreetMap,way/369121526,Алтан Плаза
+ACC-01415,Erdenet zochid buudal,Hotel,UKC-18979,,49.02341,104.0435,,,SUM-034,ATR-0163,True,OpenStreetMap,way/385961382,Эрдэнэт зочид буудал
+ACC-01416,Fanda zochid buudal,Hotel,UKC-18979,,49.02395,104.04523,,,SUM-034,ATR-0163,True,OpenStreetMap,way/385992081,Фанда зочид буудал
+ACC-01417,Kiwi Hotel,Hotel,UKC-18979,,49.46939,105.95329,,,SUM-130,ATR-0333,True,OpenStreetMap,way/386319330,Kiwi зочид буудал
+ACC-01418,Misheel juulchny baaz,Tourist Camp,UKC-15520,,47.19074,102.78865,,,SUM-305,ATR-0050,True,OpenStreetMap,way/386428299,Мишээл жуулчны бааз
+ACC-01419,Altantuya-gol,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.77991,96.84124,,,SUM-290,ATR-1375,True,OpenStreetMap,way/386486692,Алтантулга-нх
+ACC-01420,Devshil,Hotel,UKC-18979,,43.57416,104.42679,,,SUM-125,,True,OpenStreetMap,way/386762015,Дэвшил
+ACC-01421,Khan Uul buudal,Hotel,UKC-18979,,43.57133,104.42379,,,SUM-125,,True,OpenStreetMap,way/386762710,Хан Уул буудал
+ACC-01422,Songiny amralt,Hotel,UKC-18979,,47.85322,106.67469,,,SUM-299,ATR-0748,True,OpenStreetMap,way/386767958,Сонгины амралт
+ACC-01423,Ajilchidyn bair,Hostel,UKC-18974,,49.02105,104.03239,,,SUM-034,ATR-0163,True,OpenStreetMap,way/387780177,Ажилчидын байр
+ACC-01424,Badrakh urguu,Hotel,UKC-18979,,44.89232,110.1381,,,SUM-234,,True,OpenStreetMap,way/387783102,Бадрах өргөө
+ACC-01425,Luks,Hotel,UKC-18979,,44.8936,110.1443,,,SUM-234,,True,OpenStreetMap,way/387786855,Лукс
+ACC-01426,Bayankhongor zochid buudal,Hotel,UKC-18979,,46.19561,100.71793,,,SUM-066,,True,OpenStreetMap,way/387795248,Баянхонгор зочид буудал
+ACC-01427,Undram zochid buudal,Hotel,UKC-18979,,49.46753,105.9652,,,SUM-130,ATR-0333,True,OpenStreetMap,way/387812577,Ундрам зочид буудал
+ACC-01428,Saravch,Tourist Camp,UKC-15520,,47.92204,106.87983,,,SUM-053,ATR-0169,True,OpenStreetMap,way/389931008,Саравч
+ACC-01429,OD,Hotel,UKC-18979,,47.47625,101.45923,,,SUM-149,ATR-1114,True,OpenStreetMap,way/422671500,ОД
+ACC-01430,Jamukha and,Hotel,UKC-18979,,48.61741,110.60743,,,SUM-071,,True,OpenStreetMap,way/422782778,Жамуха анд
+ACC-01431,Oidov Camp,Hotel,UKC-18979,,47.19258,102.8322,,,SUM-305,ATR-0050,True,OpenStreetMap,way/436395903,
+ACC-01432,Olkhon zochid buudal Olikhon hotel,Hotel,UKC-18979,,48.07119,114.52162,,,SUM-167,ATR-1389,True,OpenStreetMap,way/437389999,Ольхон зочид буудал Olikhon hotel
+ACC-01433,Royal Hotel,Hotel,UKC-18979,,48.07266,114.53272,,,SUM-167,ATR-1389,True,OpenStreetMap,way/437541821,
+ACC-01434,Undarga,Hotel,UKC-18979,,48.07589,114.53347,,,SUM-167,ATR-1389,True,OpenStreetMap,way/437550675,Ундарга
+ACC-01435,Tushig hotel,Hotel,UKC-18979,,48.07426,114.53513,,,SUM-167,ATR-1389,True,OpenStreetMap,way/437591463,Түшиг зочид буудал
+ACC-01436,Mongol Altai Camp,Tourist Camp,UKC-15520,,47.33955,103.68686,,,SUM-229,ATR-0200,True,OpenStreetMap,way/462574277,
+ACC-01437,Dugan Khaad Hotel,Hotel,UKC-18979,,48.48245,106.06088,,,SUM-077,ATR-1588,True,OpenStreetMap,way/484550494,
+ACC-01438,Mondulaan Treid kemp,Tourist Camp,UKC-15520,,48.29807,104.65874,,,SUM-329,,True,OpenStreetMap,way/503527201,Мондулаан Трейд кемп
+ACC-01439,Oasis,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,47.91163,106.98135,,,SUM-069,ATR-0181,True,OpenStreetMap,way/516654462,
+ACC-01440,Ger Camp,Tourist Camp,UKC-15520,,48.55981,99.36647,,,SUM-179,ATR-0972,True,OpenStreetMap,way/517352485,
+ACC-01441,Unit tourist camp,Tourist Camp,UKC-15520,,48.96271,102.785,,,SUM-323,ATR-1361,True,OpenStreetMap,way/518336490,
+ACC-01442,Gobi Tour ger camp,Tourist Camp,UKC-15520,,44.12217,103.72913,,,SUM-090,ATR-0009,True,OpenStreetMap,way/518604058,
+ACC-01443,Ongi Monastery Camp,Tourist Camp,UKC-15520,,45.33443,104.00841,,,SUM-238,ATR-0004,True,OpenStreetMap,way/518620265,
+ACC-01444,Sweet Gobi Geolodge,Hotel,UKC-18979,,47.28545,103.93267,,,SUM-078,ATR-0063,True,OpenStreetMap,way/520620030,
+ACC-01445,EBO Center,Hotel,UKC-18979,,47.95181,106.91396,,,SUM-116,ATR-0112,True,OpenStreetMap,way/526445238,ЭБО Төв
+ACC-01446,Camp Amarbayasgalant,Tourist Camp,UKC-15520,,49.41824,105.06369,,,SUM-023,ATR-0013,True,OpenStreetMap,way/539315338,
+ACC-01447,Camp Great Selenge,Tourist Camp,UKC-15520,,49.44537,105.08666,,,SUM-023,ATR-0013,True,OpenStreetMap,way/539315347,
+ACC-01448,Tavan Bodg Hotel,Hotel,UKC-18979,,48.96781,89.96667,,,SUM-210,ATR-1551,True,OpenStreetMap,way/582043469,
+ACC-01449,"""Amral, ailuud""",Tourist Camp,UKC-15520,,48.4176,106.9513,,,SUM-029,,True,OpenStreetMap,way/592918144,
+ACC-01450,Amralt,Tourist Camp,UKC-15520,,48.4029,106.90558,,,SUM-029,,True,OpenStreetMap,way/592918147,
+ACC-01451,Buudai,Hotel,UKC-18979,,49.46716,105.95622,,,SUM-130,ATR-0333,True,OpenStreetMap,way/608215358,
+ACC-01452,Khit Khaus,Hotel,UKC-18979,,47.90526,107.02023,,,SUM-069,ATR-0181,True,OpenStreetMap,way/781586141,Хит Хаус
+ACC-01453,Edelweiss,Hotel,UKC-18979,,47.74189,96.84565,,,SUM-290,ATR-1375,True,OpenStreetMap,way/799795539,
+ACC-01454,khunsnii delguur,Hotel,UKC-18979,,47.31951,110.64653,,,SUM-308,,True,OpenStreetMap,way/801962610,хүнсний дэлгүүр
+ACC-01455,Minj zochid buudal,Hotel,UKC-18979,,48.00275,91.64177,,,SUM-176,ATR-1179,True,OpenStreetMap,way/802666139,Минж зочид буудал
+ACC-01456,Tsambagarav zochid buudal,Hotel,UKC-18979,,48.00205,91.63445,,,SUM-176,ATR-1179,True,OpenStreetMap,way/802857388,Цамбагарав зочид буудал
+ACC-01457,Darganga zochid buudal,Hotel,UKC-18979,,46.67983,113.27348,,,SUM-021,,True,OpenStreetMap,way/803459699,Дарьганга зочид буудал
+ACC-01458,Zamchin buudal,Hotel,UKC-18979,,47.4737,101.4433,,,SUM-149,ATR-1114,True,OpenStreetMap,way/803609859,Замчин буудал
+ACC-01459,ibis Styles Ulaanbaatar Polaris,Hotel,UKC-18979,,47.89518,106.88383,,,SUM-299,ATR-1002,True,OpenStreetMap,way/816461231,
+ACC-01460,Ivel tuv,Hotel,UKC-18979,,49.02399,104.05532,,,SUM-034,ATR-0163,True,OpenStreetMap,way/821358194,Ивэл төв
+ACC-01461,Erdene zochid buudal,Hotel,UKC-18979,,49.01402,104.03982,,,SUM-034,ATR-0163,True,OpenStreetMap,way/821382997,Эрдэнэ зочид буудал
+ACC-01462,Toyoko inn,Hotel,UKC-18979,,47.91535,106.8906,,,SUM-053,ATR-1214,True,OpenStreetMap,way/863728799,
+ACC-01463,Buudal,Hotel,UKC-18979,,45.33498,97.99319,,,SUM-113,,True,OpenStreetMap,way/884983425,Буудал
+ACC-01464,Shand Plaza,Hotel,UKC-18979,,44.89338,110.13738,,,SUM-234,,True,OpenStreetMap,way/887088508,
+ACC-01465,buudal,Hotel,UKC-18979,,48.76978,99.87496,,,SUM-158,,True,OpenStreetMap,way/890530207,буудал
+ACC-01466,Buudal,Hotel,UKC-18979,,49.8597,100.62583,,,SUM-280,,True,OpenStreetMap,way/890768189,Буудал
+ACC-01467,"""Zochid buudal, tsainy gazar""",Hotel,UKC-18979,,46.17491,98.69616,,,SUM-091,,True,OpenStreetMap,way/891832176,"""Зочид буудал, цайны газар"""
+ACC-01468,noyod,Hotel,UKC-18979,,49.63153,100.16808,,,SUM-195,ATR-0043,True,OpenStreetMap,way/893055576,ноёд
+ACC-01469,Unit resort,Resort,UKC-45585,,49.28594,102.96391,,,SUM-323,ATR-0159,True,OpenStreetMap,way/896838987,
+ACC-01470,Urgoo hotel,Hotel,UKC-18979,,47.91975,106.91487,,,SUM-116,ATR-0168,True,OpenStreetMap,way/906834901,Өргөө зочид буудал
+ACC-01471,Taij Resort Hotel,Resort,UKC-45585,,47.81609,106.81396,,,SUM-299,ATR-0813,True,OpenStreetMap,way/923345198,
+ACC-01472,"""""""Khurkhreen tsuurai"""" tour""",Tourist Camp,UKC-15520,,46.77587,101.97072,,,SUM-025,ATR-0005,True,OpenStreetMap,way/1189613172,
+ACC-01473,Ashid Bekhi Hotel,Hotel,UKC-18979,,47.47771,101.46151,,,SUM-149,ATR-0044,True,OpenStreetMap,way/1195988055,
+ACC-01474,Aurora Hotel,Hotel,UKC-18979,,47.91259,106.85766,,,SUM-053,ATR-1406,True,OpenStreetMap,way/1434966854,
+ACC-01475,otoglokhtseg,Tourist Camp,UKC-15520,,49.02599,93.46454,,,SUM-332,,True,OpenStreetMap,way/1437124974,отоглохцэг
+ACC-01476,Duut Resort,Resort,UKC-45585,,47.32022,101.65862,,,SUM-111,ATR-0006,True,OpenStreetMap,way/1442935847,Дуут Ресорт
+ACC-01477,Goviin khurkhree (tourist ger camp),Tourist Camp,UKC-15520,,46.20709,106.11555,,,SUM-135,ATR-0016,True,OpenStreetMap,way/1534388082,
+ACC-01478,Khadg Tour Camp,Tourist Camp,UKC-15520,,48.02818,107.72038,,,SUM-147,,True,OpenStreetMap,way/1553780424,
+ACC-01479,Selenge,Guesthouse,https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house,,50.45642,100.17248,,,SUM-003,ATR-0001,True,OpenStreetMap,relation/6698095,Сэлэнге

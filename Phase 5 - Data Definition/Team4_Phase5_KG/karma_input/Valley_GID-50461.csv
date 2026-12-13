@@ -1,0 +1,56 @@
+uri,has_identifier_GID-39085,has_name_GID-2@en,has_name_GID-2@mn,has_latitude_GID-46263,has_longitude_GID-46270,has_elevation_GID-28270,has_isLocatedIn_GID-113597_uri,has_wikidataIdentifier_GID-39085,has_source_GID-35781,has_sourceIdentifier_GID-39085
+https://w3id.org/kge-mn/tourism/resource/FEA-00086,FEA-00086,Valley of the Lakes,Нууруудын хөндий,45.3167,99.9667,,https://w3id.org/kge-mn/tourism/resource/SUM-182,Q4164929,Wikidata,Q4164929
+https://w3id.org/kge-mn/tourism/resource/FEA-00088,FEA-00088,Darkhad Valley,Дархадын хотгор,51.16667,99.5,,https://w3id.org/kge-mn/tourism/resource/SUM-231,Q2351051,Wikidata,Q2351051
+https://w3id.org/kge-mn/tourism/resource/FEA-00123,FEA-00123,Orkhon Valley,Орхоны хөндийн соёлын дурсгал,47.55667,102.83139,,https://w3id.org/kge-mn/tourism/resource/SUM-306,Q1453235,Wikidata,Q1453235
+https://w3id.org/kge-mn/tourism/resource/FEA-00136,FEA-00136,Yolyn Am,Ёлын Ам,43.4931,104.0838,,https://w3id.org/kge-mn/tourism/resource/SUM-304,Q8054822,Wikidata,Q8054822
+https://w3id.org/kge-mn/tourism/resource/FEA-00197,FEA-00197,Zhelda Asha,,48.97267,88.75374,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q27728418,Wikidata,Q27728418
+https://w3id.org/kge-mn/tourism/resource/FEA-00199,FEA-00199,Mogoityn am,,48.7383,88.56731,,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q27728423,Wikidata,Q27728423
+https://w3id.org/kge-mn/tourism/resource/FEA-00201,FEA-00201,Alkham Khavtsal,,49.23488,88.97003,2071.0,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q27728426,Wikidata,Q27728426
+https://w3id.org/kge-mn/tourism/resource/FEA-00240,FEA-00240,Orogtyn Khooloi,,49.15522,89.56261,,https://w3id.org/kge-mn/tourism/resource/SUM-289,Q27728421,Wikidata,Q27728421
+https://w3id.org/kge-mn/tourism/resource/FEA-00241,FEA-00241,Mortyn Am,,48.66466,89.51935,,https://w3id.org/kge-mn/tourism/resource/SUM-092,Q27728422,Wikidata,Q27728422
+https://w3id.org/kge-mn/tourism/resource/FEA-00242,FEA-00242,Bota Moin,,49.04,89.15405,2056.0,https://w3id.org/kge-mn/tourism/resource/SUM-110,Q27728425,Wikidata,Q27728425
+https://w3id.org/kge-mn/tourism/resource/FEA-00283,FEA-00283,Baga Shar Bulagiyn Hundiy,,46.18333,91.0,1269.0,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q27702675,Wikidata,Q27702675
+https://w3id.org/kge-mn/tourism/resource/FEA-00288,FEA-00288,Eregiyn Tunge,,45.66667,90.71667,1101.0,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q27702793,Wikidata,Q27702793
+https://w3id.org/kge-mn/tourism/resource/FEA-00292,FEA-00292,Heremtiyn Guu,,45.21667,91.01667,2711.0,https://w3id.org/kge-mn/tourism/resource/SUM-088,Q27702854,Wikidata,Q27702854
+https://w3id.org/kge-mn/tourism/resource/FEA-00388,FEA-00388,Urgustiyn Hundiy,,44.61667,94.31667,,https://w3id.org/kge-mn/tourism/resource/SUM-082,Q27702418,Wikidata,Q27702418
+https://w3id.org/kge-mn/tourism/resource/FEA-00397,FEA-00397,Bambiliyn Hundiy,,44.93333,93.66667,1931.0,https://w3id.org/kge-mn/tourism/resource/SUM-082,Q27702680,Wikidata,Q27702680
+https://w3id.org/kge-mn/tourism/resource/FEA-00441,FEA-00441,Hovoot Dzaagiyn Hooloy,,45.03333,93.08333,2369.0,https://w3id.org/kge-mn/tourism/resource/SUM-005,Q27702485,Wikidata,Q27702485
+https://w3id.org/kge-mn/tourism/resource/FEA-00445,FEA-00445,Hagiyn Hooloy,,45.01667,93.31667,2026.0,https://w3id.org/kge-mn/tourism/resource/SUM-275,Q27702812,Wikidata,Q27702812
+https://w3id.org/kge-mn/tourism/resource/FEA-00446,FEA-00446,Har Morĭtïn Sayr,,45.05,92.56667,1378.0,https://w3id.org/kge-mn/tourism/resource/SUM-005,Q27702835,Wikidata,Q27702835
+https://w3id.org/kge-mn/tourism/resource/FEA-00525,FEA-00525,Naran Sevesteyn Baruun Hooloy,,42.76667,96.83333,,https://w3id.org/kge-mn/tourism/resource/SUM-145,Q27702385,Wikidata,Q27702385
+https://w3id.org/kge-mn/tourism/resource/FEA-00600,FEA-00600,Utur-Dzurgan Hundiy,,44.98333,99.05,,https://w3id.org/kge-mn/tourism/resource/SUM-043,Q27701984,Wikidata,Q27701984
+https://w3id.org/kge-mn/tourism/resource/FEA-00715,FEA-00715,Hevtee Lamïn Aarag,,42.7,100.58333,1067.0,https://w3id.org/kge-mn/tourism/resource/SUM-165,Q27704107,Wikidata,Q27704107
+https://w3id.org/kge-mn/tourism/resource/FEA-00720,FEA-00720,Dzag Suujiyn Hundiy,,42.2,102.36667,1099.0,https://w3id.org/kge-mn/tourism/resource/SUM-208,Q27704330,Wikidata,Q27704330
+https://w3id.org/kge-mn/tourism/resource/FEA-00743,FEA-00743,Nuuruudïn Hundiy,,45.25,101.75,,https://w3id.org/kge-mn/tourism/resource/SUM-022,Q27703925,Wikidata,Q27703925
+https://w3id.org/kge-mn/tourism/resource/FEA-00795,FEA-00795,Tahiltin US Hooloy,,47.81667,103.0,,https://w3id.org/kge-mn/tourism/resource/SUM-162,Q27703345,Wikidata,Q27703345
+https://w3id.org/kge-mn/tourism/resource/FEA-00986,FEA-00986,Horhoytoiin Hundiy,,44.81667,105.26667,1213.0,https://w3id.org/kge-mn/tourism/resource/SUM-321,Q27704167,Wikidata,Q27704167
+https://w3id.org/kge-mn/tourism/resource/FEA-01225,FEA-01225,Ulaan Tolgoyn Hooloy,,42.45,109.25,,https://w3id.org/kge-mn/tourism/resource/SUM-307,Q27702929,Wikidata,Q27702929
+https://w3id.org/kge-mn/tourism/resource/FEA-01234,FEA-01234,Ih Nuurïn Hooloy,,42.41667,107.83333,1132.0,https://w3id.org/kge-mn/tourism/resource/SUM-300,Q27703823,Wikidata,Q27703823
+https://w3id.org/kge-mn/tourism/resource/FEA-01271,FEA-01271,Sumeiin Bulag Hundiy,,45.35,110.13333,,https://w3id.org/kge-mn/tourism/resource/SUM-011,Q27703323,Wikidata,Q27703323
+https://w3id.org/kge-mn/tourism/resource/FEA-01292,FEA-01292,Derstey,,44.16667,111.55,981.0,https://w3id.org/kge-mn/tourism/resource/SUM-146,Q27704608,Wikidata,Q27704608
+https://w3id.org/kge-mn/tourism/resource/FEA-01395,FEA-01395,Gurvan Uudiyn Hooloy,,45.11667,111.98333,1121.0,https://w3id.org/kge-mn/tourism/resource/SUM-048,Q27704437,Wikidata,Q27704437
+https://w3id.org/kge-mn/tourism/resource/FEA-01402,FEA-01402,Buural Boro Hundiy,,46.28333,112.1,979.0,https://w3id.org/kge-mn/tourism/resource/SUM-292,Q27705238,Wikidata,Q27705238
+https://w3id.org/kge-mn/tourism/resource/FEA-01481,FEA-01481,Hu Hu Obooni Hundiy,,46.7,112.88333,995.0,https://w3id.org/kge-mn/tourism/resource/SUM-292,Q27704137,Wikidata,Q27704137
+https://w3id.org/kge-mn/tourism/resource/FEA-01484,FEA-01484,Hadatayn Hundiy,,46.3,112.93333,1083.0,https://w3id.org/kge-mn/tourism/resource/SUM-298,Q27704455,Wikidata,Q27704455
+https://w3id.org/kge-mn/tourism/resource/FEA-01507,FEA-01507,Tsavïn Hundiy,,44.91667,112.63333,,https://w3id.org/kge-mn/tourism/resource/SUM-223,Q27703477,Wikidata,Q27703477
+https://w3id.org/kge-mn/tourism/resource/FEA-01524,FEA-01524,Shine Bulag Ereg,,48.7,114.13333,,https://w3id.org/kge-mn/tourism/resource/SUM-245,Q27703303,Wikidata,Q27703303
+https://w3id.org/kge-mn/tourism/resource/FEA-01595,FEA-01595,Haylast Guu,,45.73333,116.16667,966.0,https://w3id.org/kge-mn/tourism/resource/SUM-151,Q27704091,Wikidata,Q27704091
+https://w3id.org/kge-mn/tourism/resource/FEA-01598,FEA-01598,Hundlungiyn Guu,,45.7,116.15,1009.0,https://w3id.org/kge-mn/tourism/resource/SUM-151,Q27704154,Wikidata,Q27704154
+https://w3id.org/kge-mn/tourism/resource/FEA-01604,FEA-01604,Gants Modnï Hundiy,,45.73333,116.18333,906.0,https://w3id.org/kge-mn/tourism/resource/SUM-151,Q27704403,Wikidata,Q27704403
+https://w3id.org/kge-mn/tourism/resource/FEA-01659,FEA-01659,Gants Modnï Hundiy,,45.58333,115.75,1094.0,https://w3id.org/kge-mn/tourism/resource/SUM-151,Q27704402,Wikidata,Q27704402
+https://w3id.org/kge-mn/tourism/resource/FEA-01711,FEA-01711,Tsagaan Shireeniy Dund Jalga,,46.66667,119.9,,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q27703442,Wikidata,Q27703442
+https://w3id.org/kge-mn/tourism/resource/FEA-01713,FEA-01713,Hoyt Hamar,,46.68333,119.9,1278.0,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q27703766,Wikidata,Q27703766
+https://w3id.org/kge-mn/tourism/resource/FEA-01714,FEA-01714,Hoyt Jalga,,46.68333,119.9,1278.0,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q27703767,Wikidata,Q27703767
+https://w3id.org/kge-mn/tourism/resource/FEA-01734,FEA-01734,Dzuun Modnï Am,,47.2,119.6,861.0,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q27704366,Wikidata,Q27704366
+https://w3id.org/kge-mn/tourism/resource/FEA-01743,FEA-01743,Baytsïn Hoyt Hamar,,46.88333,119.9,1070.0,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q27705080,Wikidata,Q27705080
+https://w3id.org/kge-mn/tourism/resource/FEA-01766,FEA-01766,Gun Jalga,,47.98333,118.3,678.0,https://w3id.org/kge-mn/tourism/resource/SUM-297,Q27704423,Wikidata,Q27704423
+https://w3id.org/kge-mn/tourism/resource/FEA-01845,FEA-01845,Duck Canyon,,46.61788,99.96716,,https://w3id.org/kge-mn/tourism/resource/SUM-159,,OpenStreetMap,node/4344398890
+https://w3id.org/kge-mn/tourism/resource/FEA-02502,FEA-02502,Ulaan ereg,Улаан эрэг,46.41409,99.41084,,https://w3id.org/kge-mn/tourism/resource/SUM-072,,OpenStreetMap,node/9207871912
+https://w3id.org/kge-mn/tourism/resource/FEA-02506,FEA-02506,Gunii am,Гүний ам,46.46097,99.58058,,https://w3id.org/kge-mn/tourism/resource/SUM-072,,OpenStreetMap,node/9644838734
+https://w3id.org/kge-mn/tourism/resource/FEA-02538,FEA-02538,Gunzgii,Гүнзгий,46.3065,99.85846,,https://w3id.org/kge-mn/tourism/resource/SUM-072,,OpenStreetMap,node/9939872579
+https://w3id.org/kge-mn/tourism/resource/FEA-02539,FEA-02539,Shirkhen,Ширхэн,46.28905,99.86728,,https://w3id.org/kge-mn/tourism/resource/SUM-072,,OpenStreetMap,node/9939904451
+https://w3id.org/kge-mn/tourism/resource/FEA-02540,FEA-02540,Togootyn am,Тогоотын ам,46.30513,99.88527,,https://w3id.org/kge-mn/tourism/resource/SUM-072,,OpenStreetMap,node/9939907618
+https://w3id.org/kge-mn/tourism/resource/FEA-02778,FEA-02778,Khiitiin ekhnii khundii,Хийтийн эхний хөндий,50.04161,99.63518,,https://w3id.org/kge-mn/tourism/resource/SUM-012,,OpenStreetMap,node/12866101539
+https://w3id.org/kge-mn/tourism/resource/FEA-02905,FEA-02905,Nariiny am,Нарийны ам,49.47028,107.39734,,https://w3id.org/kge-mn/tourism/resource/SUM-326,,OpenStreetMap,node/14298293484
+https://w3id.org/kge-mn/tourism/resource/FEA-02906,FEA-02906,Myagmaryn am,Мягмарын ам,49.40738,107.01396,,https://w3id.org/kge-mn/tourism/resource/SUM-326,,OpenStreetMap,node/14298523568
+https://w3id.org/kge-mn/tourism/resource/FEA-02908,FEA-02908,Valley of Monasteries,Сүмийн хоолой,47.20831,119.1676,,https://w3id.org/kge-mn/tourism/resource/SUM-297,,OpenStreetMap,node/14354524961

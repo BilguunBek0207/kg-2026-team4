@@ -1,0 +1,1540 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix etg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+etg:ArchaeologicalSite_GID-46032 a owl:Class ;
+    rdfs:label "archaeological site"@en,
+        "археологийн дурсгалт газар"@mn ;
+    etg:conceptId "UKC-45209" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "46032"^^xsd:int ;
+    rdfs:comment "the site of an archeological exploration"@en,
+        "археологийн судалгаа, малтлага хийгдсэн газар"@mn ;
+    rdfs:subClassOf etg:HistoricSite_GID-46291 ;
+    skos:closeMatch <https://www.geonames.org/ontology#S.ANS> ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q839954>,
+        <https://wiki.openstreetmap.org/wiki/Tag:historic%3Darchaeological_site> .
+
+etg:Canyon_GID-49244 a owl:Class ;
+    rdfs:label "canyon"@en,
+        "хавцал"@mn ;
+    etg:conceptId "UKC-45977" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "49244"^^xsd:int ;
+    rdfs:comment "a ravine formed by a river in an area with little rainfall"@en,
+        "гол урсгалын үйлчлэлээр үүссэн гүн жалга"@mn ;
+    rdfs:subClassOf etg:Valley_GID-50461 ;
+    skos:broadMatch schema:Landform ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q150784>,
+        <https://www.geonames.org/ontology#T.CNYN> .
+
+etg:Ger_GID-25673 a owl:Class ;
+    rdfs:label "ger"@en,
+        "гэр"@mn ;
+    etg:conceptId "UKC-25202" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "25673"^^xsd:int ;
+    rdfs:comment "a circular domed dwelling that is portable and self-supporting; originally used by nomadic Mongol and Turkic people of central Asia but now used as inexpensive alternative or temporary housing"@en,
+        "нүүдэлчин монголчуудын зөөврийн, дугуй хэлбэртэй, бөмбөгөр орон сууц"@mn ;
+    rdfs:subClassOf etg:Accommodation_GID-14254 ;
+    skos:broadMatch schema:Accommodation .
+
+etg:HotSpring_GID-49625 a owl:Class ;
+    rdfs:label "hot spring"@en,
+        "халуун рашаан"@mn ;
+    etg:conceptId "UKC-46183" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "49625"^^xsd:int ;
+    rdfs:comment "a natural spring of water at a temperature of 70 F or above"@en,
+        "21°C-аас дээш халуун устай байгалийн булаг"@mn ;
+    rdfs:subClassOf etg:Spring_GID-50318 ;
+    skos:broadMatch schema:BodyOfWater ;
+    skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:natural%3Dhot_spring>,
+        <https://www.geonames.org/ontology#H.SPNH> .
+
+etg:Monastery_GID-20738 a owl:Class ;
+    rdfs:label "monastery"@en,
+        "хийд"@mn ;
+    etg:conceptId "UKC-20339" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "20738"^^xsd:int ;
+    rdfs:comment "the residence of a religious community"@en,
+        "лам хуврагийн хамт олны оршин суух сүм хийд"@mn ;
+    rdfs:subClassOf etg:ReligiousSite_GID-21767 ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q44613>,
+        <https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dmonastery>,
+        <https://www.geonames.org/ontology#S.MSTY> .
+
+etg:Museum_GID-20854 a owl:Class ;
+    rdfs:label "museum"@en,
+        "музей"@mn ;
+    etg:conceptId "UKC-20454" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "20854"^^xsd:int ;
+    rdfs:comment "a depository for collecting and displaying objects having scientific or historical or artistic value"@en,
+        "шинжлэх ухаан, түүх, урлагийн үнэт зүйлсийг цуглуулж үзүүлдэг газар"@mn ;
+    rdfs:subClassOf etg:TouristAttraction_OSM-tourism-attraction ;
+    skos:exactMatch schema:Museum,
+        <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dmuseum>,
+        <https://www.geonames.org/ontology#S.MUS> .
+
+etg:NationalPark_GID-46294 a owl:Class ;
+    rdfs:label "national park"@en,
+        "байгалийн цогцолборт газар"@mn ;
+    etg:conceptId "UKC-45449" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "46294"^^xsd:int ;
+    rdfs:comment "a tract of land declared by the national government to be public property"@en,
+        "улсаас нийтийн өмч болгон тунхагласан хамгаалалттай газар нутаг"@mn ;
+    rdfs:subClassOf etg:ProtectedArea_OSM-boundary-protected_area ;
+    skos:broadMatch schema:Park ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q46169>,
+        <https://wiki.openstreetmap.org/wiki/Tag:boundary%3Dnational_park> .
+
+etg:NaturalLandmark_GID-46424 a owl:Class ;
+    rdfs:label "natural landmark"@en,
+        "байгалийн тэмдэгт газар"@mn ;
+    etg:conceptId "UKC-45530" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "46424"^^xsd:int ;
+    rdfs:comment "the position of a prominent or well-known object in a particular landscape"@en,
+        "тухайн нутагт алдартай, онцгой байгалийн объектын байрлал"@mn ;
+    rdfs:subClassOf etg:TouristAttraction_OSM-tourism-attraction ;
+    skos:broadMatch schema:TouristAttraction .
+
+etg:Park_GID-46374 a owl:Class ;
+    rdfs:label "park"@en,
+        "цэцэрлэгт хүрээлэн"@mn ;
+    etg:conceptId "UKC-45480" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "46374"^^xsd:int ;
+    rdfs:comment "a piece of open land for recreational use in an urban area"@en,
+        "хотын доторх амралт, чөлөөт цагт зориулсан ил задгай газар"@mn ;
+    rdfs:subClassOf etg:TouristAttraction_OSM-tourism-attraction ;
+    skos:exactMatch schema:Park,
+        <https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dpark>,
+        <https://www.geonames.org/ontology#L.PRK> .
+
+etg:Viewpoint_GID-46650 a owl:Class ;
+    rdfs:label "viewpoint"@en,
+        "үзэх цэг"@mn ;
+    etg:conceptId "UKC-45740" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "46650"^^xsd:int ;
+    rdfs:comment "a place from which something can be viewed"@en,
+        "ямар нэг зүйлийг харж, үзэж болох газар"@mn ;
+    rdfs:subClassOf etg:TouristAttraction_OSM-tourism-attraction ;
+    skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dviewpoint> .
+
+etg:Volcano_GID-50481 a owl:Class ;
+    rdfs:label "volcano"@en,
+        "галт уул"@mn ;
+    etg:conceptId "UKC-46631" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "50481"^^xsd:int ;
+    rdfs:comment "a mountain formed by volcanic material"@en,
+        "галт уулын чулуулгаас тогтсон уул"@mn ;
+    rdfs:subClassOf etg:Mountain_GID-49901 ;
+    skos:exactMatch schema:Volcano,
+        <https://wiki.openstreetmap.org/wiki/Tag:natural%3Dvolcano>,
+        <https://www.geonames.org/ontology#T.VLC> .
+
+etg:conceptId a owl:AnnotationProperty ;
+    rdfs:label "concept identifier (language resource)"@en .
+
+etg:definitionOption a owl:AnnotationProperty ;
+    rdfs:label "language definition option"@en .
+
+etg:focus a owl:AnnotationProperty ;
+    rdfs:label "Focus (Common / Core / Contextual)"@en .
+
+etg:generalETypes a owl:AnnotationProperty ;
+    rdfs:label "general ETypes dropped in the teleology"@en .
+
+etg:has_area_GID-28256 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "area"@en,
+        "талбай"@mn ;
+    etg:conceptId "UKC-27784" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "28256"^^xsd:int ;
+    etg:unitConcept "kilometer_GID-72434" ;
+    rdfs:comment "the extent of a 2-dimensional surface enclosed within a boundary"@en,
+        "хил хязгаараар хүрээлэгдсэн хоёр хэмжээст гадаргын хэмжээ"@mn ;
+    rdfs:domain etg:AdministrativeUnit_GID-45808 ;
+    rdfs:range xsd:float .
+
+etg:has_capacity_GID-73259 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "capacity"@en,
+        "багтаамж"@mn ;
+    etg:conceptId "UKC-65568" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "73259"^^xsd:int ;
+    rdfs:comment "the amount that can be contained"@en,
+        "багтаах боломжтой хэмжээ (зочдын тоо)"@mn ;
+    rdfs:domain etg:Accommodation_GID-14254 ;
+    rdfs:range xsd:int ;
+    skos:closeMatch schema:maximumAttendeeCapacity .
+
+etg:has_category_GID-31828 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "category"@en,
+        "ангилал"@mn ;
+    etg:conceptId "UKC-31356" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "31828"^^xsd:int ;
+    rdfs:comment "a general concept that marks divisions or coordinations in a conceptual scheme"@en,
+        "ухагдахууны схем дэх хуваалтыг тэмдэглэх ерөнхий ойлголт"@mn ;
+    rdfs:domain etg:Activity_GID-2094 ;
+    rdfs:range xsd:string ;
+    skos:closeMatch schema:category .
+
+etg:has_code_GID-34489 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "code"@en,
+        "код"@mn ;
+    etg:conceptId "UKC-34002" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "34489"^^xsd:int ;
+    rdfs:comment "a numeral or string of numerals that is used for identification"@en,
+        "таних зорилгоор ашигладаг тоо, тэмдэгтийн дараалал"@mn ;
+    rdfs:domain etg:AdministrativeUnit_GID-45808 ;
+    rdfs:range xsd:string .
+
+etg:has_contains_GID-113647 a owl:ObjectProperty ;
+    rdfs:label "contains"@en,
+        "агуулна"@mn ;
+    etg:conceptId "UKC-105896" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "113647"^^xsd:int ;
+    rdfs:comment "contain or hold; have within"@en,
+        "дотроо агуулах, багтаах"@mn ;
+    rdfs:domain etg:AdministrativeUnit_GID-45808 ;
+    rdfs:range etg:Location_GID-132 ;
+    owl:inverseOf etg:has_isLocatedIn_GID-113597 ;
+    skos:closeMatch schema:containsPlace .
+
+etg:has_coordinateQuality_GID-26585 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "coordinate quality"@en,
+        "нарийвчлал"@mn ;
+    etg:conceptId "UKC-26113" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "26585"^^xsd:int ;
+    rdfs:comment "the quality of being near to the true value"@en,
+        "жинхэнэ утгад ойр байх чанар"@mn ;
+    rdfs:domain etg:Location_GID-132 ;
+    rdfs:range xsd:string .
+
+etg:has_currency_GID-71038 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "currency"@en,
+        "валют"@mn ;
+    etg:conceptId "UKC-63347" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "71038"^^xsd:int ;
+    rdfs:comment "the metal or paper medium of exchange that is presently used"@en,
+        "одоо хэрэглэгдэж буй төлбөрийн хэрэгсэл (мөнгөн тэмдэгт)"@mn ;
+    rdfs:domain etg:ActivityOffer_KGE25-4-0002 ;
+    rdfs:range xsd:string ;
+    skos:closeMatch schema:priceCurrency .
+
+etg:has_date_GID-80737 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "date"@en,
+        "огноо"@mn ;
+    etg:conceptId "UKC-73014" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "80737"^^xsd:int ;
+    rdfs:comment "a particular day specified as the time something happens"@en,
+        "ямар нэг зүйл болсон тодорхой өдөр"@mn ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( etg:ActivityOffer_KGE25-4-0002 etg:TourRoute_GID-32138 ) ] ;
+    rdfs:range xsd:dateTime ;
+    skos:closeMatch dcterms:date .
+
+etg:has_day_GID-80716 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "day"@en,
+        "өдөр"@mn ;
+    etg:conceptId "UKC-72993" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "80716"^^xsd:int ;
+    rdfs:comment "time for Earth to make a complete rotation on its axis"@en,
+        "дэлхий тэнхлэгээ нэг бүтэн эргэх хугацаа"@mn ;
+    rdfs:domain etg:RouteStop_GID-5446 ;
+    rdfs:range xsd:int .
+
+etg:has_description_GID-3 a owl:DatatypeProperty ;
+    rdfs:label "description"@en,
+        "тайлбар"@mn ;
+    etg:conceptId "UKC-3" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "3"^^xsd:int ;
+    rdfs:comment "a statement that represents something in words"@en,
+        "ямар нэг зүйлийг үгээр илэрхийлсэн өгүүлбэр"@mn ;
+    rdfs:domain etg:TouristAttraction_OSM-tourism-attraction ;
+    rdfs:range xsd:string ;
+    skos:exactMatch schema:description .
+
+etg:has_durationInDays_GID-80582 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "duration (days)"@en,
+        "үргэлжлэх хугацаа"@mn ;
+    etg:conceptId "UKC-72859" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "80582"^^xsd:int ;
+    etg:unitConcept "day_GID-80716" ;
+    rdfs:comment "the period of time during which something continues"@en,
+        "ямар нэг зүйл үргэлжлэх хугацаа"@mn ;
+    rdfs:domain etg:TourRoute_GID-32138 ;
+    rdfs:range xsd:int ;
+    skos:closeMatch schema:duration .
+
+etg:has_durationInHours_GID-80582 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "duration (hours)"@en,
+        "үргэлжлэх хугацаа"@mn ;
+    etg:conceptId "UKC-72859" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "80582"^^xsd:int ;
+    etg:unitConcept "hour_GID-81114" ;
+    rdfs:comment "the period of time during which something continues"@en,
+        "ямар нэг зүйл үргэлжлэх хугацаа"@mn ;
+    rdfs:domain etg:ActivityOffer_KGE25-4-0002 ;
+    rdfs:range xsd:float ;
+    skos:closeMatch schema:duration .
+
+etg:has_elevation_GID-28270 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "elevation"@en,
+        "өндөр (далайн түвшнээс)"@mn ;
+    etg:conceptId "UKC-27798" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "28270"^^xsd:int ;
+    etg:unitConcept "Meter_GID-72431" ;
+    rdfs:comment "distance of something above a reference point (such as sea level)"@en,
+        "далайн түвшин зэрэг суурь цэгээс дээших зай"@mn ;
+    rdfs:domain etg:Location_GID-132 ;
+    rdfs:range xsd:float ;
+    skos:closeMatch schema:elevation .
+
+etg:has_entranceFee_GID-70681 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "entrance fee"@en,
+        "орох төлбөр"@mn ;
+    etg:conceptId "UKC-62990" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "70681"^^xsd:int ;
+    etg:unitConcept "Tugrik_GID-72814" ;
+    rdfs:comment "the fee charged for admission"@en,
+        "нэвтрэх эрхийн төлбөр"@mn ;
+    rdfs:domain etg:TouristAttraction_OSM-tourism-attraction ;
+    rdfs:range xsd:float .
+
+etg:has_isPartOf_GID-22 a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "is part of"@en,
+        "-ийн бүрэлдэхүүнд багтана"@mn ;
+    etg:conceptId "UKC-6" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "22"^^xsd:int ;
+    rdfs:comment "something determined in relation to something that includes it"@en,
+        "өөрийг нь агуулсан зүйлтэй харьцуулан тодорхойлогдох хэсэг"@mn ;
+    rdfs:domain etg:AdministrativeUnit_GID-45808 ;
+    rdfs:range etg:AdministrativeUnit_GID-45808 ;
+    skos:closeMatch schema:containedInPlace .
+
+etg:has_isSituatedAt_GID-113820 a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is situated at"@en,
+        "-д оршино"@mn ;
+    etg:conceptId "UKC-106069" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "113820"^^xsd:int ;
+    rdfs:comment "have a place in relation to something else"@en,
+        "өөр зүйлтэй харьцангуй байрлалтай байна"@mn ;
+    rdfs:domain etg:TouristAttraction_OSM-tourism-attraction ;
+    rdfs:range etg:GeographicFeature_GID-49530 .
+
+etg:has_latitude_GID-46263 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "latitude"@en,
+        "өргөрөг"@mn ;
+    etg:conceptId "UKC-45423" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "46263"^^xsd:int ;
+    rdfs:comment "the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself"@en,
+        "экватороос хойд, урагш хэмжсэн өнцгийн зай"@mn ;
+    rdfs:domain etg:Location_GID-132 ;
+    rdfs:range xsd:float ;
+    skos:exactMatch <http://www.w3.org/2003/01/geo/wgs84_pos#lat>,
+        schema:latitude .
+
+etg:has_listedNear_GID-84218 a owl:ObjectProperty ;
+    rdfs:label "listed near"@en,
+        "ойролцоо бүртгэгдсэн"@mn ;
+    etg:conceptId "UKC-76467" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "84218"^^xsd:int ;
+    rdfs:comment "not far distant in time or space or degree or circumstances"@en,
+        "цаг хугацаа, орон зай, түвшний хувьд хол биш"@mn ;
+    rdfs:domain etg:Accommodation_GID-14254 ;
+    rdfs:range etg:TouristAttraction_OSM-tourism-attraction .
+
+etg:has_longitude_GID-46270 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "longitude"@en,
+        "уртраг"@mn ;
+    etg:conceptId "UKC-45429" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "46270"^^xsd:int ;
+    rdfs:comment "the angular distance between a point on any meridian and the prime meridian at Greenwich"@en,
+        "аливаа меридиан ба Гринвичийн тэг меридиан хоорондын өнцгийн зай"@mn ;
+    rdfs:domain etg:Location_GID-132 ;
+    rdfs:range xsd:float ;
+    skos:exactMatch <http://www.w3.org/2003/01/geo/wgs84_pos#long>,
+        schema:longitude .
+
+etg:has_note_GID-36247 a owl:DatatypeProperty ;
+    rdfs:label "note"@en,
+        "тэмдэглэл"@mn ;
+    etg:conceptId "UKC-35614" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "36247"^^xsd:int ;
+    rdfs:comment "a comment or instruction (usually added)"@en,
+        "нэмж оруулсан тайлбар, заавар"@mn ;
+    rdfs:domain etg:ActivityOffer_KGE25-4-0002 ;
+    rdfs:range xsd:string ;
+    skos:closeMatch schema:comment .
+
+etg:has_openSeason_GID-81181 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "open season"@en,
+        "ажиллах улирал"@mn ;
+    etg:conceptId "UKC-73445" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "81181"^^xsd:int ;
+    etg:unitConcept "month_GID-81007" ;
+    rdfs:comment "a period of the year marked by special events or activities in some field"@en,
+        "жилийн тухайн үйл ажиллагаа явагддаг хугацаа"@mn ;
+    rdfs:domain etg:Accommodation_GID-14254 ;
+    rdfs:range xsd:string .
+
+etg:has_openingHours_OSM-opening_hours a owl:DatatypeProperty ;
+    rdfs:label "opening hours"@en,
+        "ажиллах цаг"@mn ;
+    etg:conceptId "https://wiki.openstreetmap.org/wiki/Key:opening_hours" ;
+    etg:definitionOption "2 – OSM Map Features" ;
+    rdfs:comment "the hours during which a service point is open to the public"@en,
+        "үйлчилгээний цэг нээлттэй байх цагийн хуваарь"@mn ;
+    rdfs:domain etg:ServicePoint_KGE25-4-0001 ;
+    rdfs:range xsd:string ;
+    skos:exactMatch schema:openingHours,
+        <https://wiki.openstreetmap.org/wiki/Key:opening_hours> .
+
+etg:has_operator_GID-55783 a owl:DatatypeProperty ;
+    rdfs:label "operator"@en,
+        "аялал зохион байгуулагч"@mn ;
+    etg:conceptId "UKC-51409" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "55783"^^xsd:int ;
+    rdfs:comment "someone who owns or operates a business"@en,
+        "бизнес эрхэлж, ажиллуулдаг хүн, байгууллага"@mn ;
+    rdfs:domain etg:TourRoute_GID-32138 ;
+    rdfs:range xsd:string ;
+    skos:closeMatch schema:provider .
+
+etg:has_phone_GID-34494 a owl:DatatypeProperty ;
+    rdfs:label "phone"@en,
+        "утасны дугаар"@mn ;
+    etg:conceptId "UKC-34007" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "34494"^^xsd:int ;
+    rdfs:comment "the number is used in calling a particular telephone"@en,
+        "тодорхой утас руу залгахад ашигладаг дугаар"@mn ;
+    rdfs:domain etg:Facility_GID-17982 ;
+    rdfs:range xsd:string ;
+    skos:exactMatch schema:telephone .
+
+etg:has_price_GID-70571 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "price"@en,
+        "үнэ"@mn ;
+    etg:conceptId "UKC-62880" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "70571"^^xsd:int ;
+    rdfs:comment "the amount of money needed to purchase something"@en,
+        "ямар нэг зүйлийг худалдан авахад шаардагдах мөнгөний хэмжээ"@mn ;
+    rdfs:domain etg:ActivityOffer_KGE25-4-0002 ;
+    rdfs:range xsd:float ;
+    skos:exactMatch schema:price .
+
+etg:has_sourceIdentifier_GID-39085 a owl:DatatypeProperty ;
+    rdfs:label "source identifier"@en,
+        "танигч"@mn ;
+    etg:conceptId "UKC-38423" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "39085"^^xsd:int ;
+    rdfs:comment "a symbol that establishes the identity of the one bearing it"@en,
+        "эзэмшигчийнхээ хувийн байдлыг тогтоох тэмдэг"@mn ;
+    rdfs:domain etg:Location_GID-132 ;
+    rdfs:range xsd:string .
+
+etg:has_source_GID-35781 a owl:DatatypeProperty ;
+    rdfs:label "source"@en,
+        "эх сурвалж"@mn ;
+    etg:conceptId "UKC-35156" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "35781"^^xsd:int ;
+    rdfs:comment "a document (or organization) from which information is obtained"@en,
+        "мэдээлэл авсан баримт бичиг эсвэл байгууллага"@mn ;
+    rdfs:domain etg:Entity_GID_1 ;
+    rdfs:range xsd:string ;
+    skos:closeMatch dcterms:source .
+
+etg:has_startsAt_GID-113211 a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "starts at"@en,
+        "-аас эхэлнэ"@mn ;
+    etg:conceptId "UKC-105460" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "113211"^^xsd:int ;
+    rdfs:comment "have a beginning, in a temporal, spatial, or evaluative sense"@en,
+        "цаг хугацаа, орон зайн хувьд эхлэлтэй байх"@mn ;
+    rdfs:domain etg:TourRoute_GID-32138 ;
+    rdfs:range etg:AdministrativeUnit_GID-45808 .
+
+etg:has_takesPlaceAt_GID-102027 a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "takes place at"@en,
+        "-д явагдана"@mn ;
+    etg:conceptId "UKC-94276" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "102027"^^xsd:int ;
+    rdfs:comment "come to pass"@en,
+        "тохиох, болох"@mn ;
+    rdfs:domain etg:ActivityOffer_KGE25-4-0002 ;
+    rdfs:range etg:GeographicFeature_GID-49530 ;
+    skos:closeMatch schema:availableAtOrFrom .
+
+etg:has_type_GID-31834 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "type"@en,
+        "төрөл"@mn ;
+    etg:conceptId "UKC-31362" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "31834"^^xsd:int ;
+    rdfs:comment "a subdivision of a particular kind of thing"@en,
+        "тодорхой зүйлийн дэд ангилал"@mn ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( etg:TouristAttraction_OSM-tourism-attraction etg:Activity_GID-2094 ) ] ;
+    rdfs:range xsd:string ;
+    skos:closeMatch schema:additionalType .
+
+etg:has_verified_GID-31761 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "verified"@en,
+        "баталгаажуулалт"@mn ;
+    etg:conceptId "UKC-31289" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "31761"^^xsd:int ;
+    rdfs:comment "additional proof that something that was believed (some fact or hypothesis or theory) is correct"@en,
+        "үнэн гэж үзсэн баримтыг зөв болохыг нотолсон нэмэлт нотолгоо"@mn ;
+    rdfs:domain etg:Accommodation_GID-14254 ;
+    rdfs:range xsd:boolean .
+
+etg:has_wikidataIdentifier_GID-39085 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "wikidata identifier"@en,
+        "танигч"@mn ;
+    etg:conceptId "UKC-38423" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "39085"^^xsd:int ;
+    rdfs:comment "a symbol that establishes the identity of the one bearing it"@en,
+        "эзэмшигчийнхээ хувийн байдлыг тогтоох тэмдэг"@mn ;
+    rdfs:domain etg:Location_GID-132 ;
+    rdfs:range xsd:string ;
+    skos:closeMatch schema:sameAs .
+
+etg:isEtype a owl:AnnotationProperty ;
+    rdfs:label "is EType"@en .
+
+etg:ukcGID a owl:AnnotationProperty ;
+    rdfs:label "UKC global identifier"@en .
+
+etg:unitConcept a owl:AnnotationProperty ;
+    rdfs:label "unit of measure (concept)"@en .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:creator a owl:AnnotationProperty .
+
+dcterms:description a owl:AnnotationProperty .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+<https://w3id.org/kge-mn/tourism/teleontology> a owl:Ontology ;
+    dcterms:created "2026-12-08"^^xsd:date ;
+    dcterms:creator "Baasansuren",
+        "Bilguun" ;
+    dcterms:description "Purpose ER model aligned to the UKC upper level and to schema.org, GeoNames, OpenStreetMap and Wikidata. Every EType and property is named after its language-resource concept (Label_GID-<UKC GID>, or the KGE25-4-xxxx / OSM identifier when the concept is not in the UKC). KGE-MN 2025, Team 4, iTelos Phase 4."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Mongolian Tourism KG - Knowledge Teleontology (Team 4)"@en ;
+    owl:versionInfo "1.1" .
+
+etg:Act_GID-140 a owl:Class ;
+    rdfs:label "act"@en,
+        "үйлдэл"@mn ;
+    etg:conceptId "UKC-58" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "140"^^xsd:int ;
+    rdfs:comment "something that people do or cause to happen"@en,
+        "хүмүүсийн хийдэг эсвэл бий болгодог зүйл"@mn ;
+    rdfs:subClassOf etg:Event_GID-138 ;
+    skos:closeMatch schema:Action .
+
+etg:Aimag_GID-46567 a owl:Class ;
+    rdfs:label "aimag"@en,
+        "аймаг"@mn ;
+    etg:conceptId "UKC-45669" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "46567"^^xsd:int ;
+    rdfs:comment "the territory occupied by one of the constituent administrative districts of a nation"@en,
+        "Монгол Улсын засаг захиргааны нэгдүгээр шатны нэгж"@mn ;
+    rdfs:subClassOf etg:AdministrativeUnit_GID-45808 ;
+    skos:closeMatch <https://www.geonames.org/ontology#A.ADM1> .
+
+etg:Airport_GID-14365 a owl:Class ;
+    rdfs:label "airport"@en,
+        "нисэх буудал"@mn ;
+    etg:conceptId "UKC-14056" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    etg:ukcGID "14365"^^xsd:int ;
+    rdfs:comment "an airfield equipped with control tower and hangers as well as accommodations for passengers and cargo"@en,
+        "удирдлагын цамхаг, зорчигч болон ачааны байгууламжтай нисэх онгоцны буудал"@mn ;
+    rdfs:subClassOf etg:TransportHub_GID-24490 ;
+    skos:exactMatch schema:Airport,
+        <https://wiki.openstreetmap.org/wiki/Tag:aeroway%3Daerodrome>,
+        <https://www.geonames.org/ontology#S.AIRP> .
+
+etg:BusStation_GID-15745 a owl:Class ;
+    rdfs:label "bus station"@en,
+        "автобусны буудал"@mn ;
+    etg:conceptId "UKC-15406" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    etg:ukcGID "15745"^^xsd:int ;
+    rdfs:comment "a terminal that serves bus passengers"@en,
+        "автобусны зорчигчдод үйлчилдэг буудал"@mn ;
+    rdfs:subClassOf etg:TransportHub_GID-24490 ;
+    skos:exactMatch schema:BusStation,
+        <https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dbus_station>,
+        <https://www.geonames.org/ontology#S.BUSTN> .
+
+etg:CapitalCity_GID-45942 a owl:Class ;
+    rdfs:label "capital"@en,
+        "нийслэл"@mn ;
+    etg:conceptId "UKC-45123" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "45942"^^xsd:int ;
+    rdfs:comment "a seat of government"@en,
+        "засгийн газрын суудалтай хот (Улаанбаатар)"@mn ;
+    rdfs:subClassOf etg:AdministrativeUnit_GID-45808 ;
+    skos:broadMatch schema:City ;
+    skos:exactMatch <https://www.geonames.org/ontology#P.PPLC> .
+
+etg:Cave_GID-49272 a owl:Class ;
+    rdfs:label "cave"@en,
+        "агуй"@mn ;
+    etg:conceptId "UKC-45984" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "49272"^^xsd:int ;
+    rdfs:comment "a geological formation consisting of an underground enclosure with access from the surface of the ground or from the sea"@en,
+        "газрын гадаргуугаас орох боломжтой газар доорх хөндий"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:broadMatch schema:Landform ;
+    skos:closeMatch <https://wiki.openstreetmap.org/wiki/Tag:natural%3Dcave_entrance> ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q35509> .
+
+etg:Desert_GID-45875 a owl:Class ;
+    rdfs:label "desert"@en,
+        "цөл"@mn ;
+    etg:conceptId "UKC-45062" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "45875"^^xsd:int ;
+    rdfs:comment "arid land with little or no vegetation"@en,
+        "ургамал бага буюу огт ургадаггүй хуурай газар"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:broadMatch schema:Landform ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q8514>,
+        <https://www.geonames.org/ontology#T.DSRT> .
+
+etg:District_GID-46045 a owl:Class ;
+    rdfs:label "district"@en,
+        "дүүрэг"@mn ;
+    etg:conceptId "UKC-45222" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "46045"^^xsd:int ;
+    rdfs:comment "a region marked off for administrative or other purposes"@en,
+        "нийслэлийн засаг захиргааны нэгж"@mn ;
+    rdfs:subClassOf etg:AdministrativeUnit_GID-45808 ;
+    skos:closeMatch <https://www.geonames.org/ontology#A.ADM2> .
+
+etg:FuelStation_GID-18641 a owl:Class ;
+    rdfs:label "filling station"@en,
+        "шатахуун түгээх станц"@mn ;
+    etg:conceptId "UKC-18277" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    etg:ukcGID "18641"^^xsd:int ;
+    rdfs:comment "a service station that sells gasoline"@en,
+        "бензин, шатахуун худалддаг үйлчилгээний станц"@mn ;
+    rdfs:subClassOf etg:ServicePoint_KGE25-4-0001 ;
+    skos:exactMatch schema:GasStation,
+        <https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfuel> .
+
+etg:Glacier_GID-49535 a owl:Class ;
+    rdfs:label "glacier"@en,
+        "мөсөн гол"@mn ;
+    etg:conceptId "UKC-46144" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "49535"^^xsd:int ;
+    rdfs:comment "a slowly moving mass of ice"@en,
+        "удаан хөдөлдөг мөсний их бөөгнөрөл"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:broadMatch schema:Landform ;
+    skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:natural%3Dglacier>,
+        <https://www.geonames.org/ontology#H.GLCR> .
+
+etg:Guesthouse_OSM-tourism-guest_house a owl:Class ;
+    rdfs:label "guest house"@en,
+        "зочны байр"@mn ;
+    etg:conceptId "https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house" ;
+    etg:definitionOption "2 – OSM Map Features" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    rdfs:comment "a small, usually family-run house offering inexpensive rooms to travellers"@en,
+        "гэр бүлийн эзэмшлийн, цөөн өрөөтэй хямд байрлах газар"@mn ;
+    rdfs:subClassOf etg:Accommodation_GID-14254 ;
+    skos:broadMatch schema:LodgingBusiness ;
+    skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house> .
+
+etg:HistoricSite_GID-46291 a owl:Class ;
+    rdfs:label "historic site"@en,
+        "түүх соёлын дурсгалт газар"@mn ;
+    etg:conceptId "UKC-45446" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "46291"^^xsd:int ;
+    rdfs:comment "an important site that is marked and preserved as public property"@en,
+        "тэмдэглэгдэж нийтийн өмч болгон хамгаалагдсан чухал дурсгалт газар"@mn ;
+    rdfs:subClassOf etg:TouristAttraction_OSM-tourism-attraction ;
+    skos:closeMatch schema:LandmarksOrHistoricalBuildings,
+        <https://wiki.openstreetmap.org/wiki/Key:historic> ;
+    skos:exactMatch <https://www.geonames.org/ontology#S.HSTS> .
+
+etg:Homestay_KGE25-4-0004 a owl:Class ;
+    rdfs:label "homestay"@en,
+        "айлын буудал"@mn ;
+    etg:conceptId "KGE25-4-0004" ;
+    etg:definitionOption "3 – new concept (project range)" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    rdfs:comment "accommodation in which a traveller stays in the home of a local (often herder) family"@en,
+        "малчин, нутгийн айлд айлын гишүүдтэй хамт байрлах аялагчийн байр"@mn ;
+    rdfs:subClassOf etg:Accommodation_GID-14254 ;
+    skos:broadMatch schema:LodgingBusiness .
+
+etg:Hostel_GID-19350 a owl:Class ;
+    rdfs:label "hostel"@en,
+        "хостел"@mn ;
+    etg:conceptId "UKC-18974" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "19350"^^xsd:int ;
+    rdfs:comment "inexpensive supervised lodging (especially for youths on bicycling trips)"@en,
+        "залуу аялагчдад зориулсан хямд, хяналттай байр"@mn ;
+    rdfs:subClassOf etg:Accommodation_GID-14254 ;
+    skos:exactMatch schema:Hostel,
+        <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dhostel> .
+
+etg:Hotel_GID-19355 a owl:Class ;
+    rdfs:label "hotel"@en,
+        "зочид буудал"@mn ;
+    etg:conceptId "UKC-18979" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "19355"^^xsd:int ;
+    rdfs:comment "a building where travelers can pay for lodging and meals and other services"@en,
+        "аялагчид төлбөртэй хонож, хооллож, бусад үйлчилгээ авдаг барилга"@mn ;
+    rdfs:subClassOf etg:Accommodation_GID-14254 ;
+    skos:exactMatch schema:Hotel,
+        <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dhotel> .
+
+etg:Lake_GID-49734 a owl:Class ;
+    rdfs:label "lake"@en,
+        "нуур"@mn ;
+    etg:conceptId "UKC-46230" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "49734"^^xsd:int ;
+    rdfs:comment "a body of (usually fresh) water surrounded by land"@en,
+        "хуурай газраар хүрээлэгдсэн (ихэвчлэн цэнгэг) усан сан"@mn ;
+    rdfs:subClassOf etg:BodyOfWater_GID-49198 ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q23397>,
+        schema:LakeBodyOfWater,
+        <https://www.geonames.org/ontology#H.LK> .
+
+etg:Lodge_GID-20193 a owl:Class ;
+    rdfs:label "lodge"@en,
+        "лодж"@mn ;
+    etg:conceptId "UKC-19803" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "20193"^^xsd:int ;
+    rdfs:comment "a small (rustic) house used as a temporary shelter"@en,
+        "түр хоргодох жижиг, энгийн байшин"@mn ;
+    rdfs:subClassOf etg:Accommodation_GID-14254 ;
+    skos:broadMatch schema:LodgingBusiness ;
+    skos:closeMatch <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dchalet> .
+
+etg:MedicalPoint_GID-20518 a owl:Class ;
+    rdfs:label "health facility"@en,
+        "эмнэлэг"@mn ;
+    etg:conceptId "UKC-20121" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    etg:ukcGID "20518"^^xsd:int ;
+    rdfs:comment "building where medicine is practiced"@en,
+        "эмнэлгийн тусламж үйлчилгээ үзүүлдэг газар"@mn ;
+    rdfs:subClassOf etg:ServicePoint_KGE25-4-0001 ;
+    skos:closeMatch schema:MedicalClinic,
+        <https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dclinic> .
+
+etg:MountainPass_GID-50034 a owl:Class ;
+    rdfs:label "mountain pass"@en,
+        "даваа"@mn ;
+    etg:conceptId "UKC-46373" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "50034"^^xsd:int ;
+    rdfs:comment "the location in a range of mountains of a geological formation that is lower than the surrounding peaks"@en,
+        "уулсын дундах, орчны оргилуудаас нам дор, дамжин гарах газар"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:broadMatch schema:Landform ;
+    skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:mountain_pass%3Dyes>,
+        <https://www.geonames.org/ontology#T.PASS> .
+
+etg:MountainRange_GID-50124 a owl:Class ;
+    rdfs:label "mountain range"@en,
+        "уул нуруу"@mn ;
+    etg:conceptId "UKC-46423" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "50124"^^xsd:int ;
+    rdfs:comment "a series of hills or mountains"@en,
+        "цуварсан уул толгодын хэлхээ"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:closeMatch schema:Mountain ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q46831>,
+        <https://www.geonames.org/ontology#T.MTS> .
+
+etg:Plateau_GID-50371 a owl:Class ;
+    rdfs:label "plateau"@en,
+        "тэгш өндөрлөг"@mn ;
+    etg:conceptId "UKC-46572" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "50371"^^xsd:int ;
+    rdfs:comment "a relatively flat highland"@en,
+        "харьцангуй тэгш гадаргатай өндөр газар"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:broadMatch schema:Landform ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q75520>,
+        <https://www.geonames.org/ontology#T.PLAT> .
+
+etg:ProtectedArea_OSM-boundary-protected_area a owl:Class ;
+    rdfs:label "protected area"@en,
+        "тусгай хамгаалалттай газар"@mn ;
+    etg:conceptId "https://wiki.openstreetmap.org/wiki/Tag:boundary%3Dprotected_area" ;
+    etg:definitionOption "2 – OSM Map Features" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    rdfs:comment "an area of land legally protected because of its natural or cultural value"@en,
+        "байгаль, соёлын үнэт зүйлсийг хамгаалах зорилгоор хууль ёсоор хамгаалалтад авсан газар нутаг"@mn ;
+    rdfs:subClassOf etg:TouristAttraction_OSM-tourism-attraction ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q473972>,
+        <https://wiki.openstreetmap.org/wiki/Tag:boundary%3Dprotected_area> .
+
+etg:ReligiousSite_GID-21767 a owl:Class ;
+    rdfs:label "place of worship"@en,
+        "шашны газар"@mn ;
+    etg:conceptId "UKC-21349" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "21767"^^xsd:int ;
+    rdfs:comment "any building where congregations gather for prayer"@en,
+        "хүмүүс мөргөл үйлддэг барилга, газар"@mn ;
+    rdfs:subClassOf etg:TouristAttraction_OSM-tourism-attraction ;
+    skos:closeMatch schema:PlaceOfWorship,
+        <https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dplace_of_worship> .
+
+etg:Resort_GID-46480 a owl:Class ;
+    rdfs:label "resort hotel"@en,
+        "амралтын газар"@mn ;
+    etg:conceptId "UKC-45585" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "46480"^^xsd:int ;
+    rdfs:comment "a hotel located in a resort area"@en,
+        "амралтын бүсэд байрлах зочид буудал"@mn ;
+    rdfs:subClassOf etg:Accommodation_GID-14254 ;
+    skos:exactMatch schema:Resort,
+        <https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dresort> .
+
+etg:Restaurant_GID-22500 a owl:Class ;
+    rdfs:label "restaurant"@en,
+        "ресторан"@mn ;
+    etg:conceptId "UKC-22077" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    etg:ukcGID "22500"^^xsd:int ;
+    rdfs:comment "a building where people go to eat"@en,
+        "хүмүүс хооллохоор очдог барилга"@mn ;
+    rdfs:subClassOf etg:ServicePoint_KGE25-4-0001 ;
+    skos:exactMatch schema:Restaurant,
+        <https://wiki.openstreetmap.org/wiki/Tag:amenity%3Drestaurant> .
+
+etg:River_GID-50163 a owl:Class ;
+    rdfs:label "river"@en,
+        "гол"@mn ;
+    etg:conceptId "UKC-46449" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "50163"^^xsd:int ;
+    rdfs:comment "a large natural stream of water (larger than a creek)"@en,
+        "байгалийн томоохон урсгал ус"@mn ;
+    rdfs:subClassOf etg:BodyOfWater_GID-49198 ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q4022>,
+        schema:RiverBodyOfWater,
+        <https://www.geonames.org/ontology#H.STM> .
+
+etg:SandDunes_GID-49441 a owl:Class ;
+    rdfs:label "sand dune"@en,
+        "элсэн манхан"@mn ;
+    etg:conceptId "UKC-46086" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "49441"^^xsd:int ;
+    rdfs:comment "a ridge of sand created by the wind; found in deserts or near lakes and oceans"@en,
+        "салхинд хуримтлагдсан элсэн дов"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:broadMatch schema:Landform ;
+    skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:natural%3Ddune>,
+        <https://www.geonames.org/ontology#T.DUNE> .
+
+etg:Shop_GID-23209 a owl:Class ;
+    rdfs:label "shop"@en,
+        "дэлгүүр"@mn ;
+    etg:conceptId "UKC-22782" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    etg:ukcGID "23209"^^xsd:int ;
+    rdfs:comment "a mercantile establishment for the retail sale of goods or services"@en,
+        "бараа, үйлчилгээг жижиглэнгээр худалддаг газар"@mn ;
+    rdfs:subClassOf etg:ServicePoint_KGE25-4-0001 ;
+    skos:closeMatch schema:Store,
+        <https://wiki.openstreetmap.org/wiki/Key:shop> .
+
+etg:Soum_KGE25-4-0003 a owl:Class ;
+    rdfs:label "soum"@en,
+        "сум"@mn ;
+    etg:conceptId "KGE25-4-0003" ;
+    etg:definitionOption "3 – new concept (project range)" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    rdfs:comment "an administrative unit of the second level in Mongolia; a subdivision of an aimag"@en,
+        "аймгийн засаг захиргааны хоёрдугаар шатны нэгж"@mn ;
+    rdfs:subClassOf etg:AdministrativeUnit_GID-45808 ;
+    skos:closeMatch <https://www.geonames.org/ontology#A.ADM2> .
+
+etg:TouristCamp_GID-15862 a owl:Class ;
+    rdfs:label "tourist camp"@en,
+        "жуулчны бааз"@mn ;
+    etg:conceptId "UKC-15520" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "15862"^^xsd:int ;
+    rdfs:comment "temporary lodgings in the country for travelers or vacationers"@en,
+        "хөдөө нутагт аялагч, амрагчдад зориулсан түр байрлах газар (ихэвчлэн гэрт)"@mn ;
+    rdfs:subClassOf etg:Accommodation_GID-14254 ;
+    skos:closeMatch schema:Campground,
+        <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dcamp_site> .
+
+etg:Waterfall_GID-50495 a owl:Class ;
+    rdfs:label "waterfall"@en,
+        "хүрхрээ"@mn ;
+    etg:conceptId "UKC-46641" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "50495"^^xsd:int ;
+    rdfs:comment "a steep descent of the water of a river"@en,
+        "голын ус эгц унаж буй хэсэг"@mn ;
+    rdfs:subClassOf etg:BodyOfWater_GID-49198 ;
+    skos:exactMatch schema:Waterfall,
+        <https://wiki.openstreetmap.org/wiki/Tag:waterway%3Dwaterfall>,
+        <https://www.geonames.org/ontology#H.FLLS> .
+
+etg:Wetland_GID-50509 a owl:Class ;
+    rdfs:label "wetland"@en,
+        "намгархаг газар"@mn ;
+    etg:conceptId "UKC-46653" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "50509"^^xsd:int ;
+    rdfs:comment "a low area where the land is saturated with water"@en,
+        "газар нь усаар ханасан нам дор газар"@mn ;
+    rdfs:subClassOf etg:BodyOfWater_GID-49198 ;
+    skos:broadMatch schema:BodyOfWater ;
+    skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:natural%3Dwetland>,
+        <https://www.geonames.org/ontology#H.WTLD> .
+
+etg:has_consistsOf_GID-113329 a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "consists of"@en,
+        "-аас бүрдэнэ"@mn ;
+    etg:conceptId "UKC-105578" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "113329"^^xsd:int ;
+    rdfs:comment "be composed of"@en,
+        "бүрэлдэхүүн хэсгүүдээс тогтох"@mn ;
+    rdfs:domain etg:TourRoute_GID-32138 ;
+    rdfs:range etg:RouteStop_GID-5446 ;
+    skos:closeMatch schema:itinerary .
+
+etg:has_identifier_GID-39085 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "identifier"@en,
+        "танигч"@mn ;
+    etg:conceptId "UKC-38423" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "39085"^^xsd:int ;
+    rdfs:comment "a symbol that establishes the identity of the one bearing it"@en,
+        "эзэмшигчийнхээ хувийн байдлыг тогтоох тэмдэг"@mn ;
+    rdfs:domain etg:Entity_GID_1 ;
+    rdfs:range xsd:string ;
+    skos:closeMatch dcterms:identifier,
+        schema:identifier .
+
+etg:has_isLocatedIn_GID-113597 a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is located in"@en,
+        "-д байрлана"@mn ;
+    etg:conceptId "UKC-105846" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "113597"^^xsd:int ;
+    rdfs:comment "be located or situated somewhere; occupy a certain position"@en,
+        "тодорхой газарт оршино; тодорхой байрлал эзэлнэ"@mn ;
+    rdfs:domain etg:Location_GID-132 ;
+    rdfs:range etg:AdministrativeUnit_GID-45808 ;
+    skos:closeMatch schema:containedInPlace .
+
+etg:has_isOfferedAs_GID-111716 a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is offered as"@en,
+        "-аар санал болгогдоно"@mn ;
+    etg:conceptId "UKC-103965" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "111716"^^xsd:int ;
+    rdfs:comment "make available or accessible, provide or furnish"@en,
+        "хүртээмжтэй болгох, бэлэн болгож өгөх"@mn ;
+    rdfs:domain etg:Activity_GID-2094 ;
+    rdfs:range etg:ActivityOffer_KGE25-4-0002 .
+
+etg:has_isStopOf_GID-113329 a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is stop of"@en,
+        "-ын зогсоол болно"@mn ;
+    etg:conceptId "UKC-105578" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "113329"^^xsd:int ;
+    rdfs:comment "be composed of"@en,
+        "бүрэлдэхүүн хэсгүүдээс тогтох"@mn ;
+    rdfs:domain etg:RouteStop_GID-5446 ;
+    rdfs:range etg:TourRoute_GID-32138 ;
+    owl:inverseOf etg:has_consistsOf_GID-113329 .
+
+etg:has_ofActivity_GID-111716 a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "of activity"@en,
+        "үйл ажиллагаа нь"@mn ;
+    etg:conceptId "UKC-103965" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "111716"^^xsd:int ;
+    rdfs:comment "make available or accessible, provide or furnish"@en,
+        "хүртээмжтэй болгох, бэлэн болгож өгөх"@mn ;
+    rdfs:domain etg:ActivityOffer_KGE25-4-0002 ;
+    rdfs:range etg:Activity_GID-2094 ;
+    owl:inverseOf etg:has_isOfferedAs_GID-111716 ;
+    skos:closeMatch schema:itemOffered .
+
+etg:has_offeredBy_GID-111872 a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "offered by"@en,
+        "-аас санал болгосон"@mn ;
+    etg:conceptId "UKC-104121" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "111872"^^xsd:int ;
+    rdfs:comment "provide or furnish with"@en,
+        "ямар нэг зүйлээр хангах, нийлүүлэх"@mn ;
+    rdfs:domain etg:ActivityOffer_KGE25-4-0002 ;
+    rdfs:range etg:Accommodation_GID-14254 ;
+    owl:inverseOf etg:has_provides_GID-111872 ;
+    skos:exactMatch schema:offeredBy .
+
+etg:has_provides_GID-111872 a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "provides"@en,
+        "санал болгоно"@mn ;
+    etg:conceptId "UKC-104121" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "111872"^^xsd:int ;
+    rdfs:comment "provide or furnish with"@en,
+        "ямар нэг зүйлээр хангах, нийлүүлэх"@mn ;
+    rdfs:domain etg:Accommodation_GID-14254 ;
+    rdfs:range etg:ActivityOffer_KGE25-4-0002 ;
+    skos:exactMatch schema:makesOffer .
+
+etg:has_season_GID-81164 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "season"@en,
+        "улирал"@mn ;
+    etg:conceptId "UKC-73428" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "81164"^^xsd:int ;
+    rdfs:comment "one of the natural periods into which the year is divided by the equinoxes and solstices or atmospheric conditions"@en,
+        "жилийг цаг уурын байдлаар хуваасан байгалийн үе"@mn ;
+    rdfs:domain etg:ActivityOffer_KGE25-4-0002 ;
+    rdfs:range xsd:string .
+
+etg:has_stopOrder_GID-45645 a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "stop order"@en,
+        "дараалал"@mn ;
+    etg:conceptId "UKC-44849" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "45645"^^xsd:int ;
+    rdfs:comment "serial arrangement in which things follow in logical order or a recurrent pattern"@en,
+        "зүйлс логик дарааллаар дагалдсан цуваа зохион байгуулалт"@mn ;
+    rdfs:domain etg:RouteStop_GID-5446 ;
+    rdfs:range xsd:int ;
+    skos:exactMatch schema:position .
+
+etg:has_visits_GID-109455 a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "visits"@en,
+        "очно"@mn ;
+    etg:conceptId "UKC-101704" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "109455"^^xsd:int ;
+    rdfs:comment "go to certain places as for sightseeing"@en,
+        "үзэж сонирхох зорилгоор тодорхой газруудад очих"@mn ;
+    rdfs:domain etg:RouteStop_GID-5446 ;
+    rdfs:range etg:TouristAttraction_OSM-tourism-attraction ;
+    skos:closeMatch schema:item .
+
+etg:Event_GID-138 a owl:Class ;
+    rdfs:label "event"@en,
+        "үйл явдал"@mn ;
+    etg:conceptId "UKC-56" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "138"^^xsd:int ;
+    rdfs:comment "something that happens at a given place and time"@en,
+        "тодорхой газар, цаг хугацаанд болж буй зүйл"@mn ;
+    rdfs:subClassOf etg:Entity_GID_1 ;
+    skos:closeMatch schema:Event .
+
+etg:Mountain_GID-49901 a owl:Class ;
+    rdfs:label "mountain"@en,
+        "уул"@mn ;
+    etg:conceptId "UKC-46306" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "49901"^^xsd:int ;
+    rdfs:comment "a land mass that projects well above its surroundings; higher than a hill"@en,
+        "орчноосоо илт өндөр сүндэрлэсэн, толгодоос өндөр газрын хэсэг"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q8502>,
+        schema:Mountain,
+        <https://www.geonames.org/ontology#T.MT> .
+
+etg:Spring_GID-50318 a owl:Class ;
+    rdfs:label "spring"@en,
+        "булаг"@mn ;
+    etg:conceptId "UKC-46531" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "50318"^^xsd:int ;
+    rdfs:comment "a natural flow of ground water"@en,
+        "газрын доорх усны байгалийн гарц"@mn ;
+    rdfs:subClassOf etg:BodyOfWater_GID-49198 ;
+    skos:broadMatch schema:BodyOfWater ;
+    skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:natural%3Dspring>,
+        <https://www.geonames.org/ontology#H.SPNG> .
+
+etg:Valley_GID-50461 a owl:Class ;
+    rdfs:label "valley"@en,
+        "хөндий"@mn ;
+    etg:conceptId "UKC-46620" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "50461"^^xsd:int ;
+    rdfs:comment "a long depression in the surface of the land that usually contains a river"@en,
+        "ихэвчлэн голтой, газрын гадаргын уртавтар хотгор"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:broadMatch schema:Landform ;
+    skos:exactMatch <https://wiki.openstreetmap.org/wiki/Tag:natural%3Dvalley>,
+        <https://www.geonames.org/ontology#T.VAL> .
+
+etg:TransportHub_GID-24490 a owl:Class ;
+    rdfs:label "terminal"@en,
+        "тээврийн зангилаа"@mn ;
+    etg:conceptId "UKC-24049" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    etg:ukcGID "24490"^^xsd:int ;
+    rdfs:comment "station where transport vehicles load or unload passengers or goods"@en,
+        "тээврийн хэрэгсэл зорчигч, ачаа ачиж буулгадаг буудал"@mn ;
+    rdfs:subClassOf etg:ServicePoint_KGE25-4-0001 ;
+    skos:broadMatch schema:CivicStructure .
+
+etg:has_name_GID-2 a owl:DatatypeProperty ;
+    rdfs:label "name"@en,
+        "нэр"@mn ;
+    etg:conceptId "UKC-2" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:ukcGID "2"^^xsd:int ;
+    rdfs:comment "a language unit by which a person or thing is known"@en,
+        "хүн, юмыг нэрлэх хэлний нэгж"@mn ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( etg:Location_GID-132 etg:Activity_GID-2094 etg:TourRoute_GID-32138 ) ] ;
+    rdfs:range xsd:string ;
+    skos:exactMatch schema:name .
+
+etg:AbstractEntity_GID-102 a owl:Class ;
+    rdfs:label "abstract entity"@en,
+        "хийсвэр биет"@mn ;
+    etg:conceptId "UKC-20" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "102"^^xsd:int ;
+    rdfs:comment "an entity that exists only abstractly"@en,
+        "зөвхөн хийсвэр байдлаар оршдог зүйл"@mn ;
+    rdfs:subClassOf etg:Entity_GID_1 ;
+    skos:closeMatch schema:Intangible .
+
+etg:Facility_GID-17982 a owl:Class ;
+    rdfs:label "facility"@en,
+        "байгууламж"@mn ;
+    etg:conceptId "UKC-17619" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "17982"^^xsd:int ;
+    rdfs:comment "a building or place that provides a particular service or is used for a particular industry"@en,
+        "тодорхой үйлчилгээ үзүүлдэг эсвэл тодорхой үйл ажиллагаанд ашиглагддаг барилга, газар"@mn ;
+    rdfs:subClassOf etg:Location_GID-132 ;
+    skos:closeMatch schema:LocalBusiness .
+
+etg:Entity_GID_1 a owl:Class ;
+    rdfs:label "entity"@en,
+        "биет"@mn ;
+    etg:conceptId "UKC-1" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:isEtype true ;
+    etg:ukcGID "1"^^xsd:int ;
+    rdfs:comment "that which is perceived or known or inferred to have its own distinct existence (living or nonliving)"@en,
+        "өөрийн гэсэн тодорхой оршихуйтай гэж мэдэгдэх, хүлээн авагдах эсвэл дүгнэгдэх зүйл (амьд ба амьгүй)"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty etg:has_identifier_GID-39085 ;
+            owl:someValuesFrom xsd:string ] .
+
+etg:Activity_GID-2094 a owl:Class ;
+    rdfs:label "activity"@en,
+        "үйл ажиллагаа"@mn ;
+    etg:conceptId "UKC-2006" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "2094"^^xsd:int ;
+    rdfs:comment "any specific behavior"@en,
+        "аялагчийн хийж болох тодорхой үйл ажиллагаа"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty etg:has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        etg:Act_GID-140 ;
+    skos:broadMatch schema:Action .
+
+etg:BodyOfWater_GID-49198 a owl:Class ;
+    rdfs:label "body of water"@en,
+        "усан сан"@mn ;
+    etg:conceptId "UKC-45954" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "49198"^^xsd:int ;
+    rdfs:comment "the part of the earth's surface covered with water (such as a river or lake or ocean)"@en,
+        "дэлхийн гадаргын усаар хучигдсан хэсэг (гол, нуур, далай гэх мэт)"@mn ;
+    rdfs:subClassOf etg:GeographicFeature_GID-49530 ;
+    skos:exactMatch schema:BodyOfWater .
+
+etg:RouteStop_GID-5446 a owl:Class ;
+    rdfs:label "route stop"@en,
+        "маршрутын зогсоол"@mn ;
+    etg:conceptId "UKC-5348" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    etg:ukcGID "5446"^^xsd:int ;
+    rdfs:comment "a brief stay in the course of a journey"@en,
+        "аяллын явцад түр саатаж үзэх газар"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty etg:has_isStopOf_GID-113329 ;
+            owl:someValuesFrom etg:TourRoute_GID-32138 ],
+        [ a owl:Restriction ;
+            owl:onProperty etg:has_stopOrder_GID-45645 ;
+            owl:someValuesFrom xsd:int ],
+        [ a owl:Restriction ;
+            owl:onProperty etg:has_visits_GID-109455 ;
+            owl:someValuesFrom etg:TouristAttraction_OSM-tourism-attraction ],
+        etg:AbstractEntity_GID-102 ;
+    skos:broadMatch schema:ListItem .
+
+etg:ServicePoint_KGE25-4-0001 a owl:Class ;
+    rdfs:label "service point"@en,
+        "үйлчилгээний цэг"@mn ;
+    etg:conceptId "KGE25-4-0001" ;
+    etg:definitionOption "3 – new concept (project range)" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    rdfs:comment "a point where travellers can obtain a service such as food, fuel, medical care, goods or transport"@en,
+        "аялагчдад хоол, шатахуун, эмнэлэг, худалдаа, тээврийн үйлчилгээ үзүүлдэг цэг"@mn ;
+    rdfs:subClassOf etg:Facility_GID-17982 ;
+    skos:closeMatch schema:LocalBusiness .
+
+etg:TourRoute_GID-32138 a owl:Class ;
+    rdfs:label "tour route"@en,
+        "аяллын маршрут"@mn ;
+    etg:conceptId "UKC-31663" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    etg:ukcGID "32138"^^xsd:int ;
+    rdfs:comment "a proposed route of travel"@en,
+        "аялагчдад санал болгож буй аяллын төлөвлөсөн зам"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty etg:has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        etg:AbstractEntity_GID-102 ;
+    skos:exactMatch schema:TouristTrip .
+
+etg:ActivityOffer_KGE25-4-0002 a owl:Class ;
+    rdfs:label "activity offer"@en,
+        "үйл ажиллагааны санал"@mn ;
+    etg:conceptId "KGE25-4-0002" ;
+    etg:definitionOption "3 – new concept (project range)" ;
+    etg:focus "Contextual" ;
+    etg:isEtype true ;
+    rdfs:comment "an activity offered by an accommodation in a given season, possibly with a price and a duration"@en,
+        "байрлах газраас тодорхой улиралд, үнэ болон хугацаатайгаар санал болгож буй үйл ажиллагаа"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty etg:has_offeredBy_GID-111872 ;
+            owl:someValuesFrom etg:Accommodation_GID-14254 ],
+        [ a owl:Restriction ;
+            owl:onProperty etg:has_ofActivity_GID-111716 ;
+            owl:someValuesFrom etg:Activity_GID-2094 ],
+        [ a owl:Restriction ;
+            owl:onProperty etg:has_season_GID-81164 ;
+            owl:someValuesFrom xsd:string ],
+        etg:AbstractEntity_GID-102 ;
+    skos:broadMatch schema:Offer .
+
+etg:AdministrativeUnit_GID-45808 a owl:Class ;
+    rdfs:label "administrative unit"@en,
+        "засаг захиргааны нэгж"@mn ;
+    etg:conceptId "UKC-45009" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "45808"^^xsd:int ;
+    rdfs:comment "a district defined for administrative purposes"@en,
+        "захиргааны зорилгоор тогтоосон нутаг дэвсгэрийн нэгж (аймаг, нийслэл, сум, дүүрэг)"@mn ;
+    rdfs:subClassOf etg:Location_GID-132 ;
+    skos:exactMatch schema:AdministrativeArea .
+
+etg:GeographicFeature_GID-49530 a owl:Class ;
+    rdfs:label "geographic feature"@en,
+        "газарзүйн объект"@mn ;
+    etg:conceptId "UKC-46140" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "49530"^^xsd:int ;
+    rdfs:comment "(geology) the geological features of the earth"@en,
+        "дэлхийн гадаргын байгалийн тогтоц (нуур, гол, уул, цөл гэх мэт)"@mn ;
+    rdfs:subClassOf etg:Location_GID-132 ;
+    skos:closeMatch <https://www.geonames.org/ontology#Feature> ;
+    skos:exactMatch schema:Landform .
+
+etg:Location_GID-132 a owl:Class ;
+    rdfs:label "location"@en,
+        "байршил"@mn ;
+    etg:conceptId "UKC-50" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Common" ;
+    etg:isEtype true ;
+    etg:ukcGID "132"^^xsd:int ;
+    rdfs:comment "a point or extent in space"@en,
+        "орон зай дахь цэг буюу хэсэг"@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty etg:has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        etg:Entity_GID_1 ;
+    skos:closeMatch schema:Place .
+
+etg:TouristAttraction_OSM-tourism-attraction a owl:Class ;
+    rdfs:label "tourist attraction"@en,
+        "аялал жуулчлалын үзвэр газар"@mn ;
+    etg:conceptId "https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dattraction" ;
+    etg:definitionOption "2 – OSM Map Features" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    rdfs:comment "a place that tourists visit because of its natural, cultural or historical interest"@en,
+        "жуулчид сонирхож очдог байгалийн, түүх соёлын болон бусад үзвэр газар"@mn ;
+    rdfs:subClassOf etg:Location_GID-132 ;
+    skos:exactMatch schema:TouristAttraction,
+        <https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dattraction> .
+
+etg:Accommodation_GID-14254 a owl:Class ;
+    rdfs:label "accommodation"@en,
+        "байрлах газар"@mn ;
+    etg:conceptId "UKC-13946" ;
+    etg:definitionOption "1 – UKC concept" ;
+    etg:focus "Core" ;
+    etg:isEtype true ;
+    etg:ukcGID "14254"^^xsd:int ;
+    rdfs:comment "living quarters provided for public convenience"@en,
+        "аялагчдад түр хугацаагаар хонох байр олгодог газар"@mn ;
+    rdfs:subClassOf etg:Facility_GID-17982 ;
+    skos:exactMatch schema:LodgingBusiness .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:TouristCamp_GID-15862 etg:Resort_GID-46480 etg:Lodge_GID-20193 etg:Homestay_KGE25-4-0004 etg:Hotel_GID-19355 etg:Guesthouse_OSM-tourism-guest_house etg:Hostel_GID-19350 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:BodyOfWater_GID-49198 etg:MountainRange_GID-50124 etg:Mountain_GID-49901 etg:MountainPass_GID-50034 etg:Cave_GID-49272 etg:Glacier_GID-49535 etg:SandDunes_GID-49441 etg:Valley_GID-50461 etg:Desert_GID-45875 etg:Plateau_GID-50371 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:Restaurant_GID-22500 etg:FuelStation_GID-18641 etg:MedicalPoint_GID-20518 etg:Shop_GID-23209 etg:TransportHub_GID-24490 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:Lake_GID-49734 etg:River_GID-50163 etg:Spring_GID-50318 etg:Waterfall_GID-50495 etg:Wetland_GID-50509 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:Aimag_GID-46567 etg:CapitalCity_GID-45942 etg:Soum_KGE25-4-0003 etg:District_GID-46045 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:Airport_GID-14365 etg:BusStation_GID-15745 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:AdministrativeUnit_GID-45808 etg:GeographicFeature_GID-49530 etg:Facility_GID-17982 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:ActivityOffer_KGE25-4-0002 etg:TourRoute_GID-32138 etg:RouteStop_GID-5446 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:Accommodation_GID-14254 etg:ServicePoint_KGE25-4-0001 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( etg:Location_GID-132 etg:AbstractEntity_GID-102 etg:Event_GID-138 ) .
+

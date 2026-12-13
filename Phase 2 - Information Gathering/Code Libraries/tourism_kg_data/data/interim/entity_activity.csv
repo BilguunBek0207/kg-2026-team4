@@ -1,0 +1,162 @@
+entity_id,activity_id,basis
+DST-TKHUVSGULLA,ACT-04,rule: Lake
+DST-TKHUVSGULLA,ACT-05,rule: Lake
+DST-TKHUVSGULLA,ACT-06,rule: Lake
+DST-TKHUVSGULLA,ACT-10,rule: Lake
+DST-TKHUVSGULLA,ACT-15,rule: Lake
+DST-TKHUVSGULLA,ACT-16,rule: Lake
+DST-TTERELJVALL,ACT-09,rule: National Park
+DST-TTERELJVALL,ACT-01,rule: National Park
+DST-TTERELJVALL,ACT-16,rule: National Park
+DST-TTERELJVALL,ACT-02,rule: National Park
+DST-TKHONGORYNE,ACT-03,rule: Sand Dune
+DST-TKHONGORYNE,ACT-12,rule: Sand Dune
+DST-TKHONGORYNE,ACT-15,rule: Sand Dune
+DST-TKHONGORYNE,ACT-16,rule: Sand Dune
+DST-TONGIMONAST,ACT-13,rule: Monastery
+DST-TONGIMONAST,ACT-15,rule: Monastery
+DST-TORKHONVALL,ACT-01,rule: Waterfall
+DST-TORKHONVALL,ACT-15,rule: Waterfall
+DST-TTSENKHERHO,ACT-11,rule: Hot Spring
+DST-TKHORGOTERK,ACT-09,rule: National Park
+DST-TKHORGOTERK,ACT-01,rule: National Park
+DST-TKHORGOTERK,ACT-16,rule: National Park
+DST-TKHORGOTERK,ACT-02,rule: National Park
+DST-TALTAITAVAN,ACT-09,rule: National Park
+DST-TALTAITAVAN,ACT-01,rule: National Park
+DST-TALTAITAVAN,ACT-16,rule: National Park
+DST-TALTAITAVAN,ACT-02,rule: National Park
+DST-TBAYANZAGFL,ACT-18,rule: Archaeological Site
+DST-TBAYANZAGFL,ACT-13,rule: Archaeological Site
+DST-THUSTAIMOUN,ACT-09,rule: National Park
+DST-THUSTAIMOUN,ACT-01,rule: National Park
+DST-THUSTAIMOUN,ACT-16,rule: National Park
+DST-THUSTAIMOUN,ACT-02,rule: National Park
+DST-TTSAGAANSUV,ACT-01,rule: Natural Landmark
+DST-TTSAGAANSUV,ACT-15,rule: Natural Landmark
+DST-TYOLYNAMVUL,ACT-01,rule: Canyon
+DST-TYOLYNAMVUL,ACT-15,rule: Canyon
+DST-TAMARBAYASG,ACT-13,rule: Monastery
+DST-TAMARBAYASG,ACT-15,rule: Monastery
+DST-TURANTOGOOV,ACT-01,rule: Natural Landmark
+DST-TURANTOGOOV,ACT-15,rule: Natural Landmark
+DST-TTOVKHONMON,ACT-13,rule: Monastery
+DST-TTOVKHONMON,ACT-15,rule: Monastery
+DST-TBAGAGAZRII,ACT-01,rule: Natural Landmark
+DST-TBAGAGAZRII,ACT-15,rule: Natural Landmark
+DST-TERDENEZUUM,ACT-13,rule: Monastery
+DST-TERDENEZUUM,ACT-15,rule: Monastery
+FEA-00001,ACT-04,rule: Lake
+FEA-00001,ACT-05,rule: Lake
+FEA-00001,ACT-06,rule: Lake
+FEA-00001,ACT-10,rule: Lake
+FEA-00001,ACT-15,rule: Lake
+FEA-00001,ACT-16,rule: Lake
+FEA-00002,ACT-04,rule: Lake
+FEA-00002,ACT-05,rule: Lake
+FEA-00002,ACT-06,rule: Lake
+FEA-00002,ACT-10,rule: Lake
+FEA-00002,ACT-15,rule: Lake
+FEA-00002,ACT-16,rule: Lake
+FEA-00003,ACT-04,rule: Lake
+FEA-00003,ACT-05,rule: Lake
+FEA-00003,ACT-06,rule: Lake
+FEA-00003,ACT-10,rule: Lake
+FEA-00003,ACT-15,rule: Lake
+FEA-00003,ACT-16,rule: Lake
+FEA-00004,ACT-04,rule: Lake
+FEA-00004,ACT-05,rule: Lake
+FEA-00004,ACT-06,rule: Lake
+FEA-00004,ACT-10,rule: Lake
+FEA-00004,ACT-15,rule: Lake
+FEA-00004,ACT-16,rule: Lake
+FEA-00005,ACT-04,rule: Lake
+FEA-00005,ACT-05,rule: Lake
+FEA-00005,ACT-06,rule: Lake
+FEA-00005,ACT-10,rule: Lake
+FEA-00005,ACT-15,rule: Lake
+FEA-00005,ACT-16,rule: Lake
+FEA-00006,ACT-04,rule: Lake
+FEA-00006,ACT-05,rule: Lake
+FEA-00006,ACT-06,rule: Lake
+FEA-00006,ACT-10,rule: Lake
+FEA-00006,ACT-15,rule: Lake
+FEA-00006,ACT-16,rule: Lake
+FEA-00007,ACT-04,rule: Lake
+FEA-00007,ACT-05,rule: Lake
+FEA-00007,ACT-06,rule: Lake
+FEA-00007,ACT-10,rule: Lake
+FEA-00007,ACT-15,rule: Lake
+FEA-00007,ACT-16,rule: Lake
+FEA-00008,ACT-04,rule: Lake
+FEA-00008,ACT-05,rule: Lake
+FEA-00008,ACT-06,rule: Lake
+FEA-00008,ACT-10,rule: Lake
+FEA-00008,ACT-15,rule: Lake
+FEA-00008,ACT-16,rule: Lake
+FEA-00009,ACT-04,rule: Lake
+FEA-00009,ACT-05,rule: Lake
+FEA-00009,ACT-06,rule: Lake
+FEA-00009,ACT-10,rule: Lake
+FEA-00009,ACT-15,rule: Lake
+FEA-00009,ACT-16,rule: Lake
+FEA-00010,ACT-04,rule: Lake
+FEA-00010,ACT-05,rule: Lake
+FEA-00010,ACT-06,rule: Lake
+FEA-00010,ACT-10,rule: Lake
+FEA-00010,ACT-15,rule: Lake
+FEA-00010,ACT-16,rule: Lake
+FEA-00011,ACT-04,rule: Lake
+FEA-00011,ACT-05,rule: Lake
+FEA-00011,ACT-06,rule: Lake
+FEA-00011,ACT-10,rule: Lake
+FEA-00011,ACT-15,rule: Lake
+FEA-00011,ACT-16,rule: Lake
+FEA-00012,ACT-04,rule: Lake
+FEA-00012,ACT-05,rule: Lake
+FEA-00012,ACT-06,rule: Lake
+FEA-00012,ACT-10,rule: Lake
+FEA-00012,ACT-15,rule: Lake
+FEA-00012,ACT-16,rule: Lake
+FEA-00013,ACT-04,rule: Lake
+FEA-00013,ACT-05,rule: Lake
+FEA-00013,ACT-06,rule: Lake
+FEA-00013,ACT-10,rule: Lake
+FEA-00013,ACT-15,rule: Lake
+FEA-00013,ACT-16,rule: Lake
+FEA-00014,ACT-04,rule: River
+FEA-00014,ACT-07,rule: River
+FEA-00014,ACT-16,rule: River
+FEA-00015,ACT-04,rule: River
+FEA-00015,ACT-07,rule: River
+FEA-00015,ACT-16,rule: River
+FEA-00016,ACT-04,rule: River
+FEA-00016,ACT-07,rule: River
+FEA-00016,ACT-16,rule: River
+FEA-00017,ACT-04,rule: River
+FEA-00017,ACT-07,rule: River
+FEA-00017,ACT-16,rule: River
+FEA-00018,ACT-04,rule: River
+FEA-00018,ACT-07,rule: River
+FEA-00018,ACT-16,rule: River
+FEA-00019,ACT-04,rule: River
+FEA-00019,ACT-07,rule: River
+FEA-00019,ACT-16,rule: River
+FEA-00020,ACT-01,rule: Mountain Range
+FEA-00020,ACT-02,rule: Mountain Range
+FEA-00020,ACT-16,rule: Mountain Range
+FEA-00020,ACT-09,rule: Mountain Range
+FEA-00021,ACT-01,rule: Mountain Range
+FEA-00021,ACT-02,rule: Mountain Range
+FEA-00021,ACT-16,rule: Mountain Range
+FEA-00021,ACT-09,rule: Mountain Range
+FEA-00022,ACT-01,rule: Mountain Range
+FEA-00022,ACT-02,rule: Mountain Range
+FEA-00022,ACT-16,rule: Mountain Range
+FEA-00022,ACT-09,rule: Mountain Range
+FEA-00023,ACT-02,rule: Plateau
+FEA-00023,ACT-15,rule: Plateau
+FEA-00024,ACT-03,rule: Desert
+FEA-00024,ACT-15,rule: Desert
+FEA-00024,ACT-16,rule: Desert
+FEA-00024,ACT-18,rule: Desert

@@ -1,0 +1,249 @@
+@prefix er: <https://w3id.org/kge-mn/tourism/er#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/kge-mn/tourism/er> a owl:Ontology ;
+    rdfs:comment "Purpose ER model (IDEF1X, Figure 1) formalised in OWL; input of the schema alignment."@en .
+
+er:Accommodation.accommodation_id a owl:DatatypeProperty ;
+    rdfs:label "accommodation_id" ;
+    rdfs:domain er:Accommodation .
+
+er:Accommodation.accommodation_type a owl:DatatypeProperty ;
+    rdfs:label "accommodation_type" ;
+    rdfs:domain er:Accommodation .
+
+er:Accommodation.capacity a owl:DatatypeProperty ;
+    rdfs:label "capacity" ;
+    rdfs:domain er:Accommodation .
+
+er:Accommodation.latitude a owl:DatatypeProperty ;
+    rdfs:label "latitude" ;
+    rdfs:domain er:Accommodation .
+
+er:Accommodation.longitude a owl:DatatypeProperty ;
+    rdfs:label "longitude" ;
+    rdfs:domain er:Accommodation .
+
+er:Accommodation.name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:domain er:Accommodation .
+
+er:Accommodation.open_season a owl:DatatypeProperty ;
+    rdfs:label "open_season" ;
+    rdfs:domain er:Accommodation .
+
+er:Accommodation.phone a owl:DatatypeProperty ;
+    rdfs:label "phone" ;
+    rdfs:domain er:Accommodation .
+
+er:Activity.activity_category a owl:DatatypeProperty ;
+    rdfs:label "activity_category" ;
+    rdfs:domain er:Activity .
+
+er:Activity.activity_id a owl:DatatypeProperty ;
+    rdfs:label "activity_id" ;
+    rdfs:domain er:Activity .
+
+er:Activity.name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:domain er:Activity .
+
+er:ActivityOffer.currency a owl:DatatypeProperty ;
+    rdfs:label "currency" ;
+    rdfs:domain er:ActivityOffer .
+
+er:ActivityOffer.duration_hours a owl:DatatypeProperty ;
+    rdfs:label "duration_hours" ;
+    rdfs:domain er:ActivityOffer .
+
+er:ActivityOffer.price a owl:DatatypeProperty ;
+    rdfs:label "price" ;
+    rdfs:domain er:ActivityOffer .
+
+er:ActivityOffer.season a owl:DatatypeProperty ;
+    rdfs:label "season" ;
+    rdfs:domain er:ActivityOffer .
+
+er:AdministrativeUnit.area_km2 a owl:DatatypeProperty ;
+    rdfs:label "area_km2" ;
+    rdfs:domain er:AdministrativeUnit .
+
+er:AdministrativeUnit.code a owl:DatatypeProperty ;
+    rdfs:label "code" ;
+    rdfs:domain er:AdministrativeUnit .
+
+er:AdministrativeUnit.level a owl:DatatypeProperty ;
+    rdfs:label "level" ;
+    rdfs:domain er:AdministrativeUnit .
+
+er:AdministrativeUnit.name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:domain er:AdministrativeUnit .
+
+er:AdministrativeUnit.unit_id a owl:DatatypeProperty ;
+    rdfs:label "unit_id" ;
+    rdfs:domain er:AdministrativeUnit .
+
+er:GeographicFeature.elevation_m a owl:DatatypeProperty ;
+    rdfs:label "elevation_m" ;
+    rdfs:domain er:GeographicFeature .
+
+er:GeographicFeature.feature_id a owl:DatatypeProperty ;
+    rdfs:label "feature_id" ;
+    rdfs:domain er:GeographicFeature .
+
+er:GeographicFeature.feature_type a owl:DatatypeProperty ;
+    rdfs:label "feature_type" ;
+    rdfs:domain er:GeographicFeature .
+
+er:GeographicFeature.latitude a owl:DatatypeProperty ;
+    rdfs:label "latitude" ;
+    rdfs:domain er:GeographicFeature .
+
+er:GeographicFeature.longitude a owl:DatatypeProperty ;
+    rdfs:label "longitude" ;
+    rdfs:domain er:GeographicFeature .
+
+er:GeographicFeature.name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:domain er:GeographicFeature .
+
+er:RouteStop.day_number a owl:DatatypeProperty ;
+    rdfs:label "day_number" ;
+    rdfs:domain er:RouteStop .
+
+er:RouteStop.stop_order a owl:DatatypeProperty ;
+    rdfs:label "stop_order" ;
+    rdfs:domain er:RouteStop .
+
+er:ServicePoint.latitude a owl:DatatypeProperty ;
+    rdfs:label "latitude" ;
+    rdfs:domain er:ServicePoint .
+
+er:ServicePoint.longitude a owl:DatatypeProperty ;
+    rdfs:label "longitude" ;
+    rdfs:domain er:ServicePoint .
+
+er:ServicePoint.name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:domain er:ServicePoint .
+
+er:ServicePoint.opening_hours a owl:DatatypeProperty ;
+    rdfs:label "opening_hours" ;
+    rdfs:domain er:ServicePoint .
+
+er:ServicePoint.phone a owl:DatatypeProperty ;
+    rdfs:label "phone" ;
+    rdfs:domain er:ServicePoint .
+
+er:ServicePoint.service_id a owl:DatatypeProperty ;
+    rdfs:label "service_id" ;
+    rdfs:domain er:ServicePoint .
+
+er:ServicePoint.service_type a owl:DatatypeProperty ;
+    rdfs:label "service_type" ;
+    rdfs:domain er:ServicePoint .
+
+er:TourRoute.duration_days a owl:DatatypeProperty ;
+    rdfs:label "duration_days" ;
+    rdfs:domain er:TourRoute .
+
+er:TourRoute.name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:domain er:TourRoute .
+
+er:TourRoute.route_id a owl:DatatypeProperty ;
+    rdfs:label "route_id" ;
+    rdfs:domain er:TourRoute .
+
+er:TouristAttraction.attraction_id a owl:DatatypeProperty ;
+    rdfs:label "attraction_id" ;
+    rdfs:domain er:TouristAttraction .
+
+er:TouristAttraction.attraction_type a owl:DatatypeProperty ;
+    rdfs:label "attraction_type" ;
+    rdfs:domain er:TouristAttraction .
+
+er:TouristAttraction.description a owl:DatatypeProperty ;
+    rdfs:label "description" ;
+    rdfs:domain er:TouristAttraction .
+
+er:TouristAttraction.entrance_fee a owl:DatatypeProperty ;
+    rdfs:label "entrance_fee" ;
+    rdfs:domain er:TouristAttraction .
+
+er:TouristAttraction.latitude a owl:DatatypeProperty ;
+    rdfs:label "latitude" ;
+    rdfs:domain er:TouristAttraction .
+
+er:TouristAttraction.longitude a owl:DatatypeProperty ;
+    rdfs:label "longitude" ;
+    rdfs:domain er:TouristAttraction .
+
+er:TouristAttraction.name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:domain er:TouristAttraction .
+
+er:consistsOf a owl:ObjectProperty ;
+    rdfs:domain er:TourRoute ;
+    rdfs:range er:RouteStop .
+
+er:isLocatedIn a owl:ObjectProperty ;
+    rdfs:range er:AdministrativeUnit .
+
+er:isOfferedAs a owl:ObjectProperty ;
+    rdfs:domain er:Activity ;
+    rdfs:range er:ActivityOffer .
+
+er:isPartOf a owl:ObjectProperty ;
+    rdfs:domain er:AdministrativeUnit ;
+    rdfs:range er:AdministrativeUnit .
+
+er:isSituatedAt a owl:ObjectProperty ;
+    rdfs:domain er:TouristAttraction ;
+    rdfs:range er:GeographicFeature .
+
+er:provides a owl:ObjectProperty ;
+    rdfs:domain er:Accommodation ;
+    rdfs:range er:ActivityOffer .
+
+er:startsAt a owl:ObjectProperty ;
+    rdfs:domain er:TourRoute ;
+    rdfs:range er:AdministrativeUnit .
+
+er:takesPlaceAt a owl:ObjectProperty ;
+    rdfs:domain er:ActivityOffer ;
+    rdfs:range er:GeographicFeature .
+
+er:visits a owl:ObjectProperty ;
+    rdfs:domain er:RouteStop ;
+    rdfs:range er:TouristAttraction .
+
+er:Activity a owl:Class ;
+    rdfs:label "activity"@en .
+
+er:RouteStop a owl:Class ;
+    rdfs:label "route stop"@en .
+
+er:TourRoute a owl:Class ;
+    rdfs:label "tour route"@en .
+
+er:ActivityOffer a owl:Class ;
+    rdfs:label "activity offer"@en .
+
+er:ServicePoint a owl:Class ;
+    rdfs:label "service point"@en .
+
+er:GeographicFeature a owl:Class ;
+    rdfs:label "geographic feature"@en .
+
+er:Accommodation a owl:Class ;
+    rdfs:label "accommodation"@en .
+
+er:AdministrativeUnit a owl:Class ;
+    rdfs:label "administrative unit"@en .
+
+er:TouristAttraction a owl:Class ;
+    rdfs:label "tourist attraction"@en .
+

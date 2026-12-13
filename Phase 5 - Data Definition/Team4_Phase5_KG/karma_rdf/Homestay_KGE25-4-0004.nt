@@ -1,0 +1,13 @@
+<https://w3id.org/kge-mn/tourism/resource/MN-071> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Homestay_KGE25-4-0004> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085> "placeandresort.csv:row29"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597> <https://w3id.org/kge-mn/tourism/resource/MN-071> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Kazakh Eagle Hunter Lodge"@en .
+<https://w3id.org/kge-mn/tourism/resource/ATR-0008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Entity_GID_1> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://knowdive.disi.unitn.it/etype#has_capacity_GID-73259> "30"^^<http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085> "ACC-00028"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://knowdive.disi.unitn.it/etype#has_listedNear_GID-84218> <https://w3id.org/kge-mn/tourism/resource/ATR-0008> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://knowdive.disi.unitn.it/etype#has_openSeason_GID-81181> "05-10"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://knowdive.disi.unitn.it/etype#has_verified_GID-31761> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/kge-mn/tourism/resource/ACC-00028> <http://knowdive.disi.unitn.it/etype#has_source_GID-35781> "Team (manual)"^^<http://www.w3.org/2001/XMLSchema#string> .
+

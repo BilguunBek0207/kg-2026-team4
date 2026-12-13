@@ -1,0 +1,657 @@
+{
+"_meta": "Retrieved 2026-11-23 from https://ukc.datascientia.eu (api/ukc/concepts, api/ukc/synsetsbyconceptid vocab=1 eng, vocab=201 mon). value = [gloss_en, lemmas_en, lemmas_mn, globalId]",
+"2": [
+"a language unit by which a person or thing is known",
+"name",
+"нэр",
+2
+],
+"3": [
+"a statement that represents something in words",
+"verbal description, description",
+"тайлбар",
+3
+],
+"6": [
+"something determined in relation to something that includes it",
+"component part, component, part, portion",
+"хувь, хэсэг, бүрэлдэхүүн хэсэг",
+22
+],
+"1372": [
+"a long walk usually for exercise or pleasure",
+"hiking, tramp, hike",
+"явган аялах",
+1458
+],
+"1527": [
+"water travel for pleasure",
+"boating, yachting",
+"",
+1613
+],
+"1584": [
+"the activity of climbing a mountain",
+"mountaineering, mountain climbing",
+"уулын спорт, ууланд авирах, ууланд авиралт, ууланд гарах",
+1671
+],
+"2006": [
+"any specific behavior",
+"activity",
+"үйл ажиллагаа",
+2094
+],
+"2175": [
+"sports that involve bodies of water",
+"water sport, aquatics",
+"усан спорт",
+2263
+],
+"2176": [
+"the act of swimming",
+"swimming, swim",
+"сэлэлт",
+2264
+],
+"2231": [
+"the sport of siting on the back of a horse while controlling its movements",
+"horseback riding, riding, equitation",
+"",
+2319
+],
+"2253": [
+"the act of someone who fishes as a diversion",
+"sportfishing, fishing",
+"загасч барилт, загасчлах, загасчлал",
+2341
+],
+"4023": [
+"the pastime of exploring caves",
+"speleology, spelaeology",
+"",
+4112
+],
+"4439": [
+"going about to look at places of interest",
+"sightseeing, rubber-necking",
+"үзэсгэлэнт газруудаар орох, дурсгалт",
+4529
+],
+"5342": [
+"the act of encamping and living in tents in a camp",
+"camping, bivouacking, tenting, encampment",
+"аялал",
+5440
+],
+"5348": [
+"a brief stay in the course of a journey",
+"stopover, layover, stop",
+"зогсолт",
+5446
+],
+"5397": [
+"freedom to choose a pastime or enjoyable activity",
+"leisure",
+"",
+5495
+],
+"13946": [
+"living quarters provided for public convenience",
+"accommodation",
+"",
+14254
+],
+"14056": [
+"an airfield equipped with control tower and hangers as well as accommodations for passengers and cargo",
+"airdrome, aerodrome, airport, drome",
+"аэропорт, нисэх буудал",
+14365
+],
+"15406": [
+"a terminal that serves bus passengers",
+"coach station, bus station, bus terminal, bus depot",
+"автобусны тээврийн товчоо",
+15745
+],
+"15520": [
+"temporary lodgings in the country for travelers or vacationers",
+"camp",
+"зуслан, амралтын газар, лагерь",
+15862
+],
+"18277": [
+"a service station that sells gasoline",
+"gas station, petrol station, gasoline station, filling station",
+"колонк, шатахуун түгээгүүрийн газар, бензин түгээгүүр, шатахуун түгээгүүр, бензин колонк",
+18641
+],
+"18974": [
+"inexpensive supervised lodging (especially for youths on bicycling trips)",
+"youth hostel, student lodging, hostel",
+"залуу аялагч, залуу аялагчдын (хоноглох хямд) байр",
+19350
+],
+"18979": [
+"a building where travelers can pay for lodging and meals and other services",
+"hotel",
+"зочид буудал",
+19355
+],
+"19803": [
+"a small (rustic) house used as a temporary shelter",
+"hunting lodge, lodge",
+"урц, овоохой",
+20193
+],
+"20121": [
+"building where medicine is practiced",
+"healthcare facility, health facility, medical building",
+"эмнэлэг, эрүүл мэндийн газар",
+20518
+],
+"20339": [
+"the residence of a religious community",
+"monastery",
+"сүм хийд",
+20738
+],
+"20454": [
+"a depository for collecting and displaying objects having scientific or historical or artistic value",
+"museum",
+"музей",
+20854
+],
+"21349": [
+"any building where congregations gather for prayer",
+"house of god, house of worship, place of worship, house of prayer",
+"мөргөлийн газар, мөргөл хийх газар",
+21767
+],
+"22077": [
+"a building where people go to eat",
+"restaurant, eating house, eating place",
+"ресторан, зоогой",
+22500
+],
+"22782": [
+"a mercantile establishment for the retail sale of goods or services",
+"store, shop",
+"дэлгүүр",
+23209
+],
+"24049": [
+"station where transport vehicles load or unload passengers or goods",
+"terminus, terminal, depot",
+"тээврийн хэрэгслийн буудал, тээврийн вокзал",
+24490
+],
+"25202": [
+"a circular domed dwelling that is portable and self-supporting; originally used by nomadic Mongol and Turkic people of central Asia but now used as inexpensive alternative or temporary housing",
+"yurt",
+"",
+25673
+],
+"26113": [
+"the quality of being near to the true value",
+"truth, accuracy",
+"нарийвчлал, үнэн зөв байдал",
+26585
+],
+"27784": [
+"the extent of a 2-dimensional surface enclosed within a boundary",
+"area, expanse, surface area",
+"хавь, газар, гадаргуугын талбай",
+28256
+],
+"27798": [
+"distance of something above a reference point (such as sea level)",
+"elevation",
+"дээшлэлт",
+28270
+],
+"31289": [
+"additional proof that something that was believed (some fact or hypothesis or theory) is correct",
+"confirmation, verification, substantiation, check",
+"",
+31761
+],
+"31356": [
+"a general concept that marks divisions or coordinations in a conceptual scheme",
+"category",
+"төрөл зүйл, анги, ангилал",
+31828
+],
+"31362": [
+"a subdivision of a particular kind of thing",
+"type",
+"хэв шинж, маяг",
+31834
+],
+"31663": [
+"a proposed route of travel",
+"itinerary, travel plan",
+"",
+32138
+],
+"32057": [
+"all the knowledge and values shared by a society",
+"acculturation, culture",
+"соёл",
+32532
+],
+"34002": [
+"a numeral or string of numerals that is used for identification",
+"number, identification number",
+"",
+34489
+],
+"34007": [
+"the number is used in calling a particular telephone",
+"telephone number, number, phone number",
+"утасны дугаар",
+34494
+],
+"35156": [
+"a document (or organization) from which information is obtained",
+"source",
+"эх баримт, уг сурвалж, эх сурвалж, гарал үүсэл, эх үүсвэр",
+35781
+],
+"35614": [
+"a comment or instruction (usually added)",
+"notation, note, annotation",
+"тайлбар, зүүлт",
+36247
+],
+"38423": [
+"a symbol that establishes the identity of the one bearing it",
+"identifier",
+"",
+39085
+],
+"44849": [
+"serial arrangement in which things follow in logical order or a recurrent pattern",
+"sequence",
+"",
+45645
+],
+"45009": [
+"a district defined for administrative purposes",
+"territorial division, administrative district, administrative division",
+"засаг захиргааны нэгж",
+45808
+],
+"45062": [
+"arid land with little or no vegetation",
+"desert",
+"цөл",
+45875
+],
+"45123": [
+"a seat of government",
+"capital",
+"нийслэл",
+45942
+],
+"45209": [
+"the site of an archeological exploration",
+"excavation, dig, archeological site",
+"археологийн газар",
+46032
+],
+"45222": [
+"a region marked off for administrative or other purposes",
+"territory, territorial dominion, district, dominion",
+"дүүрэг",
+46045
+],
+"45423": [
+"the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself",
+"latitude",
+"өргөрөг",
+46263
+],
+"45429": [
+"the angular distance between a point on any meridian and the prime meridian at Greenwich",
+"longitude",
+"уртраг",
+46270
+],
+"45446": [
+"an important site that is marked and preserved as public property",
+"monument",
+"дурсгалын хөшөө, хөшөө дурсгал",
+46291
+],
+"45449": [
+"a tract of land declared by the national government to be public property",
+"national park",
+"",
+46294
+],
+"45530": [
+"the position of a prominent or well-known object in a particular landscape",
+"landmark",
+"газрын тэмдэг",
+46424
+],
+"45585": [
+"a hotel located in a resort area",
+"resort hotel, resort, holiday resort",
+"амралтын газар",
+46480
+],
+"45669": [
+"the territory occupied by one of the constituent administrative districts of a nation",
+"province, state",
+"аймаг, муж",
+46567
+],
+"45708": [
+"a point located with respect to surface features of some region",
+"topographic point, spot, place",
+"байр зүйн цэг",
+46614
+],
+"45977": [
+"a ravine formed by a river in an area with little rainfall",
+"canyon, canon",
+"хавцал",
+49244
+],
+"45984": [
+"a geological formation consisting of an underground enclosure with access from the surface of the ground or from the sea",
+"cave",
+"агуй",
+49272
+],
+"46086": [
+"a ridge of sand created by the wind; found in deserts or near lakes and oceans",
+"sand dune, dune",
+"манх, элсэн манхан, манхан",
+49441
+],
+"46140": [
+"(geology) the geological features of the earth",
+"geological formation, formation",
+"геологийн тогтоц, гадаргын хэв шинж",
+49530
+],
+"46144": [
+"a slowly moving mass of ice",
+"glacier",
+"мөсөн гол",
+49535
+],
+"46183": [
+"a natural spring of water at a temperature of 70 F or above",
+"hot spring, thermal spring",
+"халуун рашаан",
+49625
+],
+"46230": [
+"a body of (usually fresh) water surrounded by land",
+"lake",
+"нуур",
+49734
+],
+"46306": [
+"a land mass that projects well above its surroundings; higher than a hill",
+"mount, mountain",
+"уул",
+49901
+],
+"46373": [
+"the location in a range of mountains of a geological formation that is lower than the surrounding peaks",
+"mountain pass, pass, notch",
+"уулын зам",
+50034
+],
+"46423": [
+"a series of hills or mountains",
+"mountain chain, range, chain, chain of mountains, range of mountains, mountain range",
+"уул нуруу",
+50124
+],
+"46449": [
+"a large natural stream of water (larger than a creek)",
+"river",
+"гол, мөрөн",
+50163
+],
+"46531": [
+"a natural flow of ground water",
+"fountain, spring, natural spring, outpouring, outflow",
+"булаг",
+50318
+],
+"46572": [
+"a relatively flat highland",
+"plateau, tableland",
+"өндөр тэгш газар",
+50371
+],
+"46620": [
+"a long depression in the surface of the land that usually contains a river",
+"vale, valley",
+"хөндий",
+50461
+],
+"46631": [
+"a mountain formed by volcanic material",
+"volcano",
+"галт уул",
+50481
+],
+"46641": [
+"a steep descent of the water of a river",
+"falls, waterfall",
+"хүрхрээ",
+50495
+],
+"46653": [
+"a low area where the land is saturated with water",
+"wetland",
+"",
+50509
+],
+"51409": [
+"someone who owns or operates a business",
+"operator",
+"",
+55783
+],
+"62880": [
+"the amount of money needed to purchase something",
+"terms, price, damage",
+"үнэ, үнэ ханш, төлбөр",
+70571
+],
+"62990": [
+"the fee charged for admission",
+"admission price, admission, admission charge, admission fee, price of admission, entrance fee, entrance money",
+"орох төлбөр",
+70681
+],
+"63347": [
+"the metal or paper medium of exchange that is presently used",
+"currency",
+"мөнгөн дэвсгэрт",
+71038
+],
+"64743": [
+"a metric unit of length equal to 1000 meters (or 0.621371 miles)",
+"kilometre, klick, kilometer, km",
+"километр",
+72434
+],
+"64752": [
+"the basic monetary unit in many countries; equal to 100 cents",
+"dollar",
+"америк доллар, доллар",
+72443
+],
+"65123": [
+"the basic unit of money in Mongolia",
+"tugrik, tughrik",
+"төгрөг",
+72814
+],
+"65568": [
+"the amount that can be contained",
+"capacity, content",
+"багтаамж, хэмжээ",
+73259
+],
+"69022": [
+"a relative position or degree of value in a graded group",
+"level, grade, tier",
+"зэрэглэл, хэмжээ, дараалал",
+76714
+],
+"69130": [
+"a healthy state of wellbeing free from disease",
+"health, wellness",
+"эрүүл мэнд",
+76822
+],
+"72859": [
+"the period of time during which something continues",
+"continuance, duration",
+"",
+80582
+],
+"72993": [
+"time for Earth to make a complete rotation on its axis",
+"day, twenty-four hours, solar day, 24-hour interval",
+"өдөр, хоног",
+80716
+],
+"73014": [
+"a particular day specified as the time something happens",
+"date",
+"тогтсон өдөр, тогтсон хугацаа",
+80737
+],
+"73281": [
+"one of the twelve divisions of the calendar year",
+"month, calendar month",
+"сар",
+81007
+],
+"73388": [
+"a period of time equal to 1/24th of a day",
+"hour, 60 minutes, hr",
+"цаг",
+81114
+],
+"73428": [
+"one of the natural periods into which the year is divided by the equinoxes and solstices or atmospheric conditions",
+"season, time of year",
+"улирал",
+81164
+],
+"73429": [
+"the season when the leaves fall from the trees",
+"fall, autumn",
+"намар",
+81165
+],
+"73430": [
+"the season of growth",
+"springtime, spring",
+"хавар",
+81166
+],
+"73431": [
+"the warmest season of the year; in the northern hemisphere it extends from the summer solstice to the autumnal equinox",
+"summertime, summer",
+"зун",
+81167
+],
+"73433": [
+"the coldest season of the year; in the northern hemisphere it extends from the winter solstice to the vernal equinox",
+"wintertime, winter",
+"өвөл",
+81169
+],
+"73445": [
+"a period of the year marked by special events or activities in some field",
+"season",
+"улирал",
+81181
+],
+"76467": [
+"not far distant in time or space or degree or circumstances",
+"nigh, near, close",
+"ойр, ойрын",
+84218
+],
+"94276": [
+"come to pass",
+"take place, happen, occur, come about, go on",
+"тохиох, болох",
+102027
+],
+"101704": [
+"go to certain places as for sightseeing",
+"travel to, visit",
+"",
+109455
+],
+"103965": [
+"make available or accessible, provide or furnish",
+"offer",
+"хангах",
+111716
+],
+"104121": [
+"provide or furnish with",
+"furnish, supply, render, provide",
+"хангах, нийлүүлэх, өгөх",
+111872
+],
+"105460": [
+"have a beginning, in a temporal, spatial, or evaluative sense",
+"start, begin",
+"эхлэх, үүсэх",
+113211
+],
+"105578": [
+"be composed of",
+"comprise, consist",
+"",
+113329
+],
+"105846": [
+"be located or situated somewhere; occupy a certain position",
+"lie",
+"",
+113597
+],
+"105896": [
+"contain or hold; have within",
+"bear, contain, carry, hold",
+"агуулах, багтаах",
+113647
+],
+"106069": [
+"have a place in relation to something else",
+"rest, lie",
+"",
+113820
+],
+"45740": [
+"a place from which something can be viewed",
+"viewpoint, vantage point",
+"",
+46650
+],
+"45480": [
+"a piece of open land for recreational use in an urban area",
+"commons, park, common, green",
+"цэцэрлэгт хүрээлэн",
+46374
+]
+}

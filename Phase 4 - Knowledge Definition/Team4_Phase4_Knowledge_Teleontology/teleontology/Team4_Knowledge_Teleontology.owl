@@ -1,0 +1,1916 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:etg="http://knowdive.disi.unitn.it/etype#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Desert_GID-45875">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">desert</rdfs:label>
+    <rdfs:label xml:lang="mn">цөл</rdfs:label>
+    <rdfs:comment xml:lang="en">arid land with little or no vegetation</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ургамал бага буюу огт ургадаггүй хуурай газар</rdfs:comment>
+    <etg:conceptId>UKC-45062</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">45875</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/Landform"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#T.DSRT"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q8514"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_entranceFee_GID-70681">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">entrance fee</rdfs:label>
+    <rdfs:label xml:lang="mn">орох төлбөр</rdfs:label>
+    <rdfs:comment xml:lang="en">the fee charged for admission</rdfs:comment>
+    <rdfs:comment xml:lang="mn">нэвтрэх эрхийн төлбөр</rdfs:comment>
+    <etg:conceptId>UKC-62990</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">70681</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <etg:unitConcept>Tugrik_GID-72814</etg:unitConcept>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_source_GID-35781">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">source</rdfs:label>
+    <rdfs:label xml:lang="mn">эх сурвалж</rdfs:label>
+    <rdfs:comment xml:lang="en">a document (or organization) from which information is obtained</rdfs:comment>
+    <rdfs:comment xml:lang="mn">мэдээлэл авсан баримт бичиг эсвэл байгууллага</rdfs:comment>
+    <etg:conceptId>UKC-35156</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">35781</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="http://purl.org/dc/terms/source"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d7f5c1c0afd415ab57120912bc27ed4">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Cave_GID-49272"/>
+    <rdf:rest rdf:nodeID="N4d0c73868adc4f2dba92c70c35a9c47c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Aimag_GID-46567">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">aimag</rdfs:label>
+    <rdfs:label xml:lang="mn">аймаг</rdfs:label>
+    <rdfs:comment xml:lang="en">the territory occupied by one of the constituent administrative districts of a nation</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Монгол Улсын засаг захиргааны нэгдүгээр шатны нэгж</rdfs:comment>
+    <etg:conceptId>UKC-45669</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46567</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <etg:focus>Common</etg:focus>
+    <skos:closeMatch rdf:resource="https://www.geonames.org/ontology#A.ADM1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">route stop</rdfs:label>
+    <rdfs:label xml:lang="mn">маршрутын зогсоол</rdfs:label>
+    <rdfs:comment xml:lang="en">a brief stay in the course of a journey</rdfs:comment>
+    <rdfs:comment xml:lang="mn">аяллын явцад түр саатаж үзэх газар</rdfs:comment>
+    <etg:conceptId>UKC-5348</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">5446</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AbstractEntity_GID-102"/>
+    <rdfs:subClassOf rdf:nodeID="N62bbba1b40f344dcb13e731e6227a573"/>
+    <rdfs:subClassOf rdf:nodeID="Ncac604c06e404340966cff0eae9903ae"/>
+    <rdfs:subClassOf rdf:nodeID="N719bdbdaeaba48d2aab3e09394ff68ba"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/ListItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:label xml:lang="en">stop order</rdfs:label>
+    <rdfs:label xml:lang="mn">дараалал</rdfs:label>
+    <rdfs:comment xml:lang="en">serial arrangement in which things follow in logical order or a recurrent pattern</rdfs:comment>
+    <rdfs:comment xml:lang="mn">зүйлс логик дарааллаар дагалдсан цуваа зохион байгуулалт</rdfs:comment>
+    <etg:conceptId>UKC-44849</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">45645</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:exactMatch rdf:resource="https://schema.org/position"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Mountain_GID-49901">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">mountain</rdfs:label>
+    <rdfs:label xml:lang="mn">уул</rdfs:label>
+    <rdfs:comment xml:lang="en">a land mass that projects well above its surroundings; higher than a hill</rdfs:comment>
+    <rdfs:comment xml:lang="mn">орчноосоо илт өндөр сүндэрлэсэн, толгодоос өндөр газрын хэсэг</rdfs:comment>
+    <etg:conceptId>UKC-46306</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">49901</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Mountain"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#T.MT"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q8502"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Viewpoint_GID-46650">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">viewpoint</rdfs:label>
+    <rdfs:label xml:lang="mn">үзэх цэг</rdfs:label>
+    <rdfs:comment xml:lang="en">a place from which something can be viewed</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ямар нэг зүйлийг харж, үзэж болох газар</rdfs:comment>
+    <etg:conceptId>UKC-45740</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46650</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dviewpoint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_name_GID-2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:nodeID="Nfb76a02b057a4c179545ea4e9547f3bd"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">name</rdfs:label>
+    <rdfs:label xml:lang="mn">нэр</rdfs:label>
+    <rdfs:comment xml:lang="en">a language unit by which a person or thing is known</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүн, юмыг нэрлэх хэлний нэгж</rdfs:comment>
+    <etg:conceptId>UKC-2</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:exactMatch rdf:resource="https://schema.org/name"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Hostel_GID-19350">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">hostel</rdfs:label>
+    <rdfs:label xml:lang="mn">хостел</rdfs:label>
+    <rdfs:comment xml:lang="en">inexpensive supervised lodging (especially for youths on bicycling trips)</rdfs:comment>
+    <rdfs:comment xml:lang="mn">залуу аялагчдад зориулсан хямд, хяналттай байр</rdfs:comment>
+    <etg:conceptId>UKC-18974</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">19350</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Hostel"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dhostel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Lake_GID-49734">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">lake</rdfs:label>
+    <rdfs:label xml:lang="mn">нуур</rdfs:label>
+    <rdfs:comment xml:lang="en">a body of (usually fresh) water surrounded by land</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хуурай газраар хүрээлэгдсэн (ихэвчлэн цэнгэг) усан сан</rdfs:comment>
+    <etg:conceptId>UKC-46230</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">49734</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#BodyOfWater_GID-49198"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/LakeBodyOfWater"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#H.LK"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q23397"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Facility_GID-17982">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">facility</rdfs:label>
+    <rdfs:label xml:lang="mn">байгууламж</rdfs:label>
+    <rdfs:comment xml:lang="en">a building or place that provides a particular service or is used for a particular industry</rdfs:comment>
+    <rdfs:comment xml:lang="mn">тодорхой үйлчилгээ үзүүлдэг эсвэл тодорхой үйл ажиллагаанд ашиглагддаг барилга, газар</rdfs:comment>
+    <etg:conceptId>UKC-17619</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">17982</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <etg:focus>Core</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/LocalBusiness"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_openingHours_OSM-opening_hours">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ServicePoint_KGE25-4-0001"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">opening hours</rdfs:label>
+    <rdfs:label xml:lang="mn">ажиллах цаг</rdfs:label>
+    <rdfs:comment xml:lang="en">the hours during which a service point is open to the public</rdfs:comment>
+    <rdfs:comment xml:lang="mn">үйлчилгээний цэг нээлттэй байх цагийн хуваарь</rdfs:comment>
+    <etg:conceptId>https://wiki.openstreetmap.org/wiki/Key:opening_hours</etg:conceptId>
+    <etg:definitionOption>2 – OSM Map Features</etg:definitionOption>
+    <skos:exactMatch rdf:resource="https://schema.org/openingHours"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Key:opening_hours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_contains_GID-113647">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdfs:label xml:lang="en">contains</rdfs:label>
+    <rdfs:label xml:lang="mn">агуулна</rdfs:label>
+    <rdfs:comment xml:lang="en">contain or hold; have within</rdfs:comment>
+    <rdfs:comment xml:lang="mn">дотроо агуулах, багтаах</rdfs:comment>
+    <etg:conceptId>UKC-105896</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">113647</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <owl:inverseOf rdf:resource="http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597"/>
+    <skos:closeMatch rdf:resource="https://schema.org/containsPlace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Entity_GID_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">entity</rdfs:label>
+    <rdfs:label xml:lang="mn">биет</rdfs:label>
+    <rdfs:comment xml:lang="en">that which is perceived or known or inferred to have its own distinct existence (living or nonliving)</rdfs:comment>
+    <rdfs:comment xml:lang="mn">өөрийн гэсэн тодорхой оршихуйтай гэж мэдэгдэх, хүлээн авагдах эсвэл дүгнэгдэх зүйл (амьд ба амьгүй)</rdfs:comment>
+    <etg:conceptId>UKC-1</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:nodeID="N0b525ce7db4b44ae9420f38e082266d8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_day_GID-80716">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:label xml:lang="en">day</rdfs:label>
+    <rdfs:label xml:lang="mn">өдөр</rdfs:label>
+    <rdfs:comment xml:lang="en">time for Earth to make a complete rotation on its axis</rdfs:comment>
+    <rdfs:comment xml:lang="mn">дэлхий тэнхлэгээ нэг бүтэн эргэх хугацаа</rdfs:comment>
+    <etg:conceptId>UKC-72993</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">80716</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Valley_GID-50461">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">valley</rdfs:label>
+    <rdfs:label xml:lang="mn">хөндий</rdfs:label>
+    <rdfs:comment xml:lang="en">a long depression in the surface of the land that usually contains a river</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ихэвчлэн голтой, газрын гадаргын уртавтар хотгор</rdfs:comment>
+    <etg:conceptId>UKC-46620</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50461</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#T.VAL"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:natural%3Dvalley"/>
+    <skos:broadMatch rdf:resource="https://schema.org/Landform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Shop_GID-23209">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">shop</rdfs:label>
+    <rdfs:label xml:lang="mn">дэлгүүр</rdfs:label>
+    <rdfs:comment xml:lang="en">a mercantile establishment for the retail sale of goods or services</rdfs:comment>
+    <rdfs:comment xml:lang="mn">бараа, үйлчилгээг жижиглэнгээр худалддаг газар</rdfs:comment>
+    <etg:conceptId>UKC-22782</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">23209</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#ServicePoint_KGE25-4-0001"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/Store"/>
+    <skos:closeMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Key:shop"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb5dfb3f731c94da78c50ee6b12755277">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_name_GID-2"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#AbstractEntity_GID-102">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">abstract entity</rdfs:label>
+    <rdfs:label xml:lang="mn">хийсвэр биет</rdfs:label>
+    <rdfs:comment xml:lang="en">an entity that exists only abstractly</rdfs:comment>
+    <rdfs:comment xml:lang="mn">зөвхөн хийсвэр байдлаар оршдог зүйл</rdfs:comment>
+    <etg:conceptId>UKC-20</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">102</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <etg:focus>Common</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/Intangible"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Resort_GID-46480">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">resort hotel</rdfs:label>
+    <rdfs:label xml:lang="mn">амралтын газар</rdfs:label>
+    <rdfs:comment xml:lang="en">a hotel located in a resort area</rdfs:comment>
+    <rdfs:comment xml:lang="mn">амралтын бүсэд байрлах зочид буудал</rdfs:comment>
+    <etg:conceptId>UKC-45585</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46480</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Resort"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dresort"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_category_GID-31828">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Activity_GID-2094"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">category</rdfs:label>
+    <rdfs:label xml:lang="mn">ангилал</rdfs:label>
+    <rdfs:comment xml:lang="en">a general concept that marks divisions or coordinations in a conceptual scheme</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ухагдахууны схем дэх хуваалтыг тэмдэглэх ерөнхий ойлголт</rdfs:comment>
+    <etg:conceptId>UKC-31356</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">31828</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/category"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_type_GID-31834">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:nodeID="Nb6367d7a9d5843a98240bcfa643ce7cf"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">type</rdfs:label>
+    <rdfs:label xml:lang="mn">төрөл</rdfs:label>
+    <rdfs:comment xml:lang="en">a subdivision of a particular kind of thing</rdfs:comment>
+    <rdfs:comment xml:lang="mn">тодорхой зүйлийн дэд ангилал</rdfs:comment>
+    <etg:conceptId>UKC-31362</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">31834</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/additionalType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Spring_GID-50318">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">spring</rdfs:label>
+    <rdfs:label xml:lang="mn">булаг</rdfs:label>
+    <rdfs:comment xml:lang="en">a natural flow of ground water</rdfs:comment>
+    <rdfs:comment xml:lang="mn">газрын доорх усны байгалийн гарц</rdfs:comment>
+    <etg:conceptId>UKC-46531</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50318</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#BodyOfWater_GID-49198"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#H.SPNG"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:natural%3Dspring"/>
+    <skos:broadMatch rdf:resource="https://schema.org/BodyOfWater"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf82eaea6d9344ef3bf69c2297dc22465">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_season_GID-81164"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_phone_GID-34494">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Facility_GID-17982"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">phone</rdfs:label>
+    <rdfs:label xml:lang="mn">утасны дугаар</rdfs:label>
+    <rdfs:comment xml:lang="en">the number is used in calling a particular telephone</rdfs:comment>
+    <rdfs:comment xml:lang="mn">тодорхой утас руу залгахад ашигладаг дугаар</rdfs:comment>
+    <etg:conceptId>UKC-34007</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">34494</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:exactMatch rdf:resource="https://schema.org/telephone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_area_GID-28256">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">area</rdfs:label>
+    <rdfs:label xml:lang="mn">талбай</rdfs:label>
+    <rdfs:comment xml:lang="en">the extent of a 2-dimensional surface enclosed within a boundary</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хил хязгаараар хүрээлэгдсэн хоёр хэмжээст гадаргын хэмжээ</rdfs:comment>
+    <etg:conceptId>UKC-27784</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">28256</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <etg:unitConcept>kilometer_GID-72434</etg:unitConcept>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">geographic feature</rdfs:label>
+    <rdfs:label xml:lang="mn">газарзүйн объект</rdfs:label>
+    <rdfs:comment xml:lang="en">(geology) the geological features of the earth</rdfs:comment>
+    <rdfs:comment xml:lang="mn">дэлхийн гадаргын байгалийн тогтоц (нуур, гол, уул, цөл гэх мэт)</rdfs:comment>
+    <etg:conceptId>UKC-46140</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">49530</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Landform"/>
+    <skos:closeMatch rdf:resource="https://www.geonames.org/ontology#Feature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Waterfall_GID-50495">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">waterfall</rdfs:label>
+    <rdfs:label xml:lang="mn">хүрхрээ</rdfs:label>
+    <rdfs:comment xml:lang="en">a steep descent of the water of a river</rdfs:comment>
+    <rdfs:comment xml:lang="mn">голын ус эгц унаж буй хэсэг</rdfs:comment>
+    <etg:conceptId>UKC-46641</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50495</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#BodyOfWater_GID-49198"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Waterfall"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#H.FLLS"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:waterway%3Dwaterfall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#definitionOption">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">language definition option</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_coordinateQuality_GID-26585">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">coordinate quality</rdfs:label>
+    <rdfs:label xml:lang="mn">нарийвчлал</rdfs:label>
+    <rdfs:comment xml:lang="en">the quality of being near to the true value</rdfs:comment>
+    <rdfs:comment xml:lang="mn">жинхэнэ утгад ойр байх чанар</rdfs:comment>
+    <etg:conceptId>UKC-26113</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">26585</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">identifier</rdfs:label>
+    <rdfs:label xml:lang="mn">танигч</rdfs:label>
+    <rdfs:comment xml:lang="en">a symbol that establishes the identity of the one bearing it</rdfs:comment>
+    <rdfs:comment xml:lang="mn">эзэмшигчийнхээ хувийн байдлыг тогтоох тэмдэг</rdfs:comment>
+    <etg:conceptId>UKC-38423</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">39085</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/identifier"/>
+    <skos:closeMatch rdf:resource="http://purl.org/dc/terms/identifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2388f690637e4fac80dd5255b2c61b6f">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ServicePoint_KGE25-4-0001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">service point</rdfs:label>
+    <rdfs:label xml:lang="mn">үйлчилгээний цэг</rdfs:label>
+    <rdfs:comment xml:lang="en">a point where travellers can obtain a service such as food, fuel, medical care, goods or transport</rdfs:comment>
+    <rdfs:comment xml:lang="mn">аялагчдад хоол, шатахуун, эмнэлэг, худалдаа, тээврийн үйлчилгээ үзүүлдэг цэг</rdfs:comment>
+    <etg:conceptId>KGE25-4-0001</etg:conceptId>
+    <etg:definitionOption>3 – new concept (project range)</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Facility_GID-17982"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/LocalBusiness"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#NaturalLandmark_GID-46424">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">natural landmark</rdfs:label>
+    <rdfs:label xml:lang="mn">байгалийн тэмдэгт газар</rdfs:label>
+    <rdfs:comment xml:lang="en">the position of a prominent or well-known object in a particular landscape</rdfs:comment>
+    <rdfs:comment xml:lang="mn">тухайн нутагт алдартай, онцгой байгалийн объектын байрлал</rdfs:comment>
+    <etg:conceptId>UKC-45530</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46424</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <etg:focus>Core</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/TouristAttraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">tour route</rdfs:label>
+    <rdfs:label xml:lang="mn">аяллын маршрут</rdfs:label>
+    <rdfs:comment xml:lang="en">a proposed route of travel</rdfs:comment>
+    <rdfs:comment xml:lang="mn">аялагчдад санал болгож буй аяллын төлөвлөсөн зам</rdfs:comment>
+    <etg:conceptId>UKC-31663</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">32138</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AbstractEntity_GID-102"/>
+    <rdfs:subClassOf rdf:nodeID="N7010eb0974864141826e32df2c90cec3"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/TouristTrip"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N243e1194f98f48818ab7f520aac60848">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Waterfall_GID-50495"/>
+    <rdf:rest rdf:nodeID="N6ce566b4f60c4666927df86981c7ed48"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N17d881409bab41258c1fca2efb8eea0f">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#District_GID-46045">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">district</rdfs:label>
+    <rdfs:label xml:lang="mn">дүүрэг</rdfs:label>
+    <rdfs:comment xml:lang="en">a region marked off for administrative or other purposes</rdfs:comment>
+    <rdfs:comment xml:lang="mn">нийслэлийн засаг захиргааны нэгж</rdfs:comment>
+    <etg:conceptId>UKC-45222</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46045</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <etg:focus>Common</etg:focus>
+    <skos:closeMatch rdf:resource="https://www.geonames.org/ontology#A.ADM2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8263744113e248e3b3d5eff4de053916">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nb0b9c2ae775c48ee940a6e59ec964450"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HotSpring_GID-49625">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">hot spring</rdfs:label>
+    <rdfs:label xml:lang="mn">халуун рашаан</rdfs:label>
+    <rdfs:comment xml:lang="en">a natural spring of water at a temperature of 70 F or above</rdfs:comment>
+    <rdfs:comment xml:lang="mn">21°C-аас дээш халуун устай байгалийн булаг</rdfs:comment>
+    <etg:conceptId>UKC-46183</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">49625</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Spring_GID-50318"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#H.SPNH"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:natural%3Dhot_spring"/>
+    <skos:broadMatch rdf:resource="https://schema.org/BodyOfWater"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_description_GID-3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">description</rdfs:label>
+    <rdfs:label xml:lang="mn">тайлбар</rdfs:label>
+    <rdfs:comment xml:lang="en">a statement that represents something in words</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ямар нэг зүйлийг үгээр илэрхийлсэн өгүүлбэр</rdfs:comment>
+    <etg:conceptId>UKC-3</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">3</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:exactMatch rdf:resource="https://schema.org/description"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_code_GID-34489">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">code</rdfs:label>
+    <rdfs:label xml:lang="mn">код</rdfs:label>
+    <rdfs:comment xml:lang="en">a numeral or string of numerals that is used for identification</rdfs:comment>
+    <rdfs:comment xml:lang="mn">таних зорилгоор ашигладаг тоо, тэмдэгтийн дараалал</rdfs:comment>
+    <etg:conceptId>UKC-34002</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">34489</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_elevation_GID-28270">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">elevation</rdfs:label>
+    <rdfs:label xml:lang="mn">өндөр (далайн түвшнээс)</rdfs:label>
+    <rdfs:comment xml:lang="en">distance of something above a reference point (such as sea level)</rdfs:comment>
+    <rdfs:comment xml:lang="mn">далайн түвшин зэрэг суурь цэгээс дээших зай</rdfs:comment>
+    <etg:conceptId>UKC-27798</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">28270</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <etg:unitConcept>Meter_GID-72431</etg:unitConcept>
+    <skos:closeMatch rdf:resource="https://schema.org/elevation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9fde48c72e9d42439dac4d811dc26279">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#BusStation_GID-15745"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_isOfferedAs_GID-111716">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Activity_GID-2094"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:label xml:lang="en">is offered as</rdfs:label>
+    <rdfs:label xml:lang="mn">-аар санал болгогдоно</rdfs:label>
+    <rdfs:comment xml:lang="en">make available or accessible, provide or furnish</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүртээмжтэй болгох, бэлэн болгож өгөх</rdfs:comment>
+    <etg:conceptId>UKC-103965</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">111716</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#NationalPark_GID-46294">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">national park</rdfs:label>
+    <rdfs:label xml:lang="mn">байгалийн цогцолборт газар</rdfs:label>
+    <rdfs:comment xml:lang="en">a tract of land declared by the national government to be public property</rdfs:comment>
+    <rdfs:comment xml:lang="mn">улсаас нийтийн өмч болгон тунхагласан хамгаалалттай газар нутаг</rdfs:comment>
+    <etg:conceptId>UKC-45449</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46294</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#ProtectedArea_OSM-boundary-protected_area"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:boundary%3Dnational_park"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q46169"/>
+    <skos:broadMatch rdf:resource="https://schema.org/Park"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Museum_GID-20854">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">museum</rdfs:label>
+    <rdfs:label xml:lang="mn">музей</rdfs:label>
+    <rdfs:comment xml:lang="en">a depository for collecting and displaying objects having scientific or historical or artistic value</rdfs:comment>
+    <rdfs:comment xml:lang="mn">шинжлэх ухаан, түүх, урлагийн үнэт зүйлсийг цуглуулж үзүүлдэг газар</rdfs:comment>
+    <etg:conceptId>UKC-20454</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">20854</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Museum"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#S.MUS"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dmuseum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ProtectedArea_OSM-boundary-protected_area">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">protected area</rdfs:label>
+    <rdfs:label xml:lang="mn">тусгай хамгаалалттай газар</rdfs:label>
+    <rdfs:comment xml:lang="en">an area of land legally protected because of its natural or cultural value</rdfs:comment>
+    <rdfs:comment xml:lang="mn">байгаль, соёлын үнэт зүйлсийг хамгаалах зорилгоор хууль ёсоор хамгаалалтад авсан газар нутаг</rdfs:comment>
+    <etg:conceptId>https://wiki.openstreetmap.org/wiki/Tag:boundary%3Dprotected_area</etg:conceptId>
+    <etg:definitionOption>2 – OSM Map Features</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:boundary%3Dprotected_area"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q473972"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_currency_GID-71038">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">currency</rdfs:label>
+    <rdfs:label xml:lang="mn">валют</rdfs:label>
+    <rdfs:comment xml:lang="en">the metal or paper medium of exchange that is presently used</rdfs:comment>
+    <rdfs:comment xml:lang="mn">одоо хэрэглэгдэж буй төлбөрийн хэрэгсэл (мөнгөн тэмдэгт)</rdfs:comment>
+    <etg:conceptId>UKC-63347</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">71038</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/priceCurrency"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#MountainRange_GID-50124">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">mountain range</rdfs:label>
+    <rdfs:label xml:lang="mn">уул нуруу</rdfs:label>
+    <rdfs:comment xml:lang="en">a series of hills or mountains</rdfs:comment>
+    <rdfs:comment xml:lang="mn">цуварсан уул толгодын хэлхээ</rdfs:comment>
+    <etg:conceptId>UKC-46423</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50124</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/Mountain"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#T.MTS"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q46831"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#BusStation_GID-15745">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">bus station</rdfs:label>
+    <rdfs:label xml:lang="mn">автобусны буудал</rdfs:label>
+    <rdfs:comment xml:lang="en">a terminal that serves bus passengers</rdfs:comment>
+    <rdfs:comment xml:lang="mn">автобусны зорчигчдод үйлчилдэг буудал</rdfs:comment>
+    <etg:conceptId>UKC-15406</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">15745</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#TransportHub_GID-24490"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/BusStation"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#S.BUSTN"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dbus_station"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">health facility</rdfs:label>
+    <rdfs:label xml:lang="mn">эмнэлэг</rdfs:label>
+    <rdfs:comment xml:lang="en">building where medicine is practiced</rdfs:comment>
+    <rdfs:comment xml:lang="mn">эмнэлгийн тусламж үйлчилгээ үзүүлдэг газар</rdfs:comment>
+    <etg:conceptId>UKC-20121</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">20518</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#ServicePoint_KGE25-4-0001"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/MedicalClinic"/>
+    <skos:closeMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dclinic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_durationInHours_GID-80582">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">duration (hours)</rdfs:label>
+    <rdfs:label xml:lang="mn">үргэлжлэх хугацаа</rdfs:label>
+    <rdfs:comment xml:lang="en">the period of time during which something continues</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ямар нэг зүйл үргэлжлэх хугацаа</rdfs:comment>
+    <etg:conceptId>UKC-72859</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">80582</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <etg:unitConcept>hour_GID-81114</etg:unitConcept>
+    <skos:closeMatch rdf:resource="https://schema.org/duration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Lodge_GID-20193">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">lodge</rdfs:label>
+    <rdfs:label xml:lang="mn">лодж</rdfs:label>
+    <rdfs:comment xml:lang="en">a small (rustic) house used as a temporary shelter</rdfs:comment>
+    <rdfs:comment xml:lang="mn">түр хоргодох жижиг, энгийн байшин</rdfs:comment>
+    <etg:conceptId>UKC-19803</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">20193</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <etg:focus>Core</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/LodgingBusiness"/>
+    <skos:closeMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dchalet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#CapitalCity_GID-45942">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">capital</rdfs:label>
+    <rdfs:label xml:lang="mn">нийслэл</rdfs:label>
+    <rdfs:comment xml:lang="en">a seat of government</rdfs:comment>
+    <rdfs:comment xml:lang="mn">засгийн газрын суудалтай хот (Улаанбаатар)</rdfs:comment>
+    <etg:conceptId>UKC-45123</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">45942</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <etg:focus>Common</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/City"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#P.PPLC"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_sourceIdentifier_GID-39085">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">source identifier</rdfs:label>
+    <rdfs:label xml:lang="mn">танигч</rdfs:label>
+    <rdfs:comment xml:lang="en">a symbol that establishes the identity of the one bearing it</rdfs:comment>
+    <rdfs:comment xml:lang="mn">эзэмшигчийнхээ хувийн байдлыг тогтоох тэмдэг</rdfs:comment>
+    <etg:conceptId>UKC-38423</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">39085</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_provides_GID-111872">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:label xml:lang="en">provides</rdfs:label>
+    <rdfs:label xml:lang="mn">санал болгоно</rdfs:label>
+    <rdfs:comment xml:lang="en">provide or furnish with</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ямар нэг зүйлээр хангах, нийлүүлэх</rdfs:comment>
+    <etg:conceptId>UKC-104121</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">111872</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:exactMatch rdf:resource="https://schema.org/makesOffer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Monastery_GID-20738">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">monastery</rdfs:label>
+    <rdfs:label xml:lang="mn">хийд</rdfs:label>
+    <rdfs:comment xml:lang="en">the residence of a religious community</rdfs:comment>
+    <rdfs:comment xml:lang="mn">лам хуврагийн хамт олны оршин суух сүм хийд</rdfs:comment>
+    <etg:conceptId>UKC-20339</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">20738</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#ReligiousSite_GID-21767"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#S.MSTY"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dmonastery"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q44613"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Activity_GID-2094">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">activity</rdfs:label>
+    <rdfs:label xml:lang="mn">үйл ажиллагаа</rdfs:label>
+    <rdfs:comment xml:lang="en">any specific behavior</rdfs:comment>
+    <rdfs:comment xml:lang="mn">аялагчийн хийж болох тодорхой үйл ажиллагаа</rdfs:comment>
+    <etg:conceptId>UKC-2006</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2094</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Act_GID-140"/>
+    <rdfs:subClassOf rdf:nodeID="Nb5dfb3f731c94da78c50ee6b12755277"/>
+    <etg:focus>Core</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/Action"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Act_GID-140">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">act</rdfs:label>
+    <rdfs:label xml:lang="mn">үйлдэл</rdfs:label>
+    <rdfs:comment xml:lang="en">something that people do or cause to happen</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүмүүсийн хийдэг эсвэл бий болгодог зүйл</rdfs:comment>
+    <etg:conceptId>UKC-58</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">140</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Event_GID-138"/>
+    <etg:focus>Common</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/Action"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb6367d7a9d5843a98240bcfa643ce7cf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N1fb880bff8a34a9eaf5f64e9e0ede630"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_listedNear_GID-84218">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <rdfs:label xml:lang="en">listed near</rdfs:label>
+    <rdfs:label xml:lang="mn">ойролцоо бүртгэгдсэн</rdfs:label>
+    <rdfs:comment xml:lang="en">not far distant in time or space or degree or circumstances</rdfs:comment>
+    <rdfs:comment xml:lang="mn">цаг хугацаа, орон зай, түвшний хувьд хол биш</rdfs:comment>
+    <etg:conceptId>UKC-76467</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">84218</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138"/>
+    <rdfs:label xml:lang="en">is stop of</rdfs:label>
+    <rdfs:label xml:lang="mn">-ын зогсоол болно</rdfs:label>
+    <rdfs:comment xml:lang="en">be composed of</rdfs:comment>
+    <rdfs:comment xml:lang="mn">бүрэлдэхүүн хэсгүүдээс тогтох</rdfs:comment>
+    <etg:conceptId>UKC-105578</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">113329</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <owl:inverseOf rdf:resource="http://knowdive.disi.unitn.it/etype#has_consistsOf_GID-113329"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#MountainPass_GID-50034">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">mountain pass</rdfs:label>
+    <rdfs:label xml:lang="mn">даваа</rdfs:label>
+    <rdfs:comment xml:lang="en">the location in a range of mountains of a geological formation that is lower than the surrounding peaks</rdfs:comment>
+    <rdfs:comment xml:lang="mn">уулсын дундах, орчны оргилуудаас нам дор, дамжин гарах газар</rdfs:comment>
+    <etg:conceptId>UKC-46373</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50034</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#T.PASS"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:mountain_pass%3Dyes"/>
+    <skos:broadMatch rdf:resource="https://schema.org/Landform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#focus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">Focus (Common / Core / Contextual)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">tourist attraction</rdfs:label>
+    <rdfs:label xml:lang="mn">аялал жуулчлалын үзвэр газар</rdfs:label>
+    <rdfs:comment xml:lang="en">a place that tourists visit because of its natural, cultural or historical interest</rdfs:comment>
+    <rdfs:comment xml:lang="mn">жуулчид сонирхож очдог байгалийн, түүх соёлын болон бусад үзвэр газар</rdfs:comment>
+    <etg:conceptId>https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dattraction</etg:conceptId>
+    <etg:definitionOption>2 – OSM Map Features</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/TouristAttraction"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dattraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Location_GID-132">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">location</rdfs:label>
+    <rdfs:label xml:lang="mn">байршил</rdfs:label>
+    <rdfs:comment xml:lang="en">a point or extent in space</rdfs:comment>
+    <rdfs:comment xml:lang="mn">орон зай дахь цэг буюу хэсэг</rdfs:comment>
+    <etg:conceptId>UKC-50</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">132</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <rdfs:subClassOf rdf:nodeID="N696cb1372aa64fde9df5d8e333d560a9"/>
+    <etg:focus>Common</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_durationInDays_GID-80582">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:label xml:lang="en">duration (days)</rdfs:label>
+    <rdfs:label xml:lang="mn">үргэлжлэх хугацаа</rdfs:label>
+    <rdfs:comment xml:lang="en">the period of time during which something continues</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ямар нэг зүйл үргэлжлэх хугацаа</rdfs:comment>
+    <etg:conceptId>UKC-72859</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">80582</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <etg:unitConcept>day_GID-80716</etg:unitConcept>
+    <skos:closeMatch rdf:resource="https://schema.org/duration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4d0c73868adc4f2dba92c70c35a9c47c">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Glacier_GID-49535"/>
+    <rdf:rest rdf:nodeID="Nb5093ca982d64170a9d90e0764aef877"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_consistsOf_GID-113329">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446"/>
+    <rdfs:label xml:lang="en">consists of</rdfs:label>
+    <rdfs:label xml:lang="mn">-аас бүрдэнэ</rdfs:label>
+    <rdfs:comment xml:lang="en">be composed of</rdfs:comment>
+    <rdfs:comment xml:lang="mn">бүрэлдэхүүн хэсгүүдээс тогтох</rdfs:comment>
+    <etg:conceptId>UKC-105578</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">113329</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/itinerary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Wetland_GID-50509">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">wetland</rdfs:label>
+    <rdfs:label xml:lang="mn">намгархаг газар</rdfs:label>
+    <rdfs:comment xml:lang="en">a low area where the land is saturated with water</rdfs:comment>
+    <rdfs:comment xml:lang="mn">газар нь усаар ханасан нам дор газар</rdfs:comment>
+    <etg:conceptId>UKC-46653</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50509</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#BodyOfWater_GID-49198"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#H.WTLD"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:natural%3Dwetland"/>
+    <skos:broadMatch rdf:resource="https://schema.org/BodyOfWater"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_startsAt_GID-113211">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <rdfs:label xml:lang="en">starts at</rdfs:label>
+    <rdfs:label xml:lang="mn">-аас эхэлнэ</rdfs:label>
+    <rdfs:comment xml:lang="en">have a beginning, in a temporal, spatial, or evaluative sense</rdfs:comment>
+    <rdfs:comment xml:lang="mn">цаг хугацаа, орон зайн хувьд эхлэлтэй байх</rdfs:comment>
+    <etg:conceptId>UKC-105460</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">113211</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_isSituatedAt_GID-113820">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <rdfs:label xml:lang="en">is situated at</rdfs:label>
+    <rdfs:label xml:lang="mn">-д оршино</rdfs:label>
+    <rdfs:comment xml:lang="en">have a place in relation to something else</rdfs:comment>
+    <rdfs:comment xml:lang="mn">өөр зүйлтэй харьцангуй байрлалтай байна</rdfs:comment>
+    <etg:conceptId>UKC-106069</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">113820</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2ca76bbef90c490284bfe20ad2ea48fc">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500"/>
+    <rdf:rest rdf:nodeID="N0841005428004d09a0f8ac67a7c8399c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na7972ab998654b0cb924b886cec0a603">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716"/>
+    <owl:someValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Activity_GID-2094"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_isLocatedIn_GID-113597">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <rdfs:label xml:lang="en">is located in</rdfs:label>
+    <rdfs:label xml:lang="mn">-д байрлана</rdfs:label>
+    <rdfs:comment xml:lang="en">be located or situated somewhere; occupy a certain position</rdfs:comment>
+    <rdfs:comment xml:lang="mn">тодорхой газарт оршино; тодорхой байрлал эзэлнэ</rdfs:comment>
+    <etg:conceptId>UKC-105846</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">113597</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/containedInPlace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Park_GID-46374">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">park</rdfs:label>
+    <rdfs:label xml:lang="mn">цэцэрлэгт хүрээлэн</rdfs:label>
+    <rdfs:comment xml:lang="en">a piece of open land for recreational use in an urban area</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хотын доторх амралт, чөлөөт цагт зориулсан ил задгай газар</rdfs:comment>
+    <etg:conceptId>UKC-45480</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46374</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Park"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#L.PRK"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dpark"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf829b5e8a61c4b74b820c9f4146cb2d1">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_ofActivity_GID-111716">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Activity_GID-2094"/>
+    <rdfs:label xml:lang="en">of activity</rdfs:label>
+    <rdfs:label xml:lang="mn">үйл ажиллагаа нь</rdfs:label>
+    <rdfs:comment xml:lang="en">make available or accessible, provide or furnish</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүртээмжтэй болгох, бэлэн болгож өгөх</rdfs:comment>
+    <etg:conceptId>UKC-103965</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">111716</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <owl:inverseOf rdf:resource="http://knowdive.disi.unitn.it/etype#has_isOfferedAs_GID-111716"/>
+    <skos:closeMatch rdf:resource="https://schema.org/itemOffered"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#SandDunes_GID-49441">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">sand dune</rdfs:label>
+    <rdfs:label xml:lang="mn">элсэн манхан</rdfs:label>
+    <rdfs:comment xml:lang="en">a ridge of sand created by the wind; found in deserts or near lakes and oceans</rdfs:comment>
+    <rdfs:comment xml:lang="mn">салхинд хуримтлагдсан элсэн дов</rdfs:comment>
+    <etg:conceptId>UKC-46086</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">49441</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#T.DUNE"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:natural%3Ddune"/>
+    <skos:broadMatch rdf:resource="https://schema.org/Landform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ArchaeologicalSite_GID-46032">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">archaeological site</rdfs:label>
+    <rdfs:label xml:lang="mn">археологийн дурсгалт газар</rdfs:label>
+    <rdfs:comment xml:lang="en">the site of an archeological exploration</rdfs:comment>
+    <rdfs:comment xml:lang="mn">археологийн судалгаа, малтлага хийгдсэн газар</rdfs:comment>
+    <etg:conceptId>UKC-45209</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46032</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#HistoricSite_GID-46291"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:historic%3Darchaeological_site"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q839954"/>
+    <skos:closeMatch rdf:resource="https://www.geonames.org/ontology#S.ANS"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#River_GID-50163">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">river</rdfs:label>
+    <rdfs:label xml:lang="mn">гол</rdfs:label>
+    <rdfs:comment xml:lang="en">a large natural stream of water (larger than a creek)</rdfs:comment>
+    <rdfs:comment xml:lang="mn">байгалийн томоохон урсгал ус</rdfs:comment>
+    <etg:conceptId>UKC-46449</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50163</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#BodyOfWater_GID-49198"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/RiverBodyOfWater"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#H.STM"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q4022"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Volcano_GID-50481">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">volcano</rdfs:label>
+    <rdfs:label xml:lang="mn">галт уул</rdfs:label>
+    <rdfs:comment xml:lang="en">a mountain formed by volcanic material</rdfs:comment>
+    <rdfs:comment xml:lang="mn">галт уулын чулуулгаас тогтсон уул</rdfs:comment>
+    <etg:conceptId>UKC-46631</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50481</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Mountain_GID-49901"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Volcano"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#T.VLC"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:natural%3Dvolcano"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Hotel_GID-19355">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">hotel</rdfs:label>
+    <rdfs:label xml:lang="mn">зочид буудал</rdfs:label>
+    <rdfs:comment xml:lang="en">a building where travelers can pay for lodging and meals and other services</rdfs:comment>
+    <rdfs:comment xml:lang="mn">аялагчид төлбөртэй хонож, хооллож, бусад үйлчилгээ авдаг барилга</rdfs:comment>
+    <etg:conceptId>UKC-18979</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">19355</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Hotel"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dhotel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_isPartOf_GID-22">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <rdfs:label xml:lang="en">is part of</rdfs:label>
+    <rdfs:label xml:lang="mn">-ийн бүрэлдэхүүнд багтана</rdfs:label>
+    <rdfs:comment xml:lang="en">something determined in relation to something that includes it</rdfs:comment>
+    <rdfs:comment xml:lang="mn">өөрийг нь агуулсан зүйлтэй харьцуулан тодорхойлогдох хэсэг</rdfs:comment>
+    <etg:conceptId>UKC-6</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">22</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/containedInPlace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N28f5fdfd22ae4954b6cc76b33a75f04a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N8a158d4e1255429ea00e9777fac50474"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TouristCamp_GID-15862">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">tourist camp</rdfs:label>
+    <rdfs:label xml:lang="mn">жуулчны бааз</rdfs:label>
+    <rdfs:comment xml:lang="en">temporary lodgings in the country for travelers or vacationers</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хөдөө нутагт аялагч, амрагчдад зориулсан түр байрлах газар (ихэвчлэн гэрт)</rdfs:comment>
+    <etg:conceptId>UKC-15520</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">15862</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <etg:focus>Core</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/Campground"/>
+    <skos:closeMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dcamp_site"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_openSeason_GID-81181">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">open season</rdfs:label>
+    <rdfs:label xml:lang="mn">ажиллах улирал</rdfs:label>
+    <rdfs:comment xml:lang="en">a period of the year marked by special events or activities in some field</rdfs:comment>
+    <rdfs:comment xml:lang="mn">жилийн тухайн үйл ажиллагаа явагддаг хугацаа</rdfs:comment>
+    <etg:conceptId>UKC-73445</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">81181</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <etg:unitConcept>month_GID-81007</etg:unitConcept>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_visits_GID-109455">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#RouteStop_GID-5446"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <rdfs:label xml:lang="en">visits</rdfs:label>
+    <rdfs:label xml:lang="mn">очно</rdfs:label>
+    <rdfs:comment xml:lang="en">go to certain places as for sightseeing</rdfs:comment>
+    <rdfs:comment xml:lang="mn">үзэж сонирхох зорилгоор тодорхой газруудад очих</rdfs:comment>
+    <etg:conceptId>UKC-101704</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">109455</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/item"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Airport_GID-14365">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">airport</rdfs:label>
+    <rdfs:label xml:lang="mn">нисэх буудал</rdfs:label>
+    <rdfs:comment xml:lang="en">an airfield equipped with control tower and hangers as well as accommodations for passengers and cargo</rdfs:comment>
+    <rdfs:comment xml:lang="mn">удирдлагын цамхаг, зорчигч болон ачааны байгууламжтай нисэх онгоцны буудал</rdfs:comment>
+    <etg:conceptId>UKC-14056</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">14365</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#TransportHub_GID-24490"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Airport"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#S.AIRP"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:aeroway%3Daerodrome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#FuelStation_GID-18641">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">filling station</rdfs:label>
+    <rdfs:label xml:lang="mn">шатахуун түгээх станц</rdfs:label>
+    <rdfs:comment xml:lang="en">a service station that sells gasoline</rdfs:comment>
+    <rdfs:comment xml:lang="mn">бензин, шатахуун худалддаг үйлчилгээний станц</rdfs:comment>
+    <etg:conceptId>UKC-18277</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">18641</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#ServicePoint_KGE25-4-0001"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/GasStation"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfuel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc989b82dbf5b46b193cf2cb21ade262c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N86b074b312c24171bd866bac139f0b81"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N821810147f6c475587231437a3215503">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N79166c5fe00841e59f95cd5dc3443291"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N796b45e2bf3444d5b2e56291f3368fbc">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#ServicePoint_KGE25-4-0001"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ReligiousSite_GID-21767">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">place of worship</rdfs:label>
+    <rdfs:label xml:lang="mn">шашны газар</rdfs:label>
+    <rdfs:comment xml:lang="en">any building where congregations gather for prayer</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүмүүс мөргөл үйлддэг барилга, газар</rdfs:comment>
+    <etg:conceptId>UKC-21349</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">21767</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <etg:focus>Core</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/PlaceOfWorship"/>
+    <skos:closeMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dplace_of_worship"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kge-mn/tourism/teleontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>1.1</owl:versionInfo>
+    <dcterms:title xml:lang="en">Mongolian Tourism KG - Knowledge Teleontology (Team 4)</dcterms:title>
+    <dcterms:description xml:lang="en">Purpose ER model aligned to the UKC upper level and to schema.org, GeoNames, OpenStreetMap and Wikidata. Every EType and property is named after its language-resource concept (Label_GID-&lt;UKC GID&gt;, or the KGE25-4-xxxx / OSM identifier when the concept is not in the UKC). KGE-MN 2025, Team 4, iTelos Phase 4.</dcterms:description>
+    <dcterms:creator>Baasansuren</dcterms:creator>
+    <dcterms:creator>Bilguun</dcterms:creator>
+    <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-08</dcterms:created>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_date_GID-80737">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:nodeID="N28f5fdfd22ae4954b6cc76b33a75f04a"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="en">date</rdfs:label>
+    <rdfs:label xml:lang="mn">огноо</rdfs:label>
+    <rdfs:comment xml:lang="en">a particular day specified as the time something happens</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ямар нэг зүйл болсон тодорхой өдөр</rdfs:comment>
+    <etg:conceptId>UKC-73014</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">80737</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="http://purl.org/dc/terms/date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0b9c2ae775c48ee940a6e59ec964450">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdf:rest rdf:nodeID="N5eb5613ad0f2419882cbc5378f8b4846"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Glacier_GID-49535">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">glacier</rdfs:label>
+    <rdfs:label xml:lang="mn">мөсөн гол</rdfs:label>
+    <rdfs:comment xml:lang="en">a slowly moving mass of ice</rdfs:comment>
+    <rdfs:comment xml:lang="mn">удаан хөдөлдөг мөсний их бөөгнөрөл</rdfs:comment>
+    <etg:conceptId>UKC-46144</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">49535</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#H.GLCR"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:natural%3Dglacier"/>
+    <skos:broadMatch rdf:resource="https://schema.org/Landform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_price_GID-70571">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">price</rdfs:label>
+    <rdfs:label xml:lang="mn">үнэ</rdfs:label>
+    <rdfs:comment xml:lang="en">the amount of money needed to purchase something</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ямар нэг зүйлийг худалдан авахад шаардагдах мөнгөний хэмжээ</rdfs:comment>
+    <etg:conceptId>UKC-62880</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">70571</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:exactMatch rdf:resource="https://schema.org/price"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_wikidataIdentifier_GID-39085">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">wikidata identifier</rdfs:label>
+    <rdfs:label xml:lang="mn">танигч</rdfs:label>
+    <rdfs:comment xml:lang="en">a symbol that establishes the identity of the one bearing it</rdfs:comment>
+    <rdfs:comment xml:lang="mn">эзэмшигчийнхээ хувийн байдлыг тогтоох тэмдэг</rdfs:comment>
+    <etg:conceptId>UKC-38423</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">39085</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/sameAs"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Event_GID-138">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">event</rdfs:label>
+    <rdfs:label xml:lang="mn">үйл явдал</rdfs:label>
+    <rdfs:comment xml:lang="en">something that happens at a given place and time</rdfs:comment>
+    <rdfs:comment xml:lang="mn">тодорхой газар, цаг хугацаанд болж буй зүйл</rdfs:comment>
+    <etg:conceptId>UKC-56</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">138</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <etg:focus>Common</etg:focus>
+    <skos:closeMatch rdf:resource="https://schema.org/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Plateau_GID-50371">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">plateau</rdfs:label>
+    <rdfs:label xml:lang="mn">тэгш өндөрлөг</rdfs:label>
+    <rdfs:comment xml:lang="en">a relatively flat highland</rdfs:comment>
+    <rdfs:comment xml:lang="mn">харьцангуй тэгш гадаргатай өндөр газар</rdfs:comment>
+    <etg:conceptId>UKC-46572</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50371</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/Landform"/>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#T.PLAT"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q75520"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncac604c06e404340966cff0eae9903ae">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_visits_GID-109455"/>
+    <owl:someValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <rdfs:label xml:lang="en">offered by</rdfs:label>
+    <rdfs:label xml:lang="mn">-аас санал болгосон</rdfs:label>
+    <rdfs:comment xml:lang="en">provide or furnish with</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ямар нэг зүйлээр хангах, нийлүүлэх</rdfs:comment>
+    <etg:conceptId>UKC-104121</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">111872</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <owl:inverseOf rdf:resource="http://knowdive.disi.unitn.it/etype#has_provides_GID-111872"/>
+    <skos:exactMatch rdf:resource="https://schema.org/offeredBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_operator_GID-55783">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">operator</rdfs:label>
+    <rdfs:label xml:lang="mn">аялал зохион байгуулагч</rdfs:label>
+    <rdfs:comment xml:lang="en">someone who owns or operates a business</rdfs:comment>
+    <rdfs:comment xml:lang="mn">бизнес эрхэлж, ажиллуулдаг хүн, байгууллага</rdfs:comment>
+    <etg:conceptId>UKC-51409</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">55783</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/provider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Homestay_KGE25-4-0004">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">homestay</rdfs:label>
+    <rdfs:label xml:lang="mn">айлын буудал</rdfs:label>
+    <rdfs:comment xml:lang="en">accommodation in which a traveller stays in the home of a local (often herder) family</rdfs:comment>
+    <rdfs:comment xml:lang="mn">малчин, нутгийн айлд айлын гишүүдтэй хамт байрлах аялагчийн байр</rdfs:comment>
+    <etg:conceptId>KGE25-4-0004</etg:conceptId>
+    <etg:definitionOption>3 – new concept (project range)</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <etg:focus>Core</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/LodgingBusiness"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc047e16f04864cb6b9645cfacff31eb7">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Plateau_GID-50371"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_capacity_GID-73259">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:label xml:lang="en">capacity</rdfs:label>
+    <rdfs:label xml:lang="mn">багтаамж</rdfs:label>
+    <rdfs:comment xml:lang="en">the amount that can be contained</rdfs:comment>
+    <rdfs:comment xml:lang="mn">багтаах боломжтой хэмжээ (зочдын тоо)</rdfs:comment>
+    <etg:conceptId>UKC-65568</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">73259</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/maximumAttendeeCapacity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#BodyOfWater_GID-49198">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">body of water</rdfs:label>
+    <rdfs:label xml:lang="mn">усан сан</rdfs:label>
+    <rdfs:comment xml:lang="en">the part of the earth's surface covered with water (such as a river or lake or ocean)</rdfs:comment>
+    <rdfs:comment xml:lang="mn">дэлхийн гадаргын усаар хучигдсан хэсэг (гол, нуур, далай гэх мэт)</rdfs:comment>
+    <etg:conceptId>UKC-45954</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">49198</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/BodyOfWater"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Canyon_GID-49244">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">canyon</rdfs:label>
+    <rdfs:label xml:lang="mn">хавцал</rdfs:label>
+    <rdfs:comment xml:lang="en">a ravine formed by a river in an area with little rainfall</rdfs:comment>
+    <rdfs:comment xml:lang="mn">гол урсгалын үйлчлэлээр үүссэн гүн жалга</rdfs:comment>
+    <etg:conceptId>UKC-45977</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">49244</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Valley_GID-50461"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#T.CNYN"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q150784"/>
+    <skos:broadMatch rdf:resource="https://schema.org/Landform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_note_GID-36247">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">note</rdfs:label>
+    <rdfs:label xml:lang="mn">тэмдэглэл</rdfs:label>
+    <rdfs:comment xml:lang="en">a comment or instruction (usually added)</rdfs:comment>
+    <rdfs:comment xml:lang="mn">нэмж оруулсан тайлбар, заавар</rdfs:comment>
+    <etg:conceptId>UKC-35614</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">36247</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/comment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">longitude</rdfs:label>
+    <rdfs:label xml:lang="mn">уртраг</rdfs:label>
+    <rdfs:comment xml:lang="en">the angular distance between a point on any meridian and the prime meridian at Greenwich</rdfs:comment>
+    <rdfs:comment xml:lang="mn">аливаа меридиан ба Гринвичийн тэг меридиан хоорондын өнцгийн зай</rdfs:comment>
+    <etg:conceptId>UKC-45429</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46270</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:exactMatch rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#long"/>
+    <skos:exactMatch rdf:resource="https://schema.org/longitude"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N62bbba1b40f344dcb13e731e6227a573">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_isStopOf_GID-113329"/>
+    <owl:someValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">activity offer</rdfs:label>
+    <rdfs:label xml:lang="mn">үйл ажиллагааны санал</rdfs:label>
+    <rdfs:comment xml:lang="en">an activity offered by an accommodation in a given season, possibly with a price and a duration</rdfs:comment>
+    <rdfs:comment xml:lang="mn">байрлах газраас тодорхой улиралд, үнэ болон хугацаатайгаар санал болгож буй үйл ажиллагаа</rdfs:comment>
+    <etg:conceptId>KGE25-4-0002</etg:conceptId>
+    <etg:definitionOption>3 – new concept (project range)</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AbstractEntity_GID-102"/>
+    <rdfs:subClassOf rdf:nodeID="N02f2f550a9a447c59512953adb9bbc4c"/>
+    <rdfs:subClassOf rdf:nodeID="Na7972ab998654b0cb924b886cec0a603"/>
+    <rdfs:subClassOf rdf:nodeID="Nf82eaea6d9344ef3bf69c2297dc22465"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/Offer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_season_GID-81164">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">season</rdfs:label>
+    <rdfs:label xml:lang="mn">улирал</rdfs:label>
+    <rdfs:comment xml:lang="en">one of the natural periods into which the year is divided by the equinoxes and solstices or atmospheric conditions</rdfs:comment>
+    <rdfs:comment xml:lang="mn">жилийг цаг уурын байдлаар хуваасан байгалийн үе</rdfs:comment>
+    <etg:conceptId>UKC-73428</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">81164</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0841005428004d09a0f8ac67a7c8399c">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#FuelStation_GID-18641"/>
+    <rdf:rest rdf:nodeID="N976b31456c8e451f884115115869da8d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Cave_GID-49272">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">cave</rdfs:label>
+    <rdfs:label xml:lang="mn">агуй</rdfs:label>
+    <rdfs:comment xml:lang="en">a geological formation consisting of an underground enclosure with access from the surface of the ground or from the sea</rdfs:comment>
+    <rdfs:comment xml:lang="mn">газрын гадаргуугаас орох боломжтой газар доорх хөндий</rdfs:comment>
+    <etg:conceptId>UKC-45984</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">49272</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <etg:focus>Common</etg:focus>
+    <skos:closeMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:natural%3Dcave_entrance"/>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q35509"/>
+    <skos:broadMatch rdf:resource="https://schema.org/Landform"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0b525ce7db4b44ae9420f38e082266d8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_identifier_GID-39085"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nacb3c066b4b84aa5b1c7bc67e07c46c3">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Shop_GID-23209"/>
+    <rdf:rest rdf:nodeID="N5340b455b800441782d24584f33fbca3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_verified_GID-31761">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label xml:lang="en">verified</rdfs:label>
+    <rdfs:label xml:lang="mn">баталгаажуулалт</rdfs:label>
+    <rdfs:comment xml:lang="en">additional proof that something that was believed (some fact or hypothesis or theory) is correct</rdfs:comment>
+    <rdfs:comment xml:lang="mn">үнэн гэж үзсэн баримтыг зөв болохыг нотолсон нэмэлт нотолгоо</rdfs:comment>
+    <etg:conceptId>UKC-31289</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">31761</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">restaurant</rdfs:label>
+    <rdfs:label xml:lang="mn">ресторан</rdfs:label>
+    <rdfs:comment xml:lang="en">a building where people go to eat</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүмүүс хооллохоор очдог барилга</rdfs:comment>
+    <etg:conceptId>UKC-22077</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">22500</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#ServicePoint_KGE25-4-0001"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/Restaurant"/>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Drestaurant"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N719bdbdaeaba48d2aab3e09394ff68ba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_stopOrder_GID-45645"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0bcd5d2c4ad648c4b7dbe9a916dc2319">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Hotel_GID-19355"/>
+    <rdf:rest rdf:nodeID="N592cde4d679d4960acd3a4f7f8a7cb95"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N110353e972e94104bcf913e30c05d29e">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#River_GID-50163"/>
+    <rdf:rest rdf:nodeID="N3017a8cbeac342beb691e2a634996baa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#isEtype">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">is EType</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TransportHub_GID-24490">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">terminal</rdfs:label>
+    <rdfs:label xml:lang="mn">тээврийн зангилаа</rdfs:label>
+    <rdfs:comment xml:lang="en">station where transport vehicles load or unload passengers or goods</rdfs:comment>
+    <rdfs:comment xml:lang="mn">тээврийн хэрэгсэл зорчигч, ачаа ачиж буулгадаг буудал</rdfs:comment>
+    <etg:conceptId>UKC-24049</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">24490</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#ServicePoint_KGE25-4-0001"/>
+    <etg:focus>Contextual</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/CivicStructure"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N696cb1372aa64fde9df5d8e333d560a9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_name_GID-2"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HistoricSite_GID-46291">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">historic site</rdfs:label>
+    <rdfs:label xml:lang="mn">түүх соёлын дурсгалт газар</rdfs:label>
+    <rdfs:comment xml:lang="en">an important site that is marked and preserved as public property</rdfs:comment>
+    <rdfs:comment xml:lang="mn">тэмдэглэгдэж нийтийн өмч болгон хамгаалагдсан чухал дурсгалт газар</rdfs:comment>
+    <etg:conceptId>UKC-45446</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46291</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://www.geonames.org/ontology#S.HSTS"/>
+    <skos:closeMatch rdf:resource="https://schema.org/LandmarksOrHistoricalBuildings"/>
+    <skos:closeMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Key:historic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">latitude</rdfs:label>
+    <rdfs:label xml:lang="mn">өргөрөг</rdfs:label>
+    <rdfs:comment xml:lang="en">the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself</rdfs:comment>
+    <rdfs:comment xml:lang="mn">экватороос хойд, урагш хэмжсэн өнцгийн зай</rdfs:comment>
+    <etg:conceptId>UKC-45423</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">46263</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:exactMatch rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#lat"/>
+    <skos:exactMatch rdf:resource="https://schema.org/latitude"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb76a02b057a4c179545ea4e9547f3bd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N3eff8c95e2a14273b84d653356130e93"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a0697df5a014532b18bc3824c5facee">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Soum_KGE25-4-0003"/>
+    <rdf:rest rdf:nodeID="Nc4cde8a7b9d249cb85e2f52777911577"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N02f2f550a9a447c59512953adb9bbc4c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_offeredBy_GID-111872"/>
+    <owl:someValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1aae47d855784027a652377d5b575a2e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N3f35e70df968409390e241fdb7dd08b4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">accommodation</rdfs:label>
+    <rdfs:label xml:lang="mn">байрлах газар</rdfs:label>
+    <rdfs:comment xml:lang="en">living quarters provided for public convenience</rdfs:comment>
+    <rdfs:comment xml:lang="mn">аялагчдад түр хугацаагаар хонох байр олгодог газар</rdfs:comment>
+    <etg:conceptId>UKC-13946</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">14254</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Facility_GID-17982"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/LodgingBusiness"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb84eb2c27af54d75b736e3fffd9e258c">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdf:rest rdf:nodeID="Ne1eddaf62faf498c99dc9a6e4a9aea09"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Ger_GID-25673">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">ger</rdfs:label>
+    <rdfs:label xml:lang="mn">гэр</rdfs:label>
+    <rdfs:comment xml:lang="en">a circular domed dwelling that is portable and self-supporting; originally used by nomadic Mongol and Turkic people of central Asia but now used as inexpensive alternative or temporary housing</rdfs:comment>
+    <rdfs:comment xml:lang="mn">нүүдэлчин монголчуудын зөөврийн, дугуй хэлбэртэй, бөмбөгөр орон сууц</rdfs:comment>
+    <etg:conceptId>UKC-25202</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">25673</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <etg:focus>Core</etg:focus>
+    <skos:broadMatch rdf:resource="https://schema.org/Accommodation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1fb880bff8a34a9eaf5f64e9e0ede630">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#TouristAttraction_OSM-tourism-attraction"/>
+    <rdf:rest rdf:nodeID="N045bddf9d5014450a0e31ec6d283c5b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Soum_KGE25-4-0003">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">soum</rdfs:label>
+    <rdfs:label xml:lang="mn">сум</rdfs:label>
+    <rdfs:comment xml:lang="en">an administrative unit of the second level in Mongolia; a subdivision of an aimag</rdfs:comment>
+    <rdfs:comment xml:lang="mn">аймгийн засаг захиргааны хоёрдугаар шатны нэгж</rdfs:comment>
+    <etg:conceptId>KGE25-4-0003</etg:conceptId>
+    <etg:definitionOption>3 – new concept (project range)</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <etg:focus>Common</etg:focus>
+    <skos:closeMatch rdf:resource="https://www.geonames.org/ontology#A.ADM2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">administrative unit</rdfs:label>
+    <rdfs:label xml:lang="mn">засаг захиргааны нэгж</rdfs:label>
+    <rdfs:comment xml:lang="en">a district defined for administrative purposes</rdfs:comment>
+    <rdfs:comment xml:lang="mn">захиргааны зорилгоор тогтоосон нутаг дэвсгэрийн нэгж (аймаг, нийслэл, сум, дүүрэг)</rdfs:comment>
+    <etg:conceptId>UKC-45009</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">45808</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <etg:focus>Common</etg:focus>
+    <skos:exactMatch rdf:resource="https://schema.org/AdministrativeArea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_takesPlaceAt_GID-102027">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <rdfs:label xml:lang="en">takes place at</rdfs:label>
+    <rdfs:label xml:lang="mn">-д явагдана</rdfs:label>
+    <rdfs:comment xml:lang="en">come to pass</rdfs:comment>
+    <rdfs:comment xml:lang="mn">тохиох, болох</rdfs:comment>
+    <etg:conceptId>UKC-94276</etg:conceptId>
+    <etg:ukcGID rdf:datatype="http://www.w3.org/2001/XMLSchema#int">102027</etg:ukcGID>
+    <etg:definitionOption>1 – UKC concept</etg:definitionOption>
+    <skos:closeMatch rdf:resource="https://schema.org/availableAtOrFrom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne3bf739997a54d5ebbff4991bde45aa7">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Lodge_GID-20193"/>
+    <rdf:rest rdf:nodeID="Ncd86ca849e3847888c8e91f067411ed6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#broadMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N69dfa7f121684bfea658d8b689de16ec">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Facility_GID-17982"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N597860dd593d40d8bff63d154322c134">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Ndadca6460ea64e58ba60690baccc2242"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2414d690ab2b47a2847b8a56a0bc08fb">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Hostel_GID-19350"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N01cd5791d510476b93f5bdd2617f6c3e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N34589f83f39e4bb6a31110c2468dedb0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86b074b312c24171bd866bac139f0b81">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <rdf:rest rdf:nodeID="N796b45e2bf3444d5b2e56291f3368fbc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Guesthouse_OSM-tourism-guest_house">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <etg:isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</etg:isEtype>
+    <rdfs:label xml:lang="en">guest house</rdfs:label>
+    <rdfs:label xml:lang="mn">зочны байр</rdfs:label>
+    <rdfs:comment xml:lang="en">a small, usually family-run house offering inexpensive rooms to travellers</rdfs:comment>
+    <rdfs:comment xml:lang="mn">гэр бүлийн эзэмшлийн, цөөн өрөөтэй хямд байрлах газар</rdfs:comment>
+    <etg:conceptId>https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house</etg:conceptId>
+    <etg:definitionOption>2 – OSM Map Features</etg:definitionOption>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Accommodation_GID-14254"/>
+    <etg:focus>Core</etg:focus>
+    <skos:exactMatch rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:tourism%3Dguest_house"/>
+    <skos:broadMatch rdf:resource="https://schema.org/LodgingBusiness"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N592cde4d679d4960acd3a4f7f8a7cb95">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Guesthouse_OSM-tourism-guest_house"/>
+    <rdf:rest rdf:nodeID="N2414d690ab2b47a2847b8a56a0bc08fb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4627158fef054ffe8391ec1957628c89">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nb7794f2a45754d90b0afae97c67ca22b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#conceptId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">concept identifier (language resource)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc72b14e458b444b08e3ce3b4b1ad6e29">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Resort_GID-46480"/>
+    <rdf:rest rdf:nodeID="Ne3bf739997a54d5ebbff4991bde45aa7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ukcGID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">UKC global identifier</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb5093ca982d64170a9d90e0764aef877">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#SandDunes_GID-49441"/>
+    <rdf:rest rdf:nodeID="Nb80b005abac149be9a72175d36190f15"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb3319ff468084e21940ae2ccd2a31756">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#CapitalCity_GID-45942"/>
+    <rdf:rest rdf:nodeID="N4a0697df5a014532b18bc3824c5facee"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7010eb0974864141826e32df2c90cec3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_name_GID-2"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7794f2a45754d90b0afae97c67ca22b">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Lake_GID-49734"/>
+    <rdf:rest rdf:nodeID="N110353e972e94104bcf913e30c05d29e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N50924011516b436eaf8b77c8b0d194f4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nbbe832402db8433e97e69a4424b1d254"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndadca6460ea64e58ba60690baccc2242">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Airport_GID-14365"/>
+    <rdf:rest rdf:nodeID="N9fde48c72e9d42439dac4d811dc26279"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3eff8c95e2a14273b84d653356130e93">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Location_GID-132"/>
+    <rdf:rest rdf:nodeID="N3fe0b4133f9b4dff91bd165fc76659c9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3ab336423be3494bb4eece61ff78a6bb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N2ca76bbef90c490284bfe20ad2ea48fc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbbe832402db8433e97e69a4424b1d254">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Aimag_GID-46567"/>
+    <rdf:rest rdf:nodeID="Nb3319ff468084e21940ae2ccd2a31756"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N33531c645135442eb691f92ee8bd1a76">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Event_GID-138"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb80b005abac149be9a72175d36190f15">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Valley_GID-50461"/>
+    <rdf:rest rdf:nodeID="N6fe15e100550487e8821d4e67cd99fcd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fe0b4133f9b4dff91bd165fc76659c9">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Activity_GID-2094"/>
+    <rdf:rest rdf:nodeID="N17d881409bab41258c1fca2efb8eea0f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N976b31456c8e451f884115115869da8d">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#MedicalPoint_GID-20518"/>
+    <rdf:rest rdf:nodeID="Nacb3c066b4b84aa5b1c7bc67e07c46c3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3f35e70df968409390e241fdb7dd08b4">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#BodyOfWater_GID-49198"/>
+    <rdf:rest rdf:nodeID="N99008d253dd9487699757ec79d040a1b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bf56b184b6d4b7bb50e84627da9b910">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Mountain_GID-49901"/>
+    <rdf:rest rdf:nodeID="N1a315dc5e2f74c3f9d0a0e8762d1d3d9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#generalETypes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">general ETypes dropped in the teleology</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5eb5613ad0f2419882cbc5378f8b4846">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#TourRoute_GID-32138"/>
+    <rdf:rest rdf:nodeID="N2388f690637e4fac80dd5255b2c61b6f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5340b455b800441782d24584f33fbca3">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#TransportHub_GID-24490"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#unitConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">unit of measure (concept)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6fe15e100550487e8821d4e67cd99fcd">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Desert_GID-45875"/>
+    <rdf:rest rdf:nodeID="Nc047e16f04864cb6b9645cfacff31eb7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N34589f83f39e4bb6a31110c2468dedb0">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#TouristCamp_GID-15862"/>
+    <rdf:rest rdf:nodeID="Nc72b14e458b444b08e3ce3b4b1ad6e29"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N045bddf9d5014450a0e31ec6d283c5b6">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Activity_GID-2094"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1eddaf62faf498c99dc9a6e4a9aea09">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#AbstractEntity_GID-102"/>
+    <rdf:rest rdf:nodeID="N33531c645135442eb691f92ee8bd1a76"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ce566b4f60c4666927df86981c7ed48">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Wetland_GID-50509"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8a158d4e1255429ea00e9777fac50474">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#ActivityOffer_KGE25-4-0002"/>
+    <rdf:rest rdf:nodeID="Nf829b5e8a61c4b74b820c9f4146cb2d1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3017a8cbeac342beb691e2a634996baa">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Spring_GID-50318"/>
+    <rdf:rest rdf:nodeID="N243e1194f98f48818ab7f520aac60848"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndc1760511bae47b1b169a7812f060454">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nb84eb2c27af54d75b736e3fffd9e258c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc4cde8a7b9d249cb85e2f52777911577">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#District_GID-46045"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/created">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79166c5fe00841e59f95cd5dc3443291">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45808"/>
+    <rdf:rest rdf:nodeID="Nb5cca6a726f140d3b64c260ebdd63507"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N99008d253dd9487699757ec79d040a1b">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#MountainRange_GID-50124"/>
+    <rdf:rest rdf:nodeID="N9bf56b184b6d4b7bb50e84627da9b910"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncd86ca849e3847888c8e91f067411ed6">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Homestay_KGE25-4-0004"/>
+    <rdf:rest rdf:nodeID="N0bcd5d2c4ad648c4b7dbe9a916dc2319"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1a315dc5e2f74c3f9d0a0e8762d1d3d9">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#MountainPass_GID-50034"/>
+    <rdf:rest rdf:nodeID="N3d7f5c1c0afd415ab57120912bc27ed4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb5cca6a726f140d3b64c260ebdd63507">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#GeographicFeature_GID-49530"/>
+    <rdf:rest rdf:nodeID="N69dfa7f121684bfea658d8b689de16ec"/>
+  </rdf:Description>
+</rdf:RDF>

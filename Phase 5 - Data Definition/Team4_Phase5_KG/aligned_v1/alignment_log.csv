@@ -1,0 +1,124 @@
+etype,source_column,action,detail,count
+Activity_GID-2094,-,Mongolian name added from the language resource,Word-mn of the activity concept,18
+Activity_GID-2094,activity_category,value -> concept reference,Culture -> Culture_GID-32532,3
+Activity_GID-2094,activity_category,value -> concept reference,Leisure -> Leisure_GID-5495,1
+Activity_GID-2094,activity_category,value -> concept reference,Nature -> Nature_KGE25-4-0015,2
+Activity_GID-2094,activity_category,value -> concept reference,Outdoor -> Outdoor_KGE25-4-0014,8
+Activity_GID-2094,activity_category,value -> concept reference,Water -> Water_GID-2263,3
+Activity_GID-2094,activity_category,value -> concept reference,Wellness -> Wellness_GID-76822,1
+Activity_GID-2094,activity_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now the value of has_type,18
+Activity_GID-2094,name,activity name -> has_type concept reference,Bird Watching -> BirdWatching_KGE25-4-0008,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Boating / Kayaking -> Boating_GID-1613,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Camel Riding -> CamelRiding_KGE25-4-0005,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Camping -> Camping_GID-5440,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Caving -> Caving_GID-4112,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Cultural / Religious Visit -> CulturalVisit_KGE25-4-0011,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Fishing -> Fishing_GID-2341,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Fossil / Archaeology Tour -> ArchaeologyTour_KGE25-4-0013,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Hiking -> Hiking_GID-1458,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Horse Riding -> HorseRiding_GID-2319,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Hot Spring Bathing -> HotSpringBathing_KGE25-4-0009,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Mountaineering -> Mountaineering_GID-1671,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Museum Visit -> MuseumVisit_KGE25-4-0012,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Photography / Sightseeing -> Sightseeing_GID-4529,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Rafting -> Rafting_KGE25-4-0006,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Sandboarding -> Sandboarding_KGE25-4-0010,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Swimming -> Swimming_GID-2264,1
+Activity_GID-2094,name,activity name -> has_type concept reference,Wildlife Watching -> WildlifeWatching_KGE25-4-0007,1
+ActivityOffer_KGE25-4-0002,-,identifier generated,AO-<accommodation>-<activity>-<season> (ER primary key),9
+ActivityOffer_KGE25-4-0002,collection_date,datatype -> xsd:dateTime,YYYY-MM-DD -> YYYY-MM-DDT00:00:00,9
+ActivityOffer_KGE25-4-0002,currency,value -> concept reference,USD -> Dollar_GID-72443,4
+ActivityOffer_KGE25-4-0002,duration_hours,datatype -> xsd:float,number normalised,1
+ActivityOffer_KGE25-4-0002,price,datatype -> xsd:float,number normalised,4
+ActivityOffer_KGE25-4-0002,season,value -> concept reference,summer -> Summer_GID-81167,9
+Aimag_GID-46567,level,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Aimag, CapitalCity, Soum, District)",21
+Aimag_GID-46567,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),21
+Airport_GID-14365,service_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)",44
+Airport_GID-14365,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),44
+BusStation_GID-15745,service_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)",67
+BusStation_GID-15745,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),67
+CapitalCity_GID-45942,level,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Aimag, CapitalCity, Soum, District)",1
+CapitalCity_GID-45942,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),1
+Cave_GID-49272,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",9
+Cave_GID-49272,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),9
+Desert_GID-45875,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",18
+Desert_GID-45875,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),18
+District_GID-46045,level,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Aimag, CapitalCity, Soum, District)",9
+District_GID-46045,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),9
+FuelStation_GID-18641,service_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)",1128
+FuelStation_GID-18641,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),1128
+Glacier_GID-49535,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",3
+Glacier_GID-49535,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),3
+Guesthouse_OSM-tourism-guest_house,accommodation_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)",159
+Guesthouse_OSM-tourism-guest_house,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),159
+Guesthouse_OSM-tourism-guest_house,verified,datatype -> xsd:boolean,True/False -> true/false,159
+Homestay_KGE25-4-0004,accommodation_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)",1
+Homestay_KGE25-4-0004,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),1
+Homestay_KGE25-4-0004,verified,datatype -> xsd:boolean,True/False -> true/false,1
+Hostel_GID-19350,accommodation_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)",55
+Hostel_GID-19350,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),55
+Hostel_GID-19350,verified,datatype -> xsd:boolean,True/False -> true/false,55
+Hotel_GID-19355,accommodation_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)",443
+Hotel_GID-19355,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),443
+Hotel_GID-19355,verified,datatype -> xsd:boolean,True/False -> true/false,443
+Lake_GID-49734,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",340
+Lake_GID-49734,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),340
+Lodge_GID-20193,accommodation_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)",18
+Lodge_GID-20193,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),18
+Lodge_GID-20193,verified,datatype -> xsd:boolean,True/False -> true/false,18
+MedicalPoint_GID-20518,service_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)",1284
+MedicalPoint_GID-20518,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),1284
+Mountain_GID-49901,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",1812
+Mountain_GID-49901,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),1812
+MountainPass_GID-50034,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",202
+MountainPass_GID-50034,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),202
+MountainRange_GID-50124,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",142
+MountainRange_GID-50124,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),142
+Plateau_GID-50371,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",9
+Plateau_GID-50371,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),9
+Resort_GID-46480,accommodation_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)",42
+Resort_GID-46480,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),42
+Resort_GID-46480,verified,datatype -> xsd:boolean,True/False -> true/false,42
+Restaurant_GID-22500,service_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)",1318
+Restaurant_GID-22500,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),1318
+River_GID-50163,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",258
+River_GID-50163,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),258
+RouteStop_GID-5446,-,identifier generated,<route_id>-S<stop_order> (ER primary key),21
+SandDunes_GID-49441,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",31
+SandDunes_GID-49441,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),31
+Shop_GID-23209,service_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)",3722
+Shop_GID-23209,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),3722
+Soum_KGE25-4-0003,level,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Aimag, CapitalCity, Soum, District)",330
+Soum_KGE25-4-0003,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),330
+Spring_GID-50318,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",88
+Spring_GID-50318,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),88
+TourRoute_GID-32138,collection_date,datatype -> xsd:dateTime,YYYY-MM-DD -> YYYY-MM-DDT00:00:00,2
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Archaeological Site -> ArchaeologicalSite_GID-46032,185
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Canyon -> Canyon_GID-49244,1
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Hot Spring -> HotSpring_GID-49625,1
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Lake -> Lake_GID-49734,1
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Monastery -> Monastery_GID-20738,77
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Monument -> HistoricSite_GID-46291,346
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Museum -> Museum_GID-20854,98
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,National Park -> NationalPark_GID-46294,22
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Natural Landmark -> NaturalLandmark_GID-46424,3
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Park -> Park_GID-46374,125
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Place of Worship -> ReligiousSite_GID-21767,131
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Protected Area -> ProtectedArea_OSM-boundary-protected_area,23
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Sand Dune -> SandDunes_GID-49441,1
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Viewpoint -> Viewpoint_GID-46650,259
+TouristAttraction_OSM-tourism-attraction,attraction_type,value -> concept reference,Waterfall -> Waterfall_GID-50495,1
+TouristAttraction_OSM-tourism-attraction,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),1274
+TouristCamp_GID-15862,accommodation_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (TouristCamp, Resort, Lodge, Homestay, Hotel)",550
+TouristCamp_GID-15862,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),550
+TouristCamp_GID-15862,verified,datatype -> xsd:boolean,True/False -> true/false,550
+TransportHub_GID-24490,service_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Restaurant, FuelStation)",109
+TransportHub_GID-24490,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),109
+Valley_GID-50461,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",55
+Valley_GID-50461,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),55
+Volcano_GID-50481,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",11
+Volcano_GID-50481,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),11
+Waterfall_GID-50495,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",11
+Waterfall_GID-50495,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),11
+Wetland_GID-50509,feature_type,column absorbed / removed,"absorbed by the EType: the value selects the leaf EType (Lake, River, MountainRange, Desert, Plateau)",33
+Wetland_GID-50509,type_concept_id,column absorbed / removed,Phase 3 helper column; the concept is now carried by the EType (class annotation conceptId/ukcGID),33

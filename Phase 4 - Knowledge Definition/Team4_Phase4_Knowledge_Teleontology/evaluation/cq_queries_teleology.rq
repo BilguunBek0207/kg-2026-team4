@@ -1,0 +1,172 @@
+# CQ1: Which tourist attractions are located in Khuvsgul aimag, and in which soums?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?attraction ?type ?soum WHERE {
+  ?a a etg:TouristAttraction_OSM-tourism-attraction ; rdfs:label ?attraction ; etg:has_type_GID-31834 ?type ; etg:has_isLocatedIn_GID-113597 ?u .
+  ?u etg:has_isPartOf_GID-22* res:MN-041 .
+  OPTIONAL { ?u a etg:Soum_KGE25-4-0003 ; rdfs:label ?soum . }
+} ORDER BY ?attraction
+
+# CQ2: Which ger camps and resorts are located near Khuvsgul Lake?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?accommodation ?class ?capacity ?season WHERE {
+  ?lake a etg:Lake_GID-49734 ; rdfs:label "Khuvsgul Nuur"@en .
+  ?attr etg:has_isSituatedAt_GID-113820 ?lake .
+  ?acc etg:has_listedNear_GID-84218 ?attr ; rdfs:label ?accommodation ; a ?class .
+  ?class rdfs:subClassOf etg:Entity_GID_1 . FILTER(?class != etg:Entity_GID_1)
+  OPTIONAL { ?acc etg:has_capacity_GID-73259 ?capacity } OPTIONAL { ?acc etg:has_openSeason_GID-81181 ?season }
+} ORDER BY DESC(?capacity)
+
+# CQ3: Which tour routes start in Ulaanbaatar, how many days do they take and which attractions do they visit, in order?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?route ?days ?order ?day ?attraction WHERE {
+  ?r a etg:TourRoute_GID-32138 ; rdfs:label ?route ; etg:has_startsAt_GID-113211 res:MN-1 ; etg:has_durationInDays_GID-80582 ?days ; etg:has_consistsOf_GID-113329 ?s .
+  ?s etg:has_stopOrder_GID-45645 ?order ; etg:has_day_GID-80716 ?day ; etg:has_visits_GID-109455 ?a .
+  ?a rdfs:label ?attraction .
+} ORDER BY ?route ?order
+
+# CQ4: Which restaurants, accommodations and fuel stations are near Terkhiin Tsagaan Lake, and what are their opening hours?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?name ?class ?hours WHERE {
+  ?attr rdfs:label "Khorgo-Terkhiin Tsagaan Nuur"@en .
+  { ?x etg:has_listedNear_GID-84218 ?attr ; rdfs:label ?name ; a ?class . ?class rdfs:subClassOf etg:Entity_GID_1 . FILTER(?class != etg:Entity_GID_1) }
+  UNION
+  { VALUES ?class { etg:Restaurant_GID-22500 etg:FuelStation_GID-18641 }
+     ?x a ?class ; rdfs:label ?name ; etg:has_isLocatedIn_GID-113597/etg:has_isPartOf_GID-22* ?aimag .
+     ?attr etg:has_isLocatedIn_GID-113597/etg:has_isPartOf_GID-22* ?aimag . ?aimag a etg:Aimag_GID-46567 .
+     OPTIONAL { ?x etg:has_openingHours_OSM-opening_hours ?hours } }
+}
+
+# CQ5: Which other accommodations in the same soum as my camp (Toilogt) offer horse riding, and what is their capacity?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?other ?soum ?capacity WHERE {
+  ?mine rdfs:label "Toilogt Eco Ger Camp"@en ; etg:has_isLocatedIn_GID-113597 ?u .
+  ?u a etg:Soum_KGE25-4-0003 ; rdfs:label ?soum .
+  ?o etg:has_isLocatedIn_GID-113597 ?u ; rdfs:label ?other ; etg:has_provides_GID-111872 ?offer .
+  ?offer etg:has_ofActivity_GID-111716/etg:has_type_GID-31834 ?t . FILTER(str(?t) = "HorseRiding_GID-2319")
+  OPTIONAL { ?o etg:has_capacity_GID-73259 ?capacity }
+  FILTER(?o != ?mine)
+} ORDER BY DESC(?capacity)
+
+# CQ6: How many lakes, mountains and rivers are recorded in each aimag?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?aimag ?class (COUNT(?f) AS ?n) WHERE {
+  VALUES ?class { etg:Lake_GID-49734 etg:River_GID-50163 etg:MountainRange_GID-50124 etg:Desert_GID-45875 etg:Plateau_GID-50371 }
+  ?f a ?class ; etg:has_isLocatedIn_GID-113597/etg:has_isPartOf_GID-22* ?a .
+  ?a a etg:Aimag_GID-46567 ; rdfs:label ?aimag .
+} GROUP BY ?aimag ?class ORDER BY ?aimag ?class
+
+# CQ7: Which activities can be done at Khuvsgul Lake in summer, who offers them and at what price?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?activity ?provider ?price ?currency WHERE {
+  ?lake a etg:Lake_GID-49734 ; rdfs:label "Khuvsgul Nuur"@en .
+  ?o etg:has_takesPlaceAt_GID-102027 ?lake ; etg:has_season_GID-81164 ?season ; etg:has_ofActivity_GID-111716/rdfs:label ?activity ; etg:has_offeredBy_GID-111872/rdfs:label ?provider .
+  FILTER(str(?season) = "Summer_GID-81167")
+  OPTIONAL { ?o etg:has_price_GID-70571 ?price ; etg:has_currency_GID-71038 ?currency }
+} ORDER BY ?activity ?provider
+
+# CQ8: Which aimag has the largest number of accommodations and service points per tourist attraction?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?aimag (COUNT(DISTINCT ?acc) AS ?accommodations) (COUNT(DISTINCT ?sp) AS ?services) (COUNT(DISTINCT ?attr) AS ?attractions) WHERE {
+  ?a a etg:Aimag_GID-46567 ; rdfs:label ?aimag .
+  OPTIONAL { VALUES ?ac { etg:TouristCamp_GID-15862 etg:Resort_GID-46480 etg:Lodge_GID-20193 etg:Homestay_KGE25-4-0004 etg:Hotel_GID-19355 }
+             ?acc a ?ac ; etg:has_isLocatedIn_GID-113597/etg:has_isPartOf_GID-22* ?a . }
+  OPTIONAL { VALUES ?sc { etg:Restaurant_GID-22500 etg:FuelStation_GID-18641 } ?sp a ?sc ; etg:has_isLocatedIn_GID-113597/etg:has_isPartOf_GID-22* ?a . }
+  OPTIONAL { ?attr a etg:TouristAttraction_OSM-tourism-attraction ; etg:has_isLocatedIn_GID-113597/etg:has_isPartOf_GID-22* ?a . }
+} GROUP BY ?aimag HAVING (COUNT(DISTINCT ?acc) > 0) ORDER BY DESC(?accommodations)
+
+# CQ9: Which ger camps and resorts near Khuvsgul Lake are still open in September, and how many guests can they host?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?accommodation ?season ?capacity WHERE {
+  ?lake a etg:Lake_GID-49734 ; rdfs:label "Khuvsgul Nuur"@en .
+  ?attr etg:has_isSituatedAt_GID-113820 ?lake .
+  ?acc etg:has_listedNear_GID-84218 ?attr ; rdfs:label ?accommodation ; etg:has_openSeason_GID-81181 ?season .
+  OPTIONAL { ?acc etg:has_capacity_GID-73259 ?capacity }
+  FILTER(xsd:integer(SUBSTR(?season, 1, 2)) <= 9 && xsd:integer(SUBSTR(?season, 4, 2)) >= 9)
+} ORDER BY DESC(?capacity)
+
+# CQ10: Which accommodations are open in winter, and which activities do they offer?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?accommodation ?season ?activity WHERE {
+  ?acc etg:has_openSeason_GID-81181 ?season ; rdfs:label ?accommodation .
+  BIND(xsd:integer(SUBSTR(?season, 1, 2)) AS ?from) BIND(xsd:integer(SUBSTR(?season, 4, 2)) AS ?to)
+  FILTER((?from <= 1 && ?to >= 12) || ?from > ?to)
+  OPTIONAL { ?acc etg:has_provides_GID-111872 ?o . ?o etg:has_season_GID-81164 ?s ; etg:has_ofActivity_GID-111716/rdfs:label ?activity .
+             FILTER(str(?s) = "Winter_GID-81169") }
+} ORDER BY ?accommodation
+
+# CQ11: For each activity offered at Khuvsgul Lake, what are the lowest and the highest prices, and in which currency?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?activity ?currency (MIN(?price) AS ?lowest) (MAX(?price) AS ?highest) (COUNT(?o) AS ?offers) WHERE {
+  ?lake a etg:Lake_GID-49734 ; rdfs:label "Khuvsgul Nuur"@en .
+  ?o etg:has_takesPlaceAt_GID-102027 ?lake ; etg:has_ofActivity_GID-111716/rdfs:label ?activity ; etg:has_price_GID-70571 ?price ; etg:has_currency_GID-71038 ?currency .
+} GROUP BY ?activity ?currency ORDER BY ?activity
+
+# CQ12: Which activity offers in summer cost less than 10 USD, how long do they take and who offers them?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?activity ?provider ?price ?hours WHERE {
+  ?o etg:has_season_GID-81164 ?s ; etg:has_price_GID-70571 ?price ; etg:has_currency_GID-71038 ?cur ;
+     etg:has_ofActivity_GID-111716/rdfs:label ?activity ; etg:has_offeredBy_GID-111872/rdfs:label ?provider .
+  FILTER(str(?s) = "Summer_GID-81167" && str(?cur) = "Dollar_GID-72443" && ?price < 10)
+  OPTIONAL { ?o etg:has_durationInHours_GID-80582 ?hours }
+} ORDER BY ?price ?activity
+
+# CQ13: Which restaurants and fuel stations in the soum of Terkhiin Tsagaan Lake are open after 20:00?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?name ?class ?hours WHERE {
+  ?attr rdfs:label "Khorgo-Terkhiin Tsagaan Nuur"@en ; etg:has_isLocatedIn_GID-113597 ?soum .
+  VALUES ?class { etg:Restaurant_GID-22500 etg:FuelStation_GID-18641 }
+  ?x a ?class ; rdfs:label ?name ; etg:has_isLocatedIn_GID-113597 ?soum ; etg:has_openingHours_OSM-opening_hours ?hours .
+  FILTER(CONTAINS(?hours, "24/7") || REGEX(?hours, "-(2[0-4]|00):"))
+}
+
+# CQ14: Which soums with a tourist attraction have no fuel station and no medical point?
+PREFIX etg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX res: <https://w3id.org/kge-mn/tourism/resource/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?soum (COUNT(DISTINCT ?attr) AS ?attractions) WHERE {
+  ?attr a etg:TouristAttraction_OSM-tourism-attraction ; etg:has_isLocatedIn_GID-113597 ?u .
+  ?u a etg:Soum_KGE25-4-0003 ; rdfs:label ?soum .
+  FILTER NOT EXISTS { ?f a etg:FuelStation_GID-18641 ; etg:has_isLocatedIn_GID-113597 ?u }
+  FILTER NOT EXISTS { ?m a etg:MedicalPoint_GID-20518 ; etg:has_isLocatedIn_GID-113597 ?u }
+} GROUP BY ?soum ORDER BY ?soum
+

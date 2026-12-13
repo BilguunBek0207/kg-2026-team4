@@ -1,0 +1,10 @@
+file,etype,rows,columns
+data/standard/administrative_unit.csv,AdministrativeUnit,361,unit_id; name; level; code; area_km2; part_of_unit_id; name_mn; latitude; longitude; source; source_id
+data/standard/tourist_attraction.csv,TouristAttraction,1651,attraction_id; name; attraction_type; description; latitude; longitude; entrance_fee; located_in_unit_id; situated_at_feature_id; name_mn; elevation_m; coordinate_quality; source; source_id; wikidata_qid; website; heritage_status
+data/standard/geographic_feature.csv,GeographicFeature,3137,feature_id; name; feature_type; latitude; longitude; elevation_m; located_in_unit_id; name_mn; wikidata_qid; note; source; source_id; area_km2; length_km
+data/standard/accommodation.csv,Accommodation,1479,accommodation_id; name; accommodation_type; capacity; latitude; longitude; phone; open_season; located_in_unit_id; accommodation_subtype; listed_near_attraction_id; phone_unverified; verified; source; source_id; location_source; name_mn; near_basis
+data/standard/service_point.csv,ServicePoint,7672,service_id; name; service_type; opening_hours; latitude; longitude; phone; located_in_unit_id; source; source_id; name_mn; brand; cuisine; website
+data/standard/activity.csv,Activity,18,activity_id; name; activity_category
+data/standard/activity_offer.csv,ActivityOffer,9,accommodation_id; activity_id; season; price; currency; duration_hours; feature_id; price_note; source; collection_date
+data/standard/tour_route.csv,TourRoute,2,route_id; name; duration_days; start_unit_id; operator; source; collection_date
+data/standard/route_stop.csv,RouteStop,21,route_id; stop_order; day_number; attraction_id; source

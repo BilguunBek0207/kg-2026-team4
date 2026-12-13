@@ -1,0 +1,9 @@
+cq_id,question,etype_files,coverage,comment
+CQ1,Attractions in Khuvsgul aimag and their soums,"tourist_attraction, administrative_unit",Answered,Khuvsgul Lake in Khankh soum; more attractions after OSM/Wikidata load
+CQ2,Ger camps/resorts near Khuvsgul Lake,"accommodation, tourist_attraction, geographic_feature",Answered,5 camps via listedNearAttraction + isSituatedAt; 20 km filter needs camp coordinates (OSM)
+CQ3,"Tour routes from Ulaanbaatar, days and ordered stops","tour_route, route_stop, tourist_attraction",Answered,"2 published routes (20 and 10 days), 21 ordered stops"
+CQ4,"Restaurants, accommodation, fuel stations near Terkhiin Tsagaan Lake","service_point, accommodation",Partial,5 camps; service points require OSM
+CQ5,"Other accommodations in my soum offering horse riding, capacity","accommodation, activity_offer, activity",Answered,Nature's Door (90) and Blue Pearl (60) in Alag-Erdene
+CQ6,"Number of lakes, mountains and rivers per aimag","geographic_feature, administrative_unit",Partial,Major features only (Natural Earth); GeoNames will add minor features
+CQ7,"Activities at Khuvsgul Lake in summer, provider, price","activity, activity_offer, accommodation",Answered,9 offers by 3 camps; prices published for Blue Pearl
+CQ8,Aimag with most accommodations and service points per attraction,"administrative_unit, accommodation, service_point, tourist_attraction",Partial,Accommodation/attraction ratio available; service points require OSM
