@@ -18,7 +18,7 @@ asked by travellers, tour operators and camp owners.
 | Karma mapping model (R2RML, 38 models merged) | [`Phase 5 - Data Definition/Team4_Phase5_KG/karma_models/Team4_Karma_Mapping.ttl`](Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/karma_models/) |
 | Teleology v2 (OWL) | [`Phase 5 - Data Definition/Team4_Phase5_KG/teleology/`](Phase%205%20-%20Data%20Definition/Team4_Phase5_KG/teleology/) |
 | Metadata (People, Project, Dataset) | [`Metadata/Team4_Metadata.xlsx`](Metadata/Team4_Metadata.xlsx), [`Metadata/Team4_Metadata.ttl`](Metadata/Team4_Metadata.ttl) |
-| Project report | [`Documentation/`](Documentation/) |
+| Project report (PDF) | [`Documentation/Team4_Project_Report.pdf`](Documentation/Team4_Project_Report.pdf) |
 
 Entity URIs: `https://w3id.org/kge-mn/tourism/resource/<identifier>`; teleology namespace: `http://knowdive.disi.unitn.it/etype#`.
 
